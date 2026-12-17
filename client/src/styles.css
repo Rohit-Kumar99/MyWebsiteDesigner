@@ -1289,7 +1289,8 @@ button:hover .arrow {
   gap: 4px;
 }
 .case-metrics b {
-  color: var(--ink);
+  /* color: var(--ink); */
+  color: var(--accent);
   font-family: var(--head);
   font-size: 20px;
   letter-spacing: -0.04em;
@@ -3204,8 +3205,7 @@ button:hover .arrow {
   flex: 0 0 26px;
   place-items: center;
   border-radius: 5px;
-
-  color: var(--paper);
+  color: var(--accent);
   font-size: 11px;
   font-style: normal;
 }
@@ -3240,7 +3240,7 @@ button:hover .arrow {
   display: none;
 }
 .faq-list summary span {
-  color: var(--ink);
+  color: var(--accent);
   font-size: 21px;
   transition: transform 0.2s ease;
 }

@@ -69,7 +69,7 @@ export const cases = [
     metrics: [
       ["340%", "more leads in the first 60 days"],
       ["2.1×", "increase in mobile time-on-site"],
-      ["#1", "Google ranking for a local search"],
+      ["#1", "Google ranking for Austin real estate agent"],
     ],
   },
   {
@@ -79,9 +79,9 @@ export const cases = [
     category: "Web Design",
     tone: "mint",
     metrics: [
-      ["$180K", "new patient revenue in year one"],
-      ["94", "new patients booked in month one"],
-      ["28%", "conversion rate on the form"],
+      ["$180K", "in new patient revenue in the first year"],
+      ["94", "new patients booked via website in month 1"],
+      ["28%", "conversion rate on the new patient form"],
     ],
   },
   {
@@ -91,9 +91,9 @@ export const cases = [
     category: "Digital Marketing",
     tone: "peach",
     metrics: [
-      ["2.4×", "service calls booked in Q1"],
-      ["61%", "calls attributed to organic Google"],
-      ["18s", "to reach the emergency call button"],
+      ["2.4×", "service calls booked in Q1 vs. prior year"],
+      ["61%", "of calls now attributed to organic Google"],
+      ["18s", "average time to reach emergency call button"],
     ],
   },
   {
@@ -103,9 +103,9 @@ export const cases = [
     category: "Digital Marketing",
     tone: "violet",
     metrics: [
-      ["4×", "consultation bookings in 90 days"],
-      ["67%", "lower cost per lead"],
-      ["Top 3", "rankings for 8 practice keywords"],
+      ["4×", "consultation bookings within 90 days of launch"],
+      ["67%", "reduction in cost per lead vs. previous site"],
+      ["Top 3", "Google rankings for 8 practice area keywords"],
     ],
   },
   {
@@ -115,9 +115,9 @@ export const cases = [
     category: "E-Commerce",
     tone: "lemon",
     metrics: [
-      ["38%", "of revenue now comes from online orders"],
-      ["3.2×", "more reservations in 30 days"],
-      ["$0", "third-party commission fees saved"],
+      ["38%", "of total revenue now comes from online orders"],
+      ["3.2×", "more reservations in the first 30 days"],
+      ["$0", "third-party commission fees saved monthly"],
     ],
   },
   {
@@ -127,9 +127,9 @@ export const cases = [
     category: "Digital Marketing",
     tone: "sky",
     metrics: [
-      ["3.1×", "more signups than the prior quarter"],
-      ["52%", "of new members found them online"],
-      ["210%", "website investment ROI in 6 months"],
+      ["3.1×", "more membership signups vs. prior quarter"],
+      ["52%", 'of new members cite "found us online" on intake form'],
+      ["210%", "ROI on website investment in first 6 months"],
     ],
   },
 ];
@@ -212,45 +212,69 @@ export const workTestimonials = [
 export const processSteps = [
   {
     n: "01",
-    title: "Discovery call",
-    copy: "We learn your business, goals, audience, and competitors in a focused 30-minute conversation.",
+    title: "Domain",
+    copy: "We start with your domain, brand positioning, and goal-setting — making sure everything we build is aligned to generate results.",
   },
   {
     n: "02",
-    title: "Strategy & design",
-    copy: "We shape the sitemap, wireframes, and custom visual direction. You approve the design before development.",
+    title: "Design",
+    copy: "We create a custom design tailored to your brand and industry — you approve every detail before we write a single line of code.",
   },
   {
     n: "03",
-    title: "Build & review",
-    copy: "We build, connect your tools, test performance, and include two rounds of revisions.",
+    title: "Develop",
+    copy: "We build your site, integrate all your tools, optimize for speed and SEO, and test on every device and browser.",
   },
   {
     n: "04",
-    title: "Launch & grow",
-    copy: "We launch, submit your sitemap, set up analytics, and stay on to support and improve the site.",
+    title: "Launch",
+    copy: "We launch, submit to Google, and provide 30–90 days of support so your site keeps performing long after go-live day.",
+  },
+];
+
+export const aboutProcessSteps = [
+  {
+    n: "01",
+    title: "Discovery Call",
+    copy: "We spend 30 minutes understanding your business, goals, target audience, and competitors. This shapes everything that follows.",
+  },
+  {
+    n: "02",
+    title: "Strategy & Design",
+    copy: "We create a custom sitemap, wireframes, and design mockups. You approve the look before we write a single line of code.",
+  },
+  {
+    n: "03",
+    title: "Build & Review",
+    copy: "Our developers build your site, integrate all tools, and run performance testing. You get two rounds of revisions included.",
+  },
+  {
+    n: "04",
+    title: "Launch & Grow",
+    copy: "We handle your launch, submit your sitemap, and set up analytics. Then we monitor and optimize for the months ahead.",
   },
 ];
 
 export const values = [
   {
-    title: "Results over aesthetics",
-    copy: "Every page is designed to help visitors take the next step. Visual decisions support clarity, trust, and conversion.",
+    title: "Results over Aesthetics",
+    copy: "A beautiful website that doesn't generate leads is just art. We design for conversion first — every element has a purpose, from the headline to the CTA button placement. Your site should be working for you around the clock.",
   },
   {
     title: "Speed without compromise",
-    copy: "A focused process helps us deliver in weeks while keeping the design, build, and quality checks thorough.",
+    copy: "We deliver fast — but never at the cost of quality. Our process is lean, our team is focused, and we've built systems that let us create exceptional websites in weeks, not months. Your timeline matters to us.",
   },
   {
     title: "Radical transparency",
-    copy: "Clear scope, clear pricing, and plain-English updates. You know what is happening and why.",
+    copy: "You'll always know exactly what's happening with your project, what you're paying for, and why. No hidden fees. No surprise invoices. No confusing agency speak. We communicate in plain English and treat you like a partner.",
   },
   {
     title: "Long-term partnership",
-    copy: "We keep showing up after launch with support, improvements, and a plan for your next stage of growth.",
+    copy: "We don't disappear after launch day. Our best clients have been with us for years — because we keep showing up, making improvements, and helping them grow. We're not a vendor. We're your digital growth partner.",
   },
 ];
 
+// Didn't change the team as content was good and clean
 export const team = [
   {
     initials: "SM",
@@ -268,7 +292,7 @@ export const team = [
     initials: "JH",
     name: "Jordan Hayes",
     role: "Growth Strategist",
-    bio: "Jordan brings eight years of digital marketing experience and has managed more than $4M in Google and Meta ad spend. He focuses on SEO, conversion improvement, and turning traffic into revenue.",
+    bio: "Jordan brings 8 years of digital marketing experience and has managed more than $4M in Google and Meta ad spend. He focuses on SEO, conversion improvement, and turning traffic into revenue.",
   },
 ];
 
@@ -612,19 +636,19 @@ export const included = [
 export const faqs = [
   [
     "What if I am not happy with the result?",
-    "The site offers a 30-day money-back guarantee and two revision rounds. The live terms describe the satisfaction guarantee in more detail.",
+    "We stand behind our work with a 30-day money-back guarantee. If you're not satisfied with the final product within 30 days of delivery, we'll refund you in full — no questions asked. We also include two rounds of revisions in every plan to make sure we get it right before delivery.",
   ],
   [
     "Can I upgrade my plan later?",
-    "Yes. The source site says clients may upgrade as their business grows, with a credit based on what they have already paid.",
+    "Absolutely. Many clients start with the Starter or Growth plan and upgrade as their business grows. We'll apply a credit toward your upgrade based on what you've already paid. Just reach out to your account manager to discuss options",
   ],
   [
     "Do you offer payment plans?",
-    "A 50/50 split is available, with a possible three-payment schedule for Scale. The site lists major credit cards, ACH bank transfer, and PayPal.",
+    "Yes. We offer a simple 50/50 payment split — 50% due at project kickoff and 50% due at launch. For the Scale plan, we can arrange a 3-payment schedule. We accept all major credit cards, ACH bank transfer, and PayPal.",
   ],
   [
     "What is not included in these plans?",
-    "One-time plans cover design, development, and launch. Ongoing SEO, content, ads, and maintenance can be added through monthly plans.",
+    "The one-time plans cover design, development, and launch. Ongoing services like monthly SEO, content creation, paid ad management, and website maintenance are available as optional add-ons or through our monthly retainer packages. We're always transparent about what's in scope before we start.",
   ],
 ];
 

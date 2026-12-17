@@ -1,12 +1,12 @@
 import { ButtonLink } from "../../../components/ButtonLink.jsx";
 
 const proofPoints = [
-  ["21", "Days to launch", "A focused process gets a complete, production-quality website live in 21 days or less."],
-  ["500+", "Sites built", "More than 500 websites launched across 25+ industries and 47 states."],
-  ["4.9★", "Average rating", "Clients value responsive communication, thoughtful design, and measurable results."],
-  ["$0", "Hidden fees", "Flat-rate pricing and a clear scope. You know exactly what is included."],
-  ["100%", "U.S.-based team", "Designers, developers, and project managers available in U.S. business hours."],
-  ["30-day", "Money-back guarantee", "A straightforward guarantee backs our confidence in the work."],
+  ["21", "Days to launch", "Most agencies take 3–6 months. We deliver a complete, production-quality website in 21 days or less — without cutting corners."],
+  ["500+", "Sites built", "Over 500 websites launched across 25+ industries and 47 states. We've refined our process until it's repeatable, fast, and reliable."],
+  ["4.9★", "Average rating", "Our clients rate us 4.9 out of 5 stars — driven by responsive communication, beautiful work, and measurable results."],
+  ["$0", "Hidden fees", "Transparent, flat-rate pricing. No surprises, no change-order games, no inflated retainers. You know exactly what you're getting."],
+  ["100%", "U.S.-based team", "Every designer, developer, and project manager on your site is based in the United States — available during your business hours, speaking your language."],
+  ["30-day", "Money-back guarantee", "If we don't deliver a website you love, you get your money back. No questions asked. That's how confident we are in our work."],
 ];
 
 export function ProofSection() {

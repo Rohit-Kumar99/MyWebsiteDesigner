@@ -6,11 +6,11 @@ export function PricingDetailsSections() {
     <>
       <section className="section section-soft included-section">
         <div className="container included-layout">
-          <SectionIntro eyebrow="Every plan includes" title="The essentials, already covered." copy="A professional website needs a strong foundation. These are part of every plan." />
+          <SectionIntro eyebrow="Every plan includes" title="What's Always Included." copy="No matter which plan you choose, these essentials come standard — because they're not optional when it comes to running a professional website." />
           <div className="included-list">
             {included.map((item) => (
               <span key={item}>
-                <i aria-hidden="true">✔️</i>
+                <i aria-hidden="true">✓</i>
                 {item}
               </span>
             ))}

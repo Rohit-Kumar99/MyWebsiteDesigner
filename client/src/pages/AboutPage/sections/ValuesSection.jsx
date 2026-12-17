@@ -5,7 +5,7 @@ export function ValuesSection() {
   return (
     <section className="section">
       <div className="container">
-        <SectionIntro eyebrow="What we stand for" title="Our core values." copy="Principles that guide every decision we make for every client we serve." />
+        <SectionIntro eyebrow="What we stand for" title="Our core values." copy="These aren't words on a poster. They're the principles that guide every decision we make for every client we serve." />
         <div className="value-grid">
           {values.map((item, index) => (
             <article className="value-card" key={item.title}>

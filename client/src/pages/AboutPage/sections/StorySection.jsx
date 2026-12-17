@@ -16,7 +16,7 @@ export function StorySection() {
         <div><b>500+</b><span>Websites launched</span><small>Across 47 U.S. states</small></div>
         <div><b>$12M+</b><span>Client revenue generated</span><small>Tracked via analytics</small></div>
         <div><b>4.9★</b><span>Average client rating</span><small>Based on 200+ reviews</small></div>
-        <div><b>Since 2018</b><span>In business</span><small>Built to keep improving</small></div>
+        <div><b>6 yrs</b><span>In business</span><small>Since 2018</small></div>
       </div>
     </section>
   );

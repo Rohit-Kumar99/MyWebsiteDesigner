@@ -16,8 +16,8 @@ export function AboutPage() {
         <PageHero
           className="page-hero-dark"
           eyebrow="Our story"
-          title={<>Built by Americans, <em>for American businesses.</em></>}
-          copy="We started MyWebsiteDesigner.US after seeing too many small businesses get burned by slow, generic websites. There had to be a better way."
+          title={<>Built by Americans, for <em> American businesses.</em></>}
+          copy="We started MyWebsiteDesigner.US because we saw too many U.S. small businesses getting burned by overseas agencies and cookie-cutter templates. There had to be a better way."
           actions={
             <>
               <ButtonLink to="/contact">Work with us</ButtonLink>

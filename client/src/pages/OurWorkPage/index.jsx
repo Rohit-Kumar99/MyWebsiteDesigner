@@ -18,7 +18,7 @@ export function WorkPage() {
           className="page-hero-dark"
           eyebrow="Portfolio"
           title={<>Real results for <em>Real American businesses.</em></>}
-          copy="We don’t just build pretty websites. We build revenue-generating experiences. Here are the numbers behind some of our recent projects."
+          copy="We don't just build pretty websites. We build revenue-generating machines. See the numbers behind our most impactful projects."
           actions={
             <>
               <ButtonLink to="/contact">Start your project</ButtonLink>
