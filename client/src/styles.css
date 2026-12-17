@@ -1577,7 +1577,8 @@ button:hover .arrow {
   border-left: 1px solid var(--light-slate);
 }
 .industry-metric b {
-  color: var(--ink);
+  /* color: var(--ink); */
+  color: var(--accent);
   font-size: clamp(1.8rem, 3vw, 2.7rem);
   line-height: 1;
   letter-spacing: -0.04em;
@@ -2513,7 +2514,8 @@ button:hover .arrow {
   border-right: 0;
 }
 .service-metric b {
-  color: var(--ink);
+  /* color: var(--ink); */
+  color: var(--accent);
   font-family: var(--head);
   font-size: clamp(24px, 3vw, 34px);
   line-height: 1.2;
@@ -2641,6 +2643,18 @@ button:hover .arrow {
 .service-process-step {
   padding: 22px 22px 0 0;
 }
+
+.service-process-step:nth-child(4) {
+  background-color: var(--ink);
+  padding-left: 8px;
+}
+
+.service-process-step:nth-child(4) h3 {
+  color: var(--paper);
+}
+
+
+
 .service-process-step > span {
   color: var(--accent);
   font-size: 12px;
