@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
+import { Navigate } from "react-router-dom";
 import { Header } from "./components/SiteHeader.jsx";
 import { HomePage } from "./pages/HomePage/index.jsx";
 import { WorkPage } from "./pages/OurWorkPage/index.jsx";
@@ -58,6 +59,7 @@ export default function App() {
       <Header />
       <Routes>
         <Route path="/" element={<HomePage />} />
+        <Route path="/home" element={<Navigate to="/" replace />} />
         <Route path="/our-work" element={<WorkPage />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/pricing" element={<PricingPage />} />
