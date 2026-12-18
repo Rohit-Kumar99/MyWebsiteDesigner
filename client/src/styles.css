@@ -124,7 +124,7 @@ h3 {
   background: var(--accent);
   color: #fff;
   font-family: var(--head);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 700;
   line-height: 1.2;
   cursor: pointer;
@@ -288,7 +288,7 @@ button:hover .arrow {
 .nav-links .button {
   min-height: 40px;
   padding: 10px 16px;
-  font-size: 13px;
+  font-size: 15px;
 }
 .menu-toggle {
   display: none;
@@ -1893,7 +1893,7 @@ button:hover .arrow {
   }
   .industry-cadence button {
     padding-inline: 0.7rem;
-    font-size: 0.85rem;
+    font-size: 14px;
   }
 }
 .muted-note {
@@ -2769,7 +2769,7 @@ button:hover .arrow {
   background: transparent;
   color: var(--ink-2);
   font-family: var(--head);
-  font-size: 11px;
+  font-size: 14px;
   cursor: pointer;
 }
 .filter-pills button.active {
@@ -3034,7 +3034,7 @@ button:hover .arrow {
   background: var(--soft);
   color: var(--ink-2);
   font-family: var(--head);
-  font-size: 11px;
+  font-size: 14px;
   cursor: pointer;
   transition:
     background 0.2s ease,
@@ -3055,7 +3055,7 @@ button:hover .arrow {
 }
 .cadence-switch button {
   background: transparent;
-  font-size: 10px;
+  font-size: 14px;
 }
 .pricing-context {
   margin: 18px 0;
@@ -3171,10 +3171,10 @@ button:hover .arrow {
   font-weight: 700;
 }
 .plan-card .button {
-  min-height: 38px;
+  min-height: 44px;
   margin-top: auto;
-  padding: 8px 12px;
-  font-size: 11px;
+  padding: 10px 14px;
+  font-size: 15px;
 }
 .plan-card:not(.popular) .button-line {
   border-color: var(--ink);
@@ -3330,7 +3330,7 @@ button:hover .arrow {
   background: #fff;
   color: var(--text);
   text-align: left;
-  font-size: 13px;
+  font-size: 14px;
   cursor: pointer;
   transition:
     border-color 0.2s ease,
@@ -3362,7 +3362,7 @@ button:hover .arrow {
   border: 0;
   background: none;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 14px;
   cursor: pointer;
 }
 .result-kicker {
@@ -3690,7 +3690,7 @@ button:hover .arrow {
   .hero-actions .button {
     min-height: 44px;
     padding: 11px 14px;
-    font-size: 11px;
+    font-size: 14px;
   }
   .trust-notes {
     gap: 8px 12px;
@@ -4045,7 +4045,7 @@ button:hover .arrow {
   .filter-pills button {
     flex: 0 0 auto;
     padding: 8px 11px;
-    font-size: 9px;
+    font-size: 14px;
   }
   .testimonial-cards {
     grid-template-columns: 1fr;
@@ -4120,7 +4120,7 @@ button:hover .arrow {
   }
   .pricing-categories button {
     padding: 9px 8px;
-    font-size: 10px;
+    font-size: 14px;
   }
   .cadence-switch {
     align-self: flex-start;
@@ -4168,7 +4168,7 @@ button:hover .arrow {
     font-size: 22px;
   }
   .answer-list button {
-    font-size: 11px;
+    font-size: 14px;
   }
   .assessment-result h2 {
     font-size: 31px;
@@ -4209,7 +4209,7 @@ button:hover .arrow {
   }
   .hero-actions .button {
     padding: 10px 11px;
-    font-size: 10px;
+    font-size: 14px;
   }
   .trust-notes {
     font-size: 12px;
@@ -4275,7 +4275,7 @@ button:hover .arrow {
   background: var(--accent);
   color: #fff;
   font-family: var(--head);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 700;
   white-space: nowrap;
   transition:
@@ -4347,7 +4347,7 @@ button:hover .arrow {
   border-radius: 6px;
   color: var(--ink);
   font-family: var(--head);
-  font-size: 13px;
+  font-size: 14px;
   white-space: nowrap;
   transition:
     color 0.2s ease,
@@ -4375,7 +4375,7 @@ button:hover .arrow {
   background: transparent;
   color: var(--ink);
   font-family: var(--head);
-  font-size: 13px;
+  font-size: 14px;
   white-space: nowrap;
   cursor: pointer;
   transition:
@@ -4445,7 +4445,7 @@ button:hover .arrow {
   background: transparent;
   color: var(--ink);
   font-family: var(--head);
-  font-size: 13px;
+  font-size: 14px;
   text-align: left;
 }
 .nav-industry-category-trigger { cursor: pointer; }
@@ -4512,7 +4512,7 @@ button:hover .arrow {
 .nav-action-cta {
   min-height: 48px;
   padding: 0 24px;
-  font-size: 14px;
+  font-size: 15px;
 }
 .menu-toggle {
   display: none;
@@ -4541,10 +4541,13 @@ button:hover .arrow {
   .nav-links {
     gap: clamp(4px, 0.8vw, 10px);
   }
-  .nav-links > a:not(.button),
-  .nav-services-trigger {
+  .nav-links > a:not(.button) {
     padding-inline: 6px;
     font-size: 12px;
+  }
+  .nav-services-trigger {
+    padding-inline: 6px;
+    font-size: 14px;
   }
   .nav-actions {
     gap: 8px;
@@ -4555,7 +4558,7 @@ button:hover .arrow {
   }
   .nav-action-cta {
     padding-inline: 16px;
-    font-size: 12px;
+    font-size: 14px;
   }
 }
 
@@ -4666,7 +4669,7 @@ button:hover .arrow {
   .announcement-cta {
     min-height: 39px;
     padding: 0 14px;
-    font-size: 10px;
+    font-size: 14px;
   }
   .nav-shell {
     top: 78px;
@@ -4719,7 +4722,7 @@ button:hover .arrow {
   .nav-action-cta {
     min-height: 42px;
     padding: 0 14px;
-    font-size: 10px;
+    font-size: 14px;
   }
 }
 

@@ -28,7 +28,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 ## Typography
 
 - [x] T-01 — Raised homepage and shared body copy to 16px and captions/labels below 12px to at least 12px (hero trust note, client ticker, service/proof copy, case metadata and metrics, industry tags, announcement, and footer). Button labels remain for T-02. Build passed; browser review at 375, 630, and 1440px showed no horizontal overflow.
-- [ ] T-02 — Keep button labels at 14–16px, including mobile and pricing controls.
+- [x] T-02 — Raised labeled buttons and interactive controls to 14–15px, including hero/header CTAs, pricing categories and cadence, plan-card CTAs, Our Work filters, and assessment answers/back control. Build passed; browser review at 375, 630, 1081, and 1440px showed no horizontal overflow. The mobile hero CTAs wrap to separate lines at 375px to fit their larger labels.
 - [ ] T-03 — Ease overly tight tracking on large headings.
 - [ ] T-04 — Left-align the long home testimonial while preserving its approved wording.
 - [ ] T-05 — Normalize the inconsistent metric-label capitalization.
