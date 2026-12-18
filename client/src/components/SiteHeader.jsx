@@ -8,6 +8,7 @@ export function Header() {
   const [industriesOpen, setIndustriesOpen] = useState(false);
   const [openIndustryGroup, setOpenIndustryGroup] = useState(null);
   const [pinned, setPinned] = useState(false);
+  const menuToggleRef = useRef(null);
   const navShellRef = useRef(null);
   const location = useLocation();
   const isServicePage = location.pathname.startsWith("/services/");
@@ -19,11 +20,74 @@ export function Header() {
   )?.group;
 
   useEffect(() => {
+    if (document.activeElement?.closest("#main-navigation")) {
+      requestAnimationFrame(() => menuToggleRef.current?.focus());
+    }
     setMobileMenuOpen(false);
     setServicesOpen(false);
     setIndustriesOpen(false);
     setOpenIndustryGroup(activeIndustryGroup || null);
   }, [location.pathname, location.hash]);
+
+  useEffect(() => {
+    if (!mobileMenuOpen || window.innerWidth > 960) return undefined;
+
+    const body = document.body;
+    const root = document.documentElement;
+    const scrollY = window.scrollY;
+    const previousBodyStyles = {
+      position: body.style.position,
+      top: body.style.top,
+      left: body.style.left,
+      right: body.style.right,
+      width: body.style.width,
+      overflow: body.style.overflow,
+    };
+    const previousScrollBehavior = root.style.scrollBehavior;
+
+    body.style.position = "fixed";
+    body.style.top = `-${scrollY}px`;
+    body.style.left = "0";
+    body.style.right = "0";
+    body.style.width = "100%";
+    body.style.overflow = "hidden";
+
+    return () => {
+      Object.entries(previousBodyStyles).forEach(([property, value]) => {
+        body.style[property] = value;
+      });
+      root.style.scrollBehavior = "auto";
+      window.scrollTo(0, scrollY);
+      root.style.scrollBehavior = previousScrollBehavior;
+    };
+  }, [mobileMenuOpen]);
+
+  useEffect(() => {
+    if (!mobileMenuOpen) return undefined;
+
+    const closeOnEscape = (event) => {
+      if (event.key !== "Escape") return;
+      setMobileMenuOpen(false);
+      setServicesOpen(false);
+      setIndustriesOpen(false);
+      requestAnimationFrame(() => menuToggleRef.current?.focus());
+    };
+
+    document.addEventListener("keydown", closeOnEscape);
+    return () => document.removeEventListener("keydown", closeOnEscape);
+  }, [mobileMenuOpen]);
+
+  useEffect(() => {
+    const closeOnDesktop = () => {
+      if (window.innerWidth <= 960) return;
+      setMobileMenuOpen(false);
+      setServicesOpen(false);
+      setIndustriesOpen(false);
+    };
+
+    window.addEventListener("resize", closeOnDesktop);
+    return () => window.removeEventListener("resize", closeOnDesktop);
+  }, []);
 
   useEffect(() => {
     const updatePinnedState = () => {
@@ -40,7 +104,21 @@ export function Header() {
   }, []);
 
   return (
-    <header className={`site-header${pinned ? " is-pinned" : ""}`}>
+    <header className={`site-header${pinned ? " is-pinned" : ""}${mobileMenuOpen ? " has-mobile-menu" : ""}`}>
+      {mobileMenuOpen && (
+        <button
+          className="nav-backdrop"
+          type="button"
+          aria-label="Close navigation menu"
+          tabIndex={-1}
+          onClick={() => {
+            setMobileMenuOpen(false);
+            setServicesOpen(false);
+            setIndustriesOpen(false);
+            menuToggleRef.current?.focus();
+          }}
+        />
+      )}
       <div className="nav-shell" ref={navShellRef}>
         <div className="nav-primary">
           <Link className="brand" to="/" aria-label="MyWebsiteDesigner.US home">
@@ -56,16 +134,26 @@ export function Header() {
           </Link>
 
           <button
-            className="menu-toggle"
+            ref={menuToggleRef}
+            className={`menu-toggle${mobileMenuOpen ? " is-open" : ""}`}
             type="button"
             aria-expanded={mobileMenuOpen}
             aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
-            onClick={() => setMobileMenuOpen((isOpen) => !isOpen)}
+            aria-controls="main-navigation"
+            onClick={() => {
+              const nextOpen = !mobileMenuOpen;
+              setMobileMenuOpen(nextOpen);
+              if (!nextOpen) {
+                setServicesOpen(false);
+                setIndustriesOpen(false);
+              }
+            }}
           >
             <span></span><span></span>
           </button>
 
           <nav
+            id="main-navigation"
             className={mobileMenuOpen ? "nav-links is-open" : "nav-links"}
             aria-label="Main navigation"
           >
@@ -170,6 +258,9 @@ export function Header() {
                 {item.label}
               </NavLink>
             ))}
+            <Link className="mobile-menu-contact" to="/contact">
+              Contact us
+            </Link>
           </nav>
         </div>
 
