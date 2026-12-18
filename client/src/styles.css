@@ -270,7 +270,7 @@ button:hover .arrow {
   stroke: none;
 }
 .brand-us {
-  color: var(--slate);
+  color: var(--muted);
 }
 .nav-links {
   display: flex;
@@ -2218,7 +2218,7 @@ button:hover .arrow {
 }
 .cta-banner-copy .eyebrow {
   margin-bottom: 12px;
-  color: var(--slate);
+  color: var(--paper);
 }
 
 .cta-banner-copy h2 {
@@ -2261,7 +2261,7 @@ button:hover .arrow {
 .contact-copy > p:not(.eyebrow) {
   max-width: 43ch;
   margin: 17px 0 24px;
-  color: var(--muted);
+  color: var(--text);
   font-size: 14px;
 }
 .contact-details {
@@ -4470,7 +4470,7 @@ button:hover .arrow {
 }
 .nav-dropdown-icon {
   flex: 0 0 auto;
-  color: var(--slate);
+  color: var(--ink);
   transition: transform 0.2s var(--ease);
 }
 .nav-services.is-open .nav-dropdown-icon {
@@ -4533,7 +4533,7 @@ button:hover .arrow {
   text-align: left;
 }
 .nav-industry-category-trigger { cursor: pointer; }
-.nav-category-chevron { flex: 0 0 auto; color: var(--slate); }
+.nav-category-chevron { flex: 0 0 auto; color: var(--ink); }
 .nav-industry-category:hover > .nav-industry-category-trigger,
 .nav-industry-category:focus-within > .nav-industry-category-trigger,
 .nav-industry-category.is-open > .nav-industry-category-trigger {

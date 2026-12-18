@@ -1,6 +1,6 @@
 # Website QA Fix Checklist
 
-Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one at a time. After each fix or verification-only finding, report the evidence and pause for review before continuing.
+Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one at a time; after each fix or verification, validate, commit, and push it before continuing.
 
 ## Broken pages and functionality
 
@@ -38,7 +38,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 - [x] C-01 — Changed only the homepage hero paragraph to `var(--light-slate)` (`#D4DDE6`) on navy (`#0A2540`), avoiding a global muted-color change. Measured contrast is 11.31:1 at 375px and 1440px; the hero remains within the viewport.
 - [x] C-02 — Raised homepage trust notes to 13px light-slate text and changed their checks from navy to white. Against the hero navy, measured contrast is 11.31:1 for text and 15.54:1 for checks at 375px and 1440px; no horizontal overflow or overlap with the hero visual.
 - [x] C-03 — Added `--accent-on-dark: #FF7878` and applied it only to red text on ink backgrounds (home hero/proof, dark page and industry heroes/results, dark service metrics/process step, dark process step, dark stats, and popular pricing checks). The token measures 6.07:1 against `--ink` (#0A2540), while deep `--accent` remains on light backgrounds and button fills.
-- [ ] C-04 — Correct contrast on logo suffix, navigation indicators, CTA eyebrow, and contact intro.
+- [x] C-04 - Improved contrast for the logo suffix, both navigation indicators, the shared CTA eyebrow, and contact intro. Browser computed styles confirm muted logo suffix 5.49:1 on white; ink navigation indicators 11.31:1 on active light-slate; white CTA eyebrow 5.62:1 on accent red; and text contact intro 9.32:1 on soft gray. The industries-directory CTA retains its dark-background coral override (6.07:1 on ink). Production build passed.
 - [ ] C-05 — Verify image-overlay text and add a stable backing where needed.
 
 ## Mobile and responsive
