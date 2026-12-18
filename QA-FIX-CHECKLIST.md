@@ -36,7 +36,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 ## Colour and contrast
 
 - [x] C-01 — Changed only the homepage hero paragraph to `var(--light-slate)` (`#D4DDE6`) on navy (`#0A2540`), avoiding a global muted-color change. Measured contrast is 11.31:1 at 375px and 1440px; the hero remains within the viewport.
-- [ ] C-02 — Improve trust-note text and checkmark contrast.
+- [x] C-02 — Raised homepage trust notes to 13px light-slate text and changed their checks from navy to white. Against the hero navy, measured contrast is 11.31:1 for text and 15.54:1 for checks at 375px and 1440px; no horizontal overflow or overlap with the hero visual.
 - [ ] C-03 — Add a lighter red token for emphasis on dark surfaces only.
 - [ ] C-04 — Correct contrast on logo suffix, navigation indicators, CTA eyebrow, and contact intro.
 - [ ] C-05 — Verify image-overlay text and add a stable backing where needed.

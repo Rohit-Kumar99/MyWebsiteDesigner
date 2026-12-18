@@ -370,8 +370,8 @@ button:hover .arrow {
   flex-wrap: wrap;
   gap: 9px 17px;
   margin-top: 23px;
-  color: var(--muted);
-  font-size: 12px;
+  color: var(--light-slate);
+  font-size: 13px;
 }
 .trust-notes span {
   display: inline-flex;
@@ -379,7 +379,7 @@ button:hover .arrow {
   gap: 5px;
 }
 .trust-notes i {
-  color: var(--ink);
+  color: var(--paper);
   font-size: 14px;
   font-style: normal;
 }
@@ -3694,7 +3694,7 @@ button:hover .arrow {
   }
   .trust-notes {
     gap: 8px 12px;
-    font-size: 12px;
+    font-size: 13px;
   }
   .hero-art {
     min-height: 0;
@@ -4212,7 +4212,7 @@ button:hover .arrow {
     font-size: 14px;
   }
   .trust-notes {
-    font-size: 12px;
+    font-size: 13px;
   }
   .client-result > span {
     font-size: 12px;
