@@ -9,6 +9,7 @@
   --pale: #f8fafc;
   --light-slate: #d4dde6;
   --accent: #c62828;
+  --accent-on-dark: #ff7878;
   --slate: #93a2b3;
   --head: "Poppins", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
   --body: "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
@@ -350,6 +351,9 @@ button:hover .arrow {
 .hero-copy h1 {
   max-width: 670px;
   color: var(--paper);
+}
+.hero-copy h1 em {
+  color: var(--accent-on-dark);
 }
 .hero-lede {
   max-width: 560px;
@@ -1024,7 +1028,7 @@ button:hover .arrow {
 }
 .proof-card:nth-child(1) > b,
 .proof-card:nth-child(5) > b {
-  color: var(--accent);
+  color: var(--accent-on-dark);
 }
 .proof-card:nth-child(1) h3,
 .proof-card:nth-child(5) h3 {
@@ -1509,7 +1513,7 @@ button:hover .arrow {
   background: var(--ink);
 }
 .cta-banner.industry-directory-cta .cta-banner-copy .eyebrow {
-  color: var(--accent);
+  color: var(--accent-on-dark);
 }
 .cta-banner.industry-directory-cta .cta-banner-copy h2 {
   max-width: 1200px;
@@ -1544,7 +1548,7 @@ button:hover .arrow {
   max-width: 980px;
 }
 .industry-detail-hero h1 em {
-  color: var(--accent);
+  color: var(--accent-on-dark);
   font-style: normal;
 }
 .industry-detail-hero .page-hero-copy {
@@ -1669,7 +1673,7 @@ button:hover .arrow {
   color: var(--paper);
 }
 .industry-results .industry-heading .eyebrow {
-  color: var(--accent);
+  color: var(--accent-on-dark);
 }
 .industry-results-grid {
   display: grid;
@@ -1681,7 +1685,7 @@ button:hover .arrow {
   border-top: 1px solid rgb(255 255 255 / 22%);
 }
 .industry-results-grid b {
-  color: var(--accent);
+  color: var(--accent-on-dark);
   font-size: clamp(2rem, 3.5vw, 3.2rem);
   letter-spacing: -0.04em;
 }
@@ -1826,7 +1830,7 @@ button:hover .arrow {
   color: var(--light-slate);
 }
 .industry-plan-card li span {
-  color: var(--accent);
+  color: var(--accent-on-dark);
   font-weight: 700;
 }
 .industry-plan-card .button {
@@ -1943,6 +1947,9 @@ button:hover .arrow {
 
 .process-card:nth-child(4) p {
   color: var(--slate);
+}
+.process-card:nth-child(4) .step-number {
+  color: var(--accent-on-dark);
 }
 
 .step-number {
@@ -2442,14 +2449,14 @@ button:hover .arrow {
   color: var(--paper);
 }
 .page-hero-dark .eyebrow {
-  color: var(--accent);
+  color: var(--accent-on-dark);
 }
 .page-hero-dark h1 {
   color: var(--paper);
 
 }
 .page-hero-dark h1 em {
-  color: var(--accent);
+  color: var(--accent-on-dark);
   line-height: 1.15;
 }
 .page-hero-dark .page-hero-copy {
@@ -2620,7 +2627,7 @@ button:hover .arrow {
   border-right: 0;
 }
 .service-result > b {
-  color: var(--accent);
+  color: var(--accent-on-dark);
   font-family: var(--head);
   font-size: clamp(35px, 4vw, 48px);
   line-height: 1.1;
@@ -2652,6 +2659,9 @@ button:hover .arrow {
 
 .service-process-step:nth-child(4) h3 {
   color: var(--paper);
+}
+.service-process-step:nth-child(4) > span {
+  color: var(--accent-on-dark);
 }
 
 
@@ -2901,7 +2911,7 @@ button:hover .arrow {
 }
 
 .about-stat-row b {
-  color: var(--accent);
+  color: var(--accent-on-dark);
   font-family: var(--head);
   font-size: 25px;
 }
@@ -3099,7 +3109,7 @@ button:hover .arrow {
   color: var(--slate);
 }
 .plan-card.popular li span {
-  color: var(--accent);
+  color: var(--accent-on-dark);
 }
 .plan-card.popular .button:hover {
   background: var(--paper);
