@@ -26,9 +26,6 @@ export function CaseArt({ item, index, imageSizes = "100vw" }) {
       <span className="case-art-label">
         {item.industry} / {String(index + 1).padStart(2, "0")}
       </span>
-      <div className="case-art-pill">
-        DESIGNED TO GROW <b aria-hidden="true">&#8599;</b>
-      </div>
     </div>
   );
 }
