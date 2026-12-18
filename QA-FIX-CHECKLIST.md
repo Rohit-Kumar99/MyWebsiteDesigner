@@ -43,7 +43,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 
 ## Mobile and responsive
 
-- [ ] R-01 — Give interactive targets at least 44px hit areas.
+- [x] R-01 — Raised the audited mobile links and controls to 44×44px minimum hit areas, including navigation, icon actions, text links, work filters, pricing controls, testimonial dots, FAQ triggers, footer links, assessment back, and modal close. Browser checks at 375px across Home, About, Our Work, Pricing, Contact, Assessment, Services, and Industry routes found no visible undersized targets after the fix.
 - [ ] R-02 — Add mobile-menu contact access, backdrop, scroll lock, and close-icon state.
 - [ ] R-03 — Make the mobile header compact and prevent it covering headings.
 - [ ] R-04 — Check for horizontal overflow at 600–800px and fix only reproduced cases.

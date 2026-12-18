@@ -4806,3 +4806,101 @@ button:hover .arrow {
     min-height: 230px;
   }
 }
+
+@media (max-width: 960px) {
+  .brand,
+  .nav-links > a:not(.button),
+  .nav-links .button,
+  .nav-services-trigger,
+  .nav-services-menu a,
+  .nav-industry-category-trigger,
+  .nav-services-menu .nav-all-industries-link,
+  .nav-industry-submenu a,
+  .nav-action-cta,
+  .text-link,
+  .industries-directory-link,
+  .hero-video-caption a,
+  .industry-tags a,
+  .industry-breadcrumbs a,
+  .contact-details a,
+  .footer-brand > a:not(.brand),
+  .footer-grid > div > a:not(.brand),
+  .footer-bottom a,
+  .filter-pills button,
+  .pricing-categories button,
+  .cadence-switch button,
+  .faq-list summary,
+  .back-step {
+    min-height: 44px;
+  }
+
+  .nav-icon-link,
+  .menu-toggle,
+  .icon-button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .industry-tags a,
+  .industry-breadcrumbs a {
+    min-width: 44px;
+    padding-block: 10px;
+  }
+
+  .footer-grid > div > a:not(.brand),
+  .footer-bottom a,
+  .back-step {
+    min-width: 44px;
+  }
+
+  .filter-pills button {
+    min-width: 44px;
+  }
+
+  .industry-pricing-footnote a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .hero-video-caption a,
+  .contact-details a,
+  .footer-brand > a:not(.brand),
+  .footer-grid > div > a:not(.brand),
+  .footer-bottom a,
+  .back-step {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .footer-grid > div > a:not(.brand) {
+    margin-block: 0;
+  }
+
+  .quote-dots button {
+    display: grid;
+    width: 44px;
+    height: 44px;
+    place-items: center;
+    background: transparent;
+  }
+
+  .quote-dots button::before {
+    width: 29px;
+    height: 3px;
+    background: var(--line);
+    content: "";
+  }
+
+  .quote-dots button.active {
+    background: transparent;
+  }
+
+  .quote-dots button.active::before {
+    background: var(--ink);
+  }
+
+  .form-footer .button {
+    min-height: 44px;
+  }
+}
