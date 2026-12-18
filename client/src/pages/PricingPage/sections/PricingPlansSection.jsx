@@ -30,7 +30,7 @@ export function PricingPlansSection() {
               <h2>{item.name}</h2>
               <p className="plan-price">{item.price}<small>{cadence === "monthly" ? "/mo" : ""}</small></p>
               <span className="plan-note">{cadence === "once" ? "One-time · No hidden fees" : "Monthly · Cancel anytime"}</span>
-              <ul>{item.features.map((feature) => <li key={feature}><span>✓</span>{feature}</li>)}</ul>
+              <ul>{item.features.map((feature) => <li key={feature}><span aria-hidden="true">✓</span>{feature}</li>)}</ul>
               <ButtonLink to={`/contact?service=${encodeURIComponent(category)}&budget=${encodeURIComponent(item.price)}`} secondary={!item.popular}>Get started <Arrow /></ButtonLink>
             </article>
           ))}

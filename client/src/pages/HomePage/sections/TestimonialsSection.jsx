@@ -10,7 +10,7 @@ export function TestimonialsSection({ activeQuote, setActiveQuote }) {
           title="Trusted by business owners across America."
           centered
         />
-        <div className="quote-mark">“</div>
+        <div className="quote-mark" aria-hidden="true">“</div>
         <div className="quote-stage" aria-live="polite">
           {testimonials.map((quote, idx) => (
             <article
@@ -21,7 +21,7 @@ export function TestimonialsSection({ activeQuote, setActiveQuote }) {
               <div className="quote-author">
                 <span className="avatar">{quote.initials}</span>
                 <span><b>{quote.name}</b><small>{quote.title}</small></span>
-                <span className="stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span className="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
               </div>
             </article>
           ))}

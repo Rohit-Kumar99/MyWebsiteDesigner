@@ -15,9 +15,9 @@ export function HomeHeroSection() {
             <ButtonLink to="/our-work" secondary>See our work <Arrow /></ButtonLink>
           </div>
           <div className="trust-notes">
-            <span><i>✓</i> No long-term contracts</span>
-            <span><i>✓</i> 30-day money-back guarantee</span>
-            <span><i>✓</i> Delivered in 21 days</span>
+            <span><i aria-hidden="true">✓</i> No long-term contracts</span>
+            <span><i aria-hidden="true">✓</i> 30-day money-back guarantee</span>
+            <span><i aria-hidden="true">✓</i> Delivered in 21 days</span>
           </div>
         </div>
         <HeroVisual />

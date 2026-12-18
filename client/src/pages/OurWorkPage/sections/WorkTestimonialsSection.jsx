@@ -13,7 +13,7 @@ export function WorkTestimonialsSection() {
         <div className="testimonial-cards">
           {workTestimonials.map((item) => (
             <article className="testimonial-card" key={item.name}>
-              <span className="stars" aria-label="5 out of 5 stars">★★★★★</span>
+              <span className="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
               <blockquote>“{item.quote}”</blockquote>
               <div className="testimonial-attribution">
                 <span className="testimonial-avatar" aria-hidden="true">{item.initials}</span>

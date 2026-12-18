@@ -60,7 +60,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 - [x] A-01 - Added a keyboard-visible skip link and a focusable `main#main-content` target to every page template. Browser keyboard checks confirm Tab reaches the visible skip link first and Enter moves focus to the main region; all 39 route declarations render exactly one matching main target. Production build passed.
 - [x] A-02 - Verified the existing portfolio artwork treatment: each Home and Our Work image sits inside `aria-hidden="true"`, has empty alt text, and its enclosing results button has an accessible name. Browser checks confirm all 2 Home cards and all 6 Our Work cards meet this pattern; no code change was needed.
 - [x] A-03 - Fixed the pricing heading jump by changing plan titles from H3 to H2 and updating only the matching styles. Heading checks across all 39 routes confirm exactly one H1 per route and no skipped levels; pricing plan typography remains 16px with no overflow. Production build passed.
-- [ ] A-04 — Hide remaining decorative text glyphs from assistive technology.
+- [x] A-04 - Marked the redundant Home hero and pricing checkmarks decorative, hid the standalone testimonial quote mark, and gave star-rating groups an image role with one accessible "5 out of 5 stars" name. Service and industry plan checkmarks were already `aria-hidden`. Browser checks across Home, Our Work, Pricing, Web Design, and Real Estate confirm the attributes. Production build passed.
 
 ## SEO and metadata
 
