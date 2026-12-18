@@ -1948,18 +1948,18 @@ button:hover .arrow {
   padding: 22px 22px 12px 12px;
 }
 
-.process-card:nth-child(4) {
+.about-process-section .process-card:nth-child(4) {
   background-color: var(--ink);
 }
 
-.process-card:nth-child(4) h3 {
+.about-process-section .process-card:nth-child(4) h3 {
   color: var(--paper);
 }
 
-.process-card:nth-child(4) p {
+.about-process-section .process-card:nth-child(4) p {
   color: var(--slate);
 }
-.process-card:nth-child(4) .step-number {
+.about-process-section .process-card:nth-child(4) .step-number {
   color: var(--accent-on-dark);
 }
 

@@ -17,7 +17,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 - [x] D-03 — Added a shared page-gutter token and aligned the navigation shell, brand, and primary CTA to the hero content edges. Browser measurements at 1440, 1081, 800, and 375px confirm matching content edges and no horizontal overflow; all six desktop navigation entries remain visible. Production build passed.
 - [x] D-04 — Reduced bottom spacing after the home work and industries sections from 112px to 64px on desktop and 48px on mobile; reduced the assessment-to-contact spacing on Home only. The contact heading gap fell from 226px to 148px at 1440px and from 160px to 116px at 630px. Browser checks found no horizontal overflow; production build passed.
 - [x] D-05 — Preserved both stats sections and all values. In the two-column mobile/tablet stats layout, the fifth metric now spans the full row with centered content; browser checks at 630px and 375px confirm all five metrics remain visible, the separate six-card proof grid is unchanged, and no horizontal overflow. Production build passed.
-- [ ] D-06 — Remove the permanent dark state from home process step 04; preserve service-process styling.
+- [x] D-06 — Scoped the dark fourth-step treatment to the About process, so Home step 04 now matches the other Home steps. Verified computed background and text colors on Home, About, and Web Design; About and service-process styling remain unchanged. Production build passed.
 - [x] D-07 — Home contact and CTA headings are now distinct; retain the CTA before the footer.
 - [ ] D-08 — Hold portfolio image replacement until approved client screenshots or URLs are provided.
 - [ ] D-09 — Verify and correct assessment graphic clipping at tablet widths.
