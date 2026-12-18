@@ -65,7 +65,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 ## SEO and metadata
 
 - [x] S-01 — Added an SVG favicon and 180×180 PNG Apple touch icon derived from the existing browser-window brand mark; linked both in the app document. Build output and local HTTP responses confirm both assets are present.
-- [ ] S-02 — Add Open Graph and Twitter metadata with a branded share image.
+- [x] S-02 — Added Open Graph and Twitter large-image metadata plus a locally hosted 1200×630 branded PNG using the approved palette, logo motif, and existing homepage tagline. No client-results claims or downloaded third-party media were added.
 - [ ] S-03 — Add `robots.txt` and `sitemap.xml` for public routes.
 - [ ] S-04 — Add production-domain canonical metadata, route-aware where appropriate.
 - [x] S-05 — Broken internal links resolved by the Vercel route fix; no code change.
