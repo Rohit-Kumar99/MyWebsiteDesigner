@@ -53,7 +53,7 @@ export const stats = [
 ];
 
 export const clients = [
-  { name: "Premier Realty Group", place: "Dallas, TX", result: "+340%" },
+  { name: "Premier Realty Group", place: "Austin, TX", result: "+340%" },
   { name: "Peak HVAC Services", place: "Phoenix, AZ", result: "2.4×" },
   { name: "Meridian Law Group", place: "Chicago, IL", result: "4×" },
   { name: "FitLife Gym", place: "Denver, CO", result: "3.1×" },
@@ -187,7 +187,7 @@ export const testimonials = [
     quote:
       "We went from 3 website leads a month to over 40 in 60 days. The site they built looks better than anything I'd seen in our market, and it actually converts. The ROI was immediate — I wish I'd done this three years ago.",
     name: "James Thornton",
-    title: "Managing Broker, Premier Realty Group · Dallas, TX",
+    title: "Managing Broker, Premier Realty Group · Austin, TX",
     initials: "JT",
   },
 ];
