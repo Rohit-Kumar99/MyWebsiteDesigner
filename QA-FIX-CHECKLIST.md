@@ -14,7 +14,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 
 - [x] D-01 — Moved the shared white background and shadow to `.nav-shell`, removed the separate backgrounds and shadows from `.nav-primary` and `.nav-actions`, and kept the mobile shell rounded. Browser inspection at 375, 630, 1081, and 1440px confirms a continuous bar and all six links fit without horizontal overflow.
 - [x] D-02 — Removed the duplicated announcement message and its extra CTA; retained the primary navigation CTA. Repositioned the header shell to the top and adjusted the reserved header height at desktop, tablet, and mobile widths.
-- [ ] D-03 — Align hero and header content to the same container.
+- [x] D-03 — Added a shared page-gutter token and aligned the navigation shell, brand, and primary CTA to the hero content edges. Browser measurements at 1440, 1081, 800, and 375px confirm matching content edges and no horizontal overflow; all six desktop navigation entries remain visible. Production build passed.
 - [ ] D-04 — Correct verified spacing outliers with a consistent spacing rhythm.
 - [ ] D-05 — Preserve both stats sections per user choice; adjust the five-item grid so it has no stranded final tile.
 - [ ] D-06 — Remove the permanent dark state from home process step 04; preserve service-process styling.

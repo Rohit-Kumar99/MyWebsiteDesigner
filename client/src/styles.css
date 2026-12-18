@@ -1,4 +1,5 @@
 :root {
+  --page-gutter: 20px;
   --ink: #0a2540;
   --ink-2: #33414f;
   --text: #33414f;
@@ -55,8 +56,7 @@ svg {
   color: var(--ink);
 }
 .container {
-
-  padding: 20px;
+  padding: 20px var(--page-gutter);
 }
 .section {
   padding: 112px 0;
@@ -4222,7 +4222,7 @@ button:hover .arrow {
 
 @media (max-width: 380px) {
   .container {
-    padding-inline: 14px;
+    padding-inline: var(--page-gutter);
   }
   .hero-actions .button {
     padding: 10px 11px;
@@ -4304,7 +4304,7 @@ button:hover .arrow {
 
   left: 50%;
   display: grid;
-  width: min(1690px, calc(100% - 11.8vw));
+  width: calc(100% - 2 * var(--page-gutter));
   height: 88px;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
@@ -4334,7 +4334,7 @@ button:hover .arrow {
   position: relative;
   min-width: 0;
   gap: 28px;
-  padding: 0 17px;
+  padding: 0 17px 0 0;
 }
 .nav-primary .brand {
   flex: 0 0 auto;
@@ -4501,7 +4501,7 @@ button:hover .arrow {
 }
 .nav-actions {
   gap: 21px;
-  padding: 0 18px 0 24px;
+  padding: 0 0 0 24px;
 }
 .nav-icon-link {
   display: grid;
@@ -4536,12 +4536,12 @@ button:hover .arrow {
 
 @media (min-width: 961px) and (max-width: 1200px) {
   .nav-shell {
-    width: calc(100% - 48px);
+    width: calc(100% - 2 * var(--page-gutter));
     gap: 10px;
   }
   .nav-primary {
     gap: 14px;
-    padding-inline: 12px;
+    padding: 0 12px 0 0;
   }
   .nav-primary .brand {
     gap: 6px;
@@ -4564,7 +4564,7 @@ button:hover .arrow {
   }
   .nav-actions {
     gap: 8px;
-    padding-inline: 12px;
+    padding: 0 0 0 12px;
   }
   .nav-icon-link {
     width: 22px;
@@ -4580,7 +4580,7 @@ button:hover .arrow {
     height: 76px;
   }
   .nav-shell {
-    width: calc(100% - 48px);
+    width: calc(100% - 2 * var(--page-gutter));
     height: 76px;
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 12px;
@@ -4688,16 +4688,19 @@ button:hover .arrow {
   }
   .nav-actions {
     gap: 15px;
-    padding-inline: 17px;
+    padding: 0 0 0 17px;
   }
 }
 @media (max-width: 700px) {
+  :root {
+    --page-gutter: 18px;
+  }
   .site-header {
     height: 58px;
   }
   .nav-shell {
     top: 0;
-    width: calc(100% - 28px);
+    width: calc(100% - 2 * var(--page-gutter));
     height: 58px;
     gap: 8px;
   }
@@ -4709,7 +4712,7 @@ button:hover .arrow {
   .nav-primary {
     flex: 1 1 auto;
     gap: 4px;
-    padding: 0 8px 0 12px;
+    padding: 0 8px 0 0;
   }
   .nav-primary .brand {
     gap: 6px;
@@ -4735,7 +4738,7 @@ button:hover .arrow {
   .nav-actions {
     flex: 0 0 auto;
     gap: 0;
-    padding: 0 7px;
+    padding: 0;
   }
   .nav-icon-link {
     display: none;
@@ -4947,5 +4950,11 @@ button:hover .arrow {
 
   .form-footer .button {
     min-height: 44px;
+  }
+}
+
+@media (max-width: 380px) {
+  :root {
+    --page-gutter: 14px;
   }
 }
