@@ -4247,33 +4247,11 @@ button:hover .arrow {
 .site-header {
   position: relative;
   z-index: 30;
-  height: 106px;
+  height: 88px;
   border: 0;
   background: transparent;
   backdrop-filter: none;
 }
-.announcement-bar {
-  display: flex;
-  height: 78px;
-
-  align-items: center;
-  justify-content: center;
-  background: var(--soft);
-  color: var(--ink);
-}
-.announcement-inner {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 28px;
-  padding: 0 20px;
-}
-.announcement-inner > span {
-  font-family: var(--head);
-  font-size: 16px;
-  letter-spacing: 0.01em;
-}
-.announcement-cta,
 .nav-action-cta {
   display: inline-flex;
   min-height: 43px;
@@ -4292,7 +4270,6 @@ button:hover .arrow {
     background 0.2s ease,
     transform 0.2s ease;
 }
-.announcement-cta:hover,
 .nav-action-cta:hover {
   background: var(--ink-2);
   color: #fff;
@@ -4300,7 +4277,7 @@ button:hover .arrow {
 }
 .nav-shell {
   position: absolute;
-  top: 78px;
+  top: 0;
 
   left: 50%;
   display: grid;
@@ -4576,6 +4553,9 @@ button:hover .arrow {
 }
 
 @media (max-width: 960px) {
+  .site-header {
+    height: 76px;
+  }
   .nav-shell {
     width: calc(100% - 48px);
     height: 76px;
@@ -4668,25 +4648,10 @@ button:hover .arrow {
 }
 @media (max-width: 700px) {
   .site-header {
-    height: 94px;
-  }
-  .announcement-bar {
-    height: 62px;
-  }
-  .announcement-inner {
-    gap: 10px;
-    padding: 0 12px;
-  }
-  .announcement-inner > span {
-    font-size: 12px;
-  }
-  .announcement-cta {
-    min-height: 39px;
-    padding: 0 14px;
-    font-size: 14px;
+    height: 58px;
   }
   .nav-shell {
-    top: 78px;
+    top: 0;
     width: calc(100% - 28px);
     height: 58px;
     gap: 8px;

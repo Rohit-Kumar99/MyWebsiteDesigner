@@ -41,12 +41,6 @@ export function Header() {
 
   return (
     <header className={`site-header${pinned ? " is-pinned" : ""}`}>
-      <div className="announcement-bar">
-        <div className="announcement-inner">
-          <span>The website your business deserves.</span>
-          <Link className="announcement-cta" to="/contact">Start now</Link>
-        </div>
-      </div>
       <div className="nav-shell" ref={navShellRef}>
         <div className="nav-primary">
           <Link className="brand" to="/" aria-label="MyWebsiteDesigner.US home">
