@@ -23,7 +23,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 - [x] D-09 — Resized and contained the decorative assessment score/orbits on compact layouts, with reserved card space to avoid covering copy. At 700, 630, 600, 375, and 320px, the score and all three orbit bounds stay inside the card, do not overlap text, and cause no horizontal overflow; 701px and 800px layouts remain contained. Production build passed.
 - [ ] D-10 — Hold video replacement until mentor approves footage; keep current external video.
 - [x] D-11 — Added a shared hand-authored `LineIcon` SVG component and replaced glyph icons in Home service/industry cards, the industry directory, navigation dropdowns, breadcrumb separators, and decorative arrows. No icon package was added. Browser checks confirm all 25 directory icons render, all six navigation entries remain, the assessment quiz arrows render at 375px, and no overflow; production build passed.
-- [ ] D-12 — Remove or replace the misleading person/account icon in the header.
+- [x] D-12 — Removed the person-shaped team link because About is already a labeled text navigation item. Browser checks at 1440, 1081, 800, and 375px confirm About remains accessible, the email icon and Start now CTA remain visible, the CTA stays aligned with the page gutter, and there is no overflow. Production build passed.
 
 ## Typography
 

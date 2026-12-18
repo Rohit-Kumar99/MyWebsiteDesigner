@@ -269,9 +269,6 @@ export function Header() {
           <a className="nav-icon-link" href="mailto:info@mywebsitedesigner.us" aria-label="Email us" title="Email us">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.5h17v13h-17z"/><path d="m4 6 8 7 8-7"/></svg>
           </a>
-          <Link className="nav-icon-link" to="/about" aria-label="Meet our team" title="Meet our team">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M4.5 21v-1.8a7.5 7.5 0 0 1 15 0V21"/></svg>
-          </Link>
           <Link className="nav-action-cta" to="/contact">Start now</Link>
         </div>
       </div>
