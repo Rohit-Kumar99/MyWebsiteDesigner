@@ -1,5 +1,11 @@
 export const webDevelopmentContent = {
   name: "Web Development",
+  cta: {
+    eyebrow: "Need a site that can do more?",
+    title: "Build a faster website that is ready to grow.",
+    copy: "From custom features to essential integrations, we will create a reliable foundation for your next stage of business.",
+    buttonLabel: "Plan your build",
+  },
   hero: {
     eyebrow: "Web Development Services",
     titleBefore: "Expert ",

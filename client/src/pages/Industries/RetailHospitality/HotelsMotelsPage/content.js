@@ -2,6 +2,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const hotelsContent = {
   name: "Hotel & Hospitality Web Design", shortName: "hospitality",
+  cta: {
+    eyebrow: "Ready to welcome more direct bookings?",
+    title: "Help travelers picture their stay and book with confidence.",
+    copy: "Showcase rooms, amenities, and local highlights with a clear booking path that keeps your property front and center.",
+    buttonLabel: "Plan your hotel website",
+  },
   hero: { eyebrow: "Hotel & Accommodation Web Design", before: "Web Design for ", accent: "Hotels & Motels", after: " and Boutique Accommodations", copy: "We help hospitality properties reduce OTA dependency with a website that drives direct bookings, showcases what makes your property special, and brings guests back.", primary: "Get a Free Hotel Site Audit", secondary: "See Our Work" },
   metrics: [{ value: "28%", label: "average OTA commission saved via direct bookings" }, { value: "120+", label: "U.S. hotel and hospitality sites launched" }, { value: "55%", label: "average increase in direct booking revenue" }, { value: "30 days", label: "post-launch support included" }],
   problems: { eyebrow: "Why Hotels Come to Us", title: "Stop losing 20–30% of every booking to Booking.com and Expedia", copy: "OTAs can help guests discover you, but they should not be your only booking channel. A strong direct-booking site helps shift that balance.", items: [

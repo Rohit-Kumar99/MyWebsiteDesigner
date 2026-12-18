@@ -2,6 +2,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const photographersContent = {
   name: "Photography Web Design", shortName: "photography",
+  cta: {
+    eyebrow: "Ready to turn your portfolio into bookings?",
+    title: "Let your images make a lasting first impression.",
+    copy: "Present your galleries, packages, and booking details in a fast-loading portfolio that makes it easy to inquire.",
+    buttonLabel: "Plan your photography website",
+  },
   hero: { eyebrow: "Photography & Creative Studio Web Design", before: "Web Design for ", accent: "Photographers", after: " & Creative Studios", copy: "We build portfolio websites that do what Instagram can't — turn visitors into paying clients with galleries, pricing, and booking tools designed to close.", primary: "Get a Free Portfolio Review", secondary: "View Our Work" },
   metrics: [{ value: "92%", label: "of clients check a photographer's website before booking" }, { value: "130+", label: "photographer and creative studio sites launched" }, { value: "3×", label: "average increase in booking inquiries" }, { value: "100%", label: "mobile-optimized portfolio galleries" }],
   problems: { eyebrow: "The Real Problem", title: "Your photography is stunning — your website should do more work", copy: "A strong portfolio needs a clear way for prospective clients to understand your services, pricing, and booking process.", items: [

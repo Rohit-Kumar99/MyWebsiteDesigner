@@ -2,6 +2,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const dentalContent = {
   name: "Dental Practice Web Design", shortName: "dental",
+  cta: {
+    eyebrow: "Ready to welcome more patients?",
+    title: "Turn local searches into confident first visits.",
+    copy: "Show patients what to expect, introduce your team, and make appointment requests simple from any device.",
+    buttonLabel: "Plan your dental website",
+  },
   hero: { eyebrow: "Dental Practice Web Design", before: "Web Design for Dental Practices", accent: " That Fill Your Schedule", after: "", copy: "A dental website that ranks on Google, showcases smile transformations, and lets new patients book — all before they ever pick up the phone." },
   metrics: [{ value: "77%", label: "of patients choose their dentist based on website quality" }, { value: "2.9×", label: "average new-patient growth after redesign" }, { value: "4.9★", label: "average Google rating across dental clients" }],
   problems: { title: "Why Dental Practices Lose Patients Online", copy: "In a city with dozens of dental offices, your website can be the deciding factor. These are common gaps that make patients choose another practice.", items: [

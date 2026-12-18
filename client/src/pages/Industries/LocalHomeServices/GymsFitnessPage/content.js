@@ -2,6 +2,12 @@
 
 export const gymsContent = {
   name: "Gym & Fitness Web Design", shortName: "fitness",
+  cta: {
+    eyebrow: "Ready to grow your membership?",
+    title: "Turn local interest into stronger sign-ups.",
+    copy: "Make classes, membership options, and trial offers easy to discover so prospective members know how to get started.",
+    buttonLabel: "Grow your fitness business",
+  },
   hero: { eyebrow: "Gym & Fitness Web Design", before: "Web Design for ", accent: "Gyms & Fitness", after: " Studios", copy: "Turn your facility, classes, and community into a reason to join. We build mobile-first fitness websites that make it easy to explore memberships and take the first step." },
   metrics: [{ value: "3.1×", label: "more membership signups for FitLife Gym" }, { value: "620", label: "members reached in one client story" }, { value: "Mobile-first", label: "class and membership browsing" }],
   problems: { title: "Why Gym Websites Don't Convert Visitors Into Members", copy: "Prospective members compare facilities, classes, and prices before committing. Give them a clear way to try your gym.", items: [

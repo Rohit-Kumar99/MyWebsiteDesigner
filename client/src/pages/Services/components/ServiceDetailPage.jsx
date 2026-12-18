@@ -142,7 +142,7 @@ export function ServiceDetailPage({ content }) {
             </div>
           </div>
         </section>
-        <CtaBanner />
+        <CtaBanner {...content.cta} />
       </main>
     </>
   );

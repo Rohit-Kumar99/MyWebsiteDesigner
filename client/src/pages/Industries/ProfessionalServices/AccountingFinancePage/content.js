@@ -2,6 +2,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const accountingContent = {
   name: "Accounting & Finance Web Design", shortName: "accounting and finance",
+  cta: {
+    eyebrow: "Ready to attract better-fit clients?",
+    title: "Make your expertise easier to find and trust.",
+    copy: "Explain your services, specialties, and client process with a clear website that makes it easy to start a conversation.",
+    buttonLabel: "Plan your firm website",
+  },
   hero: { eyebrow: "Accounting Firm Web Design", before: "Web Design for ", accent: "Accounting Firms", after: " & Financial Advisors", copy: "Win more tax clients, bookkeeping retainers, and advisory relationships with a website that positions your firm as the trusted authority in your market." },
   metrics: [{ value: "68%", label: "of clients choose their CPA based on an online search" }, { value: "210%", label: "average increase in consultation bookings after redesign" }, { value: "80+", label: "U.S. accounting and financial advisory firms trust our work" }],
   problems: { title: "Why Accounting Firm Websites Miss the Mark", copy: "Many CPA and accounting firm websites are invisible on Google or fail to convert visitors. We address the gaps that keep firms from growing online.", items: [

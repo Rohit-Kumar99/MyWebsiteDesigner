@@ -6,6 +6,12 @@
 export const hvacContent = {
   name: "HVAC & Plumbing Web Design",
   shortName: "HVAC and plumbing",
+  cta: {
+    eyebrow: "Need more qualified service calls?",
+    title: "Help nearby customers find and call you faster.",
+    copy: "Put your services, coverage area, and emergency contact options within easy reach on a fast, mobile-ready site.",
+    buttonLabel: "Plan your service website",
+  },
   hero: {
     eyebrow: "HVAC & Plumbing Web Design",
     before: "Web Design for ",

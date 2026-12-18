@@ -3,6 +3,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 export const nonprofitsContent = {
   name: "Nonprofit Web Design",
   shortName: "nonprofit",
+  cta: {
+    eyebrow: "Ready to bring more people behind your mission?",
+    title: "Turn your story into support and action.",
+    copy: "Help visitors understand your impact, find ways to give, and discover how they can take part in your work.",
+    buttonLabel: "Plan your nonprofit website",
+  },
   hero: {
     eyebrow: "Nonprofit Web Design",
     before: "Web Design for ",

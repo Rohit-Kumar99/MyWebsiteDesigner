@@ -2,6 +2,12 @@
 
 export const veterinaryContent = {
   name: "Veterinary Web Design", shortName: "veterinary",
+  cta: {
+    eyebrow: "Ready to help more pets get the care they need?",
+    title: "Make it easier for pet owners to choose your clinic.",
+    copy: "Introduce your providers, services, and appointment options in a reassuring website built for busy pet owners.",
+    buttonLabel: "Plan your clinic website",
+  },
   hero: { eyebrow: "Veterinary Web Design", before: "Web Design for ", accent: "Veterinary Clinics", after: " & Animal Hospitals", copy: "Help pet owners find you, book appointments online, and trust your practice before they ever walk in the door. We build websites that keep your schedule full." },
   metrics: [{ value: "88%", label: "of pet owners search online for a vet" }, { value: "2.7×", label: "avg increase in new patient signups" }, { value: "4.9★", label: "avg Google rating after launch" }, { value: "14 days", label: "average delivery time" }],
   problems: { eyebrow: "Pain Points We Solve", title: "Why Pet Owners Choose the Competitor Instead of You", copy: "Your skills as a vet speak for themselves — but if your website doesn't, you're losing patients every day.", items: [

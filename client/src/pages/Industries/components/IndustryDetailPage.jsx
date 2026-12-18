@@ -241,11 +241,7 @@ export function IndustryDetailPage({ content }) {
           </div>
         </section>
 
-        <CtaBanner
-          eyebrow={`Ready to grow your ${content.shortName.toLowerCase()} business?`}
-          title={`Build a website that works as hard as you do.`}
-          buttonLabel="Book a free discovery call"
-        />
+        <CtaBanner {...content.cta} />
       </main>
       <Footer />
     </>

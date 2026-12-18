@@ -2,6 +2,12 @@
 
 export const salonsContent = {
   name: "Salon & Spa Web Design", shortName: "salon and spa",
+  cta: {
+    eyebrow: "Ready to fill more appointment slots?",
+    title: "Turn service browsing into easy bookings.",
+    copy: "Present your services, pricing, and team beautifully, then guide clients to book the treatment that is right for them.",
+    buttonLabel: "Plan your salon website",
+  },
   hero: { eyebrow: "Salon & Spa Web Design", before: "Web Design for ", accent: "Salons & Spas", after: "", copy: "Show the experience, services, and people behind your salon. We build elegant, mobile-friendly websites that make it easy for clients to explore your work and book an appointment." },
   metrics: [{ value: "24/7", label: "online appointment availability" }, { value: "Mobile-first", label: "service discovery and booking" }, { value: "One tap", label: "from browsing to booking" }],
   problems: { title: "Why Salon Websites Leave Chairs Empty", copy: "Clients want to see your services, prices, and work before they book. Make that decision simple.", items: [

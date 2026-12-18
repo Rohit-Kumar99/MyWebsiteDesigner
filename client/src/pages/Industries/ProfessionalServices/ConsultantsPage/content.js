@@ -2,6 +2,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const consultantsContent = {
   name: "Consultant & Coach Web Design", shortName: "consulting",
+  cta: {
+    eyebrow: "Ready to turn your expertise into new opportunities?",
+    title: "Build authority and make the next step clear.",
+    copy: "Show your approach, client outcomes, and areas of expertise in a site that guides the right prospects to a discovery call.",
+    buttonLabel: "Plan your consulting website",
+  },
   hero: { eyebrow: "Consulting & Coaching Web Design", before: "Web Design for ", accent: "Consultants, Coaches", after: " & Business Advisors", copy: "Stop relying on referrals alone. A high-converting website positions you as the authority in your field and brings inbound clients to you — across all 50 states." },
   metrics: [{ value: "91%", label: "of B2B buyers research advisors online" }, { value: "2.6×", label: "average increase in inbound inquiry leads" }, { value: "$0", label: "ad spend needed with strong organic SEO" }, { value: "21 days", label: "average delivery time" }],
   problems: { eyebrow: "Pain Points We Solve", title: "Why Smart Consultants Still Struggle to Win Clients Online", copy: "Referrals matter, but a clear digital presence can build trust and bring the right clients to you consistently.", items: [

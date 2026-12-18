@@ -8,6 +8,7 @@ import { ProjectListingSection } from "./sections/ProjectListingSection.jsx";
 import { WorkTestimonialsSection } from "./sections/WorkTestimonialsSection.jsx";
 import { PortfolioSummarySection } from "./sections/PortfolioSummarySection.jsx";
 import { CtaBanner } from "../../components/CtaBanner.jsx";
+import { pageCtas } from "../../data/pageCtas.js";
 
 export function WorkPage() {
   const [selectedCase, setSelectedCase] = useState(null);
@@ -32,7 +33,7 @@ export function WorkPage() {
         <ProjectListingSection onOpen={setSelectedCase} />
         <WorkTestimonialsSection />
         <ContactSection />
-        <CtaBanner />
+        <CtaBanner {...pageCtas.ourWork} />
       </main>
       <Footer />
       <CaseDialog item={selectedCase} close={() => setSelectedCase(null)} />

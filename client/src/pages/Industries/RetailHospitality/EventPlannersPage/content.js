@@ -2,6 +2,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const eventsContent = {
   name: "Event Planner & Venue Web Design", shortName: "events",
+  cta: {
+    eyebrow: "Ready to book more memorable events?",
+    title: "Show what you create and make inquiries simple.",
+    copy: "Feature your portfolio, venues, and packages, then collect the event details you need to start planning.",
+    buttonLabel: "Plan your events website",
+  },
   hero: { eyebrow: "Event Planner & Venue Web Design", before: "Web Design for ", accent: "Event Planners", after: " & Venues", copy: "We build event and venue websites that showcase your best work, capture qualified leads, and give couples and corporate clients clear reasons to choose you.", primary: "Book a Free Discovery Call", secondary: "See Event Projects" },
   metrics: [{ value: "75%", label: "of couples find their venue or planner online first" }, { value: "80+", label: "U.S. event planners and venues with sites built" }, { value: "2×", label: "increase in qualified inquiry submissions" }, { value: "6 weeks", label: "typical project timeline" }],
   problems: { eyebrow: "Why Event Professionals Come to Us", title: "Your events are beautiful — your website should be too", copy: "Your website is your portfolio, sales team, and first impression in one. Make your work easy to explore and your inquiry path easy to use.", items: [

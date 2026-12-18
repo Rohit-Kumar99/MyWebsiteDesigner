@@ -2,6 +2,12 @@
 
 export const autoDealersContent = {
   name: "Auto Dealer Web Design", shortName: "auto dealership",
+  cta: {
+    eyebrow: "Ready to bring more buyers to your dealership?",
+    title: "Make it easier for shoppers to find their next vehicle.",
+    copy: "Showcase inventory, financing options, and test-drive requests in one fast, trusted experience.",
+    buttonLabel: "Plan your dealership website",
+  },
   hero: { eyebrow: "Auto Dealer Web Design", before: "Web Design for ", accent: "Auto Dealers", after: " & Dealerships", copy: "Put your inventory in front of local buyers with a dealership website that loads fast, showcases vehicles clearly, and turns browsing into test drives." },
   metrics: [{ value: "Inventory", label: "available to browse beyond showroom hours" }, { value: "Finance", label: "information in the shopping journey" }, { value: "Test drives", label: "easy to request online" }],
   problems: { title: "Why Dealership Websites Lose Buyers", copy: "Car shoppers compare inventory and financing online before they visit. Your website needs to help them choose you.", items: [

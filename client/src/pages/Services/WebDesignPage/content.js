@@ -1,5 +1,11 @@
 export const webDesignContent = {
   name: "Web Design",
+  cta: {
+    eyebrow: "Ready to make a stronger first impression?",
+    title: "Turn your website into your best salesperson.",
+    copy: "We will design a polished, mobile-first experience that earns trust and turns more visitors into qualified leads.",
+    buttonLabel: "Plan your website",
+  },
   hero: {
     eyebrow: "Web Design Services",
     titleBefore: "Professional ",

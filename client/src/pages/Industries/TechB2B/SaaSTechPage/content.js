@@ -2,6 +2,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const saasContent = {
   name: "SaaS & Tech Web Design", shortName: "SaaS and tech",
+  cta: {
+    eyebrow: "Ready to turn product interest into trials?",
+    title: "Give the right buyers a clearer path to say yes.",
+    copy: "Explain your product's value, build trust with proof, and guide visitors toward a trial or demo that fits your sales motion.",
+    buttonLabel: "Plan your SaaS website",
+  },
   hero: { eyebrow: "SaaS & Tech Web Design", before: "Web Design for ", accent: "SaaS Companies", after: " & Tech Startups", copy: "Your dev team built a great product. Now let a marketing-led design team build the website that sells it. Clear messaging, fast load times, and conversion paths turn visitors into trial users and paying customers.", primary: "Book a Free Discovery Call", secondary: "Explore Our Work" },
   metrics: [{ value: "3.5×", label: "avg increase in free trial signups after redesign" }, { value: "Sub-2s", label: "page load speed — critical for SaaS conversion" }, { value: "62%", label: "of SaaS buyers evaluate competitors in one sitting" }, { value: "21 days", label: "average delivery time" }],
   problems: { eyebrow: "Pain Points We Solve", title: "Why Your SaaS Website Isn't Converting Like It Should", copy: "A great product still needs clear messaging and a deliberate path from first visit to trial and paid account.", items: [

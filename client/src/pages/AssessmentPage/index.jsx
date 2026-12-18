@@ -4,6 +4,7 @@ import { Footer } from "../../components/SiteFooter.jsx";
 import { AssessmentQuizSection } from "./sections/AssessmentQuizSection.jsx";
 import { AssessmentScoreGuide } from "./sections/AssessmentScoreGuide.jsx";
 import { CtaBanner } from "../../components/CtaBanner.jsx";
+import { pageCtas } from "../../data/pageCtas.js";
 
 export function AssessmentPage() {
   return (
@@ -17,7 +18,7 @@ export function AssessmentPage() {
         <AssessmentQuizSection />
         <AssessmentScoreGuide />
         <ContactSection compact />
-        <CtaBanner />
+        <CtaBanner {...pageCtas.assessment} />
       </main>
       <Footer />
     </>

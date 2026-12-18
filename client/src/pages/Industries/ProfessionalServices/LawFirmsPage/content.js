@@ -2,6 +2,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const lawFirmsContent = {
   name: "Law Firm Web Design", shortName: "legal",
+  cta: {
+    eyebrow: "Ready to earn trust before the first consultation?",
+    title: "Turn more legal searches into qualified inquiries.",
+    copy: "Present your practice areas, experience, and next steps clearly so prospective clients know why and how to contact your firm.",
+    buttonLabel: "Plan your law firm website",
+  },
   hero: { eyebrow: "Web Design for Law Firms", before: "Web Design for ", accent: "Law Firms", after: " & Attorneys Across America", copy: "Your firm deserves a website that commands authority, ranks in local Google searches, and turns visitors into consultation bookings — all without lifting a finger after launch." },
   metrics: [{ value: "74%", label: "of people consult Google before hiring an attorney" }, { value: "4.2×", label: "average increase in consultation requests after redesign" }, { value: "30+", label: "state bar compliant law firm sites built by our team" }],
   problems: { title: "Why Most Law Firm Websites Fail to Win Clients", copy: "Generic templates and outdated sites cost attorneys valuable cases. These are the problems we hear from law firms most often.", items: [

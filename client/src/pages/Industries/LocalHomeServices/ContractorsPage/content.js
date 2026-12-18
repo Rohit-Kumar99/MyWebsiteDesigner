@@ -2,6 +2,12 @@
 
 export const contractorsContent = {
   name: "Contractor Web Design", shortName: "contracting",
+  cta: {
+    eyebrow: "Ready to win more of the right projects?",
+    title: "Turn project interest into quote requests.",
+    copy: "Show your work, service areas, and credentials with a website that makes it simple for customers to request an estimate.",
+    buttonLabel: "Plan your contractor website",
+  },
   hero: { eyebrow: "Contractor Web Design", before: "Web Design for ", accent: "Contractors", after: " & Construction Companies", copy: "Your craftsmanship deserves a website that shows it off. We build contractor websites that rank on Google, display your best projects, and turn online visitors into quote requests — 24/7.", primary: "Book a Free Discovery Call", secondary: "See Contractor Projects" },
   metrics: [{ value: "3×", label: "more inbound quote requests" }, { value: "60%", label: "of leads from free Google traffic" }, { value: "9", label: "quote requests in a client's first month" }],
   problems: { title: "Why Contractor Websites Lose Jobs to the Competition", copy: "Most contractor websites are an afterthought — and homeowners notice. These are the biggest problems costing contractors real money.", items: [

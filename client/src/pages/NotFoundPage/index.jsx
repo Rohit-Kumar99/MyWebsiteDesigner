@@ -1,6 +1,7 @@
 import { ButtonLink } from "../../components/ButtonLink.jsx";
 import { Footer } from "../../components/SiteFooter.jsx";
 import { CtaBanner } from "../../components/CtaBanner.jsx";
+import { pageCtas } from "../../data/pageCtas.js";
 
 export function NotFound() {
   return (
@@ -18,7 +19,7 @@ export function NotFound() {
             <ButtonLink to="/">Back to the homepage</ButtonLink>
           </div>
         </section>
-        <CtaBanner to="/" buttonLabel="Back to the homepage" title="Let’s get you back on track." copy="Head to the homepage to find the service or information you were looking for." />
+        <CtaBanner {...pageCtas.notFound} />
       </main>
       <Footer />
     </>

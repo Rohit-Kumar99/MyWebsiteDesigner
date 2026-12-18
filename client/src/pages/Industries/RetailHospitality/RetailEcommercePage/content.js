@@ -3,6 +3,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 export const retailContent = {
   name: "Retail & E-Commerce Web Design",
   shortName: "retail",
+  cta: {
+    eyebrow: "Ready to turn more browsers into buyers?",
+    title: "Make every step from product discovery to checkout easier.",
+    copy: "We will shape a clear, mobile-friendly shopping experience that helps customers find products and complete their purchase.",
+    buttonLabel: "Plan your online store",
+  },
   hero: {
     eyebrow: "Retail & E-Commerce Web Design",
     before: "Web Design for ",

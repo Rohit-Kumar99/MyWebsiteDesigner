@@ -2,6 +2,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const manufacturingContent = {
   name: "Manufacturing Web Design", shortName: "manufacturing",
+  cta: {
+    eyebrow: "Ready to generate more qualified RFQs?",
+    title: "Make your capabilities clear to every buyer.",
+    copy: "Showcase products, production strengths, and certifications so procurement teams can quickly assess your fit.",
+    buttonLabel: "Plan your manufacturing website",
+  },
   hero: { eyebrow: "Manufacturing Web Design", before: "Web Design for ", accent: "Manufacturers", after: " & Industrial Companies", copy: "Help your sales team close faster with a professional digital presence that showcases your capabilities, generates RFQs, and builds trust with procurement teams across the U.S.", primary: "Book a Free Discovery Call", secondary: "View Industrial Projects" },
   metrics: [{ value: "78%", label: "of B2B buyers research suppliers online" }, { value: "3.2×", label: "average increase in RFQ submissions after launch" }, { value: "60+", label: "U.S. manufacturers trust our work" }, { value: "21 days", label: "average delivery timeline" }],
   problems: { eyebrow: "Common Problems", title: "Why Industrial Companies Lose Business Online", copy: "Procurement teams and engineers are searching for suppliers online. Your digital presence should reflect the capabilities of your operation.", items: [

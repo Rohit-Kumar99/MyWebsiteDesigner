@@ -2,6 +2,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const travelContent = {
   name: "Travel Agency Web Design", shortName: "travel",
+  cta: {
+    eyebrow: "Ready to turn trip ideas into inquiries?",
+    title: "Make it easy for travelers to plan with you.",
+    copy: "Bring destinations, packages, and your planning expertise together in a site that guides visitors toward a tailored trip.",
+    buttonLabel: "Plan your travel website",
+  },
   hero: { eyebrow: "Travel Agency & Tour Operator Web Design", before: "Web Design for ", accent: "Travel Agencies", after: " & Tour Operators", copy: "We build travel websites that inspire wanderlust and capture bookings — helping U.S. agencies and tour operators compete without losing their identity to Expedia.", primary: "Book a Free Discovery Call", secondary: "Explore Our Work" },
   metrics: [{ value: "85%", label: "of travelers research trips online before booking with an agent" }, { value: "90+", label: "U.S. travel agency and tour operator sites launched" }, { value: "3×", label: "average increase in online inquiry volume" }, { value: "4.8/5", label: "average client satisfaction rating" }],
   problems: { eyebrow: "The Real Challenge", title: "Great trips deserve a website that sells them", copy: "You create curated experiences that large travel platforms cannot replicate. Your website needs to make that value clear to the right travelers.", items: [

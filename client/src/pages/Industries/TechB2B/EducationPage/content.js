@@ -2,6 +2,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const educationContent = {
   name: "Education Web Design", shortName: "education",
+  cta: {
+    eyebrow: "Ready to support your next enrollment cycle?",
+    title: "Help families find the right learning community.",
+    copy: "Make programs, admissions steps, and school life easy to explore so prospective families know how to take the next step.",
+    buttonLabel: "Plan your education website",
+  },
   hero: { eyebrow: "Education Web Design", before: "Web Design for ", accent: "Schools, Tutors", after: " & Education Businesses", copy: "Attract more students and families with a site that showcases programs, answers common questions, and makes it easy to enroll, book a tour, or request information." },
   metrics: [{ value: "83%", label: "of parents research schools online" }, { value: "2.9×", label: "average increase in enrollment inquiries" }, { value: "A+", label: "rated by 120+ education clients nationwide" }, { value: "18 days", label: "average delivery timeline" }],
   problems: { eyebrow: "Common Problems", title: "Why Education Businesses Struggle to Grow Online", copy: "Parents and students research options online before making a call. Answer their questions and make enrollment easy to start.", items: [

@@ -2,6 +2,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const logisticsContent = {
   name: "Logistics & Trucking Web Design", shortName: "logistics",
+  cta: {
+    eyebrow: "Ready to earn more freight and service inquiries?",
+    title: "Make your coverage and capabilities easy to understand.",
+    copy: "Explain your lanes, fleet, and services clearly, with quote requests that collect the shipment details your team needs.",
+    buttonLabel: "Plan your logistics website",
+  },
   hero: { eyebrow: "Logistics & Transportation Web Design", before: "Web Design for ", accent: "Logistics & Trucking", after: " Companies", copy: "Make your services, coverage, and capabilities clear to shippers, brokers, and drivers. We build logistics websites that support quote requests, recruiting, and customer confidence." },
   metrics: [{ value: "Quote", label: "requests with the shipment details your team needs" }, { value: "Coverage", label: "lanes and service areas explained clearly" }, { value: "Recruit", label: "driver applications through a clear careers path" }],
   problems: { title: "Why Logistics Websites Lose Shippers and Drivers", copy: "Customers and applicants check your operation online before they reach out. Help each audience find what they need quickly.", items: [

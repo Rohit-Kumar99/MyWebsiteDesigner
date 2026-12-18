@@ -2,6 +2,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const restaurantsContent = {
   name: "Restaurant Web Design", shortName: "restaurant",
+  cta: {
+    eyebrow: "Ready to bring more diners to your table?",
+    title: "Turn menu views into orders and reservations.",
+    copy: "Put your menu, location, and ordering or booking options where hungry customers can find them quickly.",
+    buttonLabel: "Plan your restaurant website",
+  },
   hero: { eyebrow: "Restaurant & Food Business Web Design", before: "Web Design for ", accent: "Restaurants", after: ", Cafes & Food Businesses", copy: "We design restaurant websites that put your best dishes forward, drive real reservations, and give customers every reason to choose you — instead of the Yelp listing next door.", primary: "Get a Free Restaurant Site Review", secondary: "Explore Our Work" },
   metrics: [{ value: "40%", label: "average increase in online reservations post-launch" }, { value: "150+", label: "U.S. restaurant and food business sites launched" }, { value: "72 hrs", label: "average time from call to full project proposal" }, { value: "4.9/5", label: "average client rating across restaurant projects" }],
   problems: { eyebrow: "The Real Problem", title: "Your food is incredible — your website shouldn't be the thing holding you back", copy: "Most restaurant websites are outdated, slow, and impossible to navigate on a phone. These are the issues owners bring to us.", items: [

@@ -2,6 +2,7 @@ import { PageHero } from "../../components/PageHero.jsx";
 import { ContactSection } from "../../components/ContactSection.jsx";
 import { Footer } from "../../components/SiteFooter.jsx";
 import { CtaBanner } from "../../components/CtaBanner.jsx";
+import { pageCtas } from "../../data/pageCtas.js";
 
 export function ContactPage() {
   return (
@@ -14,7 +15,7 @@ export function ContactPage() {
           copy="Book your free 30-minute discovery call. No obligation, no pressure. Just an honest conversation about your goals and how we can help you hit them."
         />
         <ContactSection compact />
-        <CtaBanner />
+        <CtaBanner {...pageCtas.contact} />
       </main>
       <Footer />
     </>

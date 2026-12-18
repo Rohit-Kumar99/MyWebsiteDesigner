@@ -2,6 +2,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const architectsContent = {
   name: "Architecture & Design Web Design", shortName: "architecture and design",
+  cta: {
+    eyebrow: "Ready to showcase work that speaks for itself?",
+    title: "Turn your portfolio into a source of new projects.",
+    copy: "Present your best work, design process, and project capabilities in a polished portfolio built to inspire qualified inquiries.",
+    buttonLabel: "Plan your portfolio site",
+  },
   hero: { eyebrow: "Architecture & Design Web Design", before: "Web Design for ", accent: "Architects", after: ", Interior Designers & Design Studios", copy: "Your portfolio is your most powerful sales tool. We build websites that showcase your work with stunning clarity, attract premium clients, and position your studio as the definitive choice in your market." },
   metrics: [{ value: "82%", label: "of design clients review portfolios online before contact" }, { value: "3.8×", label: "avg increase in premium client inquiries" }, { value: "Top 3", label: "avg Google ranking for local design searches" }, { value: "21 days", label: "average delivery time" }],
   problems: { eyebrow: "Pain Points We Solve", title: "Why Great Designers Lose Clients to Inferior Competitors", copy: "Your website should reflect the quality of your work and help the right clients understand how to hire your studio.", items: [

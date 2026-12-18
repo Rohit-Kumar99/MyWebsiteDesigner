@@ -8,6 +8,7 @@ import { ValuesSection } from "./sections/ValuesSection.jsx";
 import { TeamSection } from "./sections/TeamSection.jsx";
 import { AboutProcessSection } from "./sections/AboutProcessSection.jsx";
 import { CtaBanner } from "../../components/CtaBanner.jsx";
+import { pageCtas } from "../../data/pageCtas.js";
 
 export function AboutPage() {
   return (
@@ -33,7 +34,7 @@ export function AboutPage() {
         <TeamSection />
         <AboutProcessSection />
         <ContactSection />
-        <CtaBanner />
+        <CtaBanner {...pageCtas.about} />
       </main>
       <Footer />
     </>

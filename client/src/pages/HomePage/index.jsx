@@ -13,6 +13,7 @@ import { ProcessSection } from "./sections/ProcessSection.jsx";
 import { AssessmentPromoSection } from "./sections/AssessmentPromoSection.jsx";
 import { HomeHeroSection } from "./sections/HomeHeroSection.jsx";
 import { CtaBanner } from "../../components/CtaBanner.jsx";
+import { pageCtas } from "../../data/pageCtas.js";
 
 export function HomePage() {
   const [activeQuote, setActiveQuote] = useState(0);
@@ -38,7 +39,7 @@ export function HomePage() {
         <TestimonialsSection activeQuote={activeQuote} setActiveQuote={setActiveQuote} />
         <AssessmentPromoSection />
         <ContactSection />
-        <CtaBanner />
+        <CtaBanner {...pageCtas.home} />
       </main>
       <Footer />
       <CaseDialog item={selectedCase} close={() => setSelectedCase(null)} />

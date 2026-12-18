@@ -6,6 +6,12 @@
 export const realEstateContent = {
   name: "Real Estate Web Design",
   shortName: "Real estate",
+  cta: {
+    eyebrow: "Ready to win more real estate clients?",
+    title: "Turn property searches into qualified conversations.",
+    copy: "Showcase your listings, neighborhoods, and expertise in a property-search-ready experience that makes it easy to reach you.",
+    buttonLabel: "Plan your real estate website",
+  },
   hero: {
     eyebrow: "Real Estate Web Design",
     before: "Web Design for ",

@@ -2,6 +2,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const healthcareContent = {
   name: "Healthcare Web Design", shortName: "healthcare",
+  cta: {
+    eyebrow: "Ready to help patients find the right care?",
+    title: "Make it easier to discover providers and book appointments.",
+    copy: "Organize provider information, services, and scheduling paths into a welcoming experience patients can use with confidence.",
+    buttonLabel: "Plan your healthcare website",
+  },
   hero: { eyebrow: "Healthcare Web Design", before: "Web Design for ", accent: "Medical Practices", after: " & Healthcare Providers", copy: "Help patients find your practice, understand your services, and book appointments online with a HIPAA-aware design built specifically for U.S. healthcare providers." },
   metrics: [{ value: "80%", label: "of patients look up providers and reviews online before visiting" }, { value: "3.3×", label: "average increase in new-patient appointment bookings" }, { value: "100%", label: "HIPAA-aware design and vendor agreements on all builds" }],
   problems: { title: "Where Healthcare Websites Fall Short", copy: "Patients expect a seamless digital experience before they step through your door. We help practices make that experience clear and careful with patient information.", items: [

@@ -4,6 +4,7 @@ import { Footer } from "../../components/SiteFooter.jsx";
 import { PricingPlansSection } from "./sections/PricingPlansSection.jsx";
 import { PricingDetailsSections } from "./sections/PricingDetailsSections.jsx";
 import { CtaBanner } from "../../components/CtaBanner.jsx";
+import { pageCtas } from "../../data/pageCtas.js";
 
 export function PricingPage() {
   return (
@@ -18,7 +19,7 @@ export function PricingPage() {
         <PricingPlansSection />
         <PricingDetailsSections />
         <ContactSection />
-        <CtaBanner />
+        <CtaBanner {...pageCtas.pricing} />
       </main>
       <Footer />
     </>

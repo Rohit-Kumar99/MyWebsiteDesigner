@@ -2,6 +2,12 @@ import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const insuranceContent = {
   name: "Insurance Agency Web Design", shortName: "insurance",
+  cta: {
+    eyebrow: "Ready to earn more quote requests?",
+    title: "Make coverage options clear and easy to explore.",
+    copy: "Help prospective clients understand your policies, meet your agents, and take the next step with a quote request.",
+    buttonLabel: "Plan your agency website",
+  },
   hero: { eyebrow: "Insurance Agency Web Design", before: "Web Design for ", accent: "Insurance Agents", after: " & Agencies", copy: "Beat the big carriers in local search, capture quote requests around the clock, and give your agency the professional online presence that builds real client trust." },
   metrics: [{ value: "65%", label: "of insurance shoppers begin their search on Google" }, { value: "320%", label: "average increase in inbound quote leads" }, { value: "40+", label: "states served by agency clients in our portfolio" }],
   problems: { title: "Why Independent Agents Struggle Online", copy: "Independent agencies compete with national brands that spend heavily on digital advertising. Local relevance and a clear website experience help level the playing field.", items: [

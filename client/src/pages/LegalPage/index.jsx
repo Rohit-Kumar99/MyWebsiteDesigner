@@ -2,6 +2,7 @@
 import { Footer } from "../../components/SiteFooter.jsx";
 import { LegalContentSection } from "./sections/LegalContentSection.jsx";
 import { CtaBanner } from "../../components/CtaBanner.jsx";
+import { pageCtas } from "../../data/pageCtas.js";
 
 export function LegalPage({ kind }) {
   const isPrivacy = kind === "privacy";
@@ -10,7 +11,7 @@ export function LegalPage({ kind }) {
       <main>
         <PageHero eyebrow="Legal" title={isPrivacy ? "Privacy policy" : "Terms of service"} copy="Effective date: January 1, 2024" />
         <LegalContentSection kind={kind} />
-        <CtaBanner />
+        <CtaBanner {...(isPrivacy ? pageCtas.privacy : pageCtas.terms)} />
       </main>
       <Footer />
     </>

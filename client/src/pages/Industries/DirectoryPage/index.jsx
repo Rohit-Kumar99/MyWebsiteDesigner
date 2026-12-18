@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { industries } from "../../../data.js";
 import { PageHero } from "../../../components/PageHero.jsx";
 import { CtaBanner } from "../../../components/CtaBanner.jsx";
+import { pageCtas } from "../../../data/pageCtas.js";
 import { Footer } from "../../../components/SiteFooter.jsx";
 import { IndustryDirectoryIcon, industryDirectoryDetails } from "./content.jsx";
 
@@ -69,10 +70,7 @@ export function IndustriesDirectoryPage() {
 
         <CtaBanner
           className="industry-directory-cta"
-          eyebrow="All 50 states"
-          title="Don’t See Your Industry? We Cover All 50 States."
-          copy="No matter what business you run, we have the experience to build a site that drives real results. Let’s talk about your specific goals."
-          buttonLabel="Let’s Talk"
+          {...pageCtas.industriesDirectory}
         />
       </main>
       <Footer />
