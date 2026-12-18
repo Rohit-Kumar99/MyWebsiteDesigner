@@ -1,0 +1,82 @@
+# Website QA Fix Checklist
+
+Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one at a time. After each fix or verification-only finding, report the evidence and pause for review before continuing.
+
+## Broken pages and functionality
+
+- [x] F-01 — Vercel SPA route handling confirmed fixed by user; no code change.
+- [x] F-02 — CTA destinations work after route fix; no code change.
+- [x] F-03 — Stat values render correctly on the initial render; verified in the production bundle and build.
+- [ ] F-04 — Verify service cards are visible without reveal JavaScript; do not change unless reproduced.
+- [ ] F-05 — Verify footer logo mark is visible on navy; current CSS already uses the light mark.
+
+## Visual design and layout
+
+- [ ] D-01 — Consolidate split header panels into one bar.
+- [ ] D-02 — Remove the announcement copy and CTA that duplicate the home hero.
+- [ ] D-03 — Align hero and header content to the same container.
+- [ ] D-04 — Correct verified spacing outliers with a consistent spacing rhythm.
+- [ ] D-05 — Preserve both stats sections per user choice; adjust the five-item grid so it has no stranded final tile.
+- [ ] D-06 — Remove the permanent dark state from home process step 04; preserve service-process styling.
+- [x] D-07 — Home contact and CTA headings are now distinct; retain the CTA before the footer.
+- [ ] D-08 — Hold portfolio image replacement until approved client screenshots or URLs are provided.
+- [ ] D-09 — Verify and correct assessment graphic clipping at tablet widths.
+- [ ] D-10 — Hold video replacement until mentor approves footage; keep current external video.
+- [ ] D-11 — Use consistent inline SVGs for glyph-based icons; add no icon dependency.
+- [ ] D-12 — Remove or replace the misleading person/account icon in the header.
+
+## Typography
+
+- [ ] T-01 — Raise user-facing body and caption text to readable sizes.
+- [ ] T-02 — Keep button labels at 14–16px, including mobile and pricing controls.
+- [ ] T-03 — Ease overly tight tracking on large headings.
+- [ ] T-04 — Left-align the long home testimonial while preserving its approved wording.
+- [ ] T-05 — Normalize the inconsistent metric-label capitalization.
+
+## Colour and contrast
+
+- [ ] C-01 — Use a high-contrast light text color for body copy on navy.
+- [ ] C-02 — Improve trust-note text and checkmark contrast.
+- [ ] C-03 — Add a lighter red token for emphasis on dark surfaces only.
+- [ ] C-04 — Correct contrast on logo suffix, navigation indicators, CTA eyebrow, and contact intro.
+- [ ] C-05 — Verify image-overlay text and add a stable backing where needed.
+
+## Mobile and responsive
+
+- [ ] R-01 — Give interactive targets at least 44px hit areas.
+- [ ] R-02 — Add mobile-menu contact access, backdrop, scroll lock, and close-icon state.
+- [ ] R-03 — Make the mobile header compact and prevent it covering headings.
+- [ ] R-04 — Check for horizontal overflow at 600–800px and fix only reproduced cases.
+
+## Content and credibility
+
+- [ ] K-01 — Clarify nationwide availability versus client states without changing the published counts.
+- [ ] K-02 — Use Austin consistently for Premier Realty in the local project, per user choice.
+- [ ] K-03 — Hold claims and proof links unchanged until mentor review.
+- [ ] K-04 — Remove repeated filler copy such as the identical portfolio pill.
+
+## Accessibility
+
+- [ ] A-01 — Add a keyboard skip link and stable main-content target.
+- [ ] A-02 — Keep portfolio artwork decorative while it remains inside an `aria-hidden` wrapper.
+- [ ] A-03 — Review heading order; preserve meaningful card subheadings and change only actual violations.
+- [ ] A-04 — Hide remaining decorative text glyphs from assistive technology.
+
+## SEO and metadata
+
+- [ ] S-01 — Add a favicon and touch icon using the existing brand mark.
+- [ ] S-02 — Add Open Graph and Twitter metadata with a branded share image.
+- [ ] S-03 — Add `robots.txt` and `sitemap.xml` for public routes.
+- [ ] S-04 — Add production-domain canonical metadata, route-aware where appropriate.
+- [x] S-05 — Broken internal links resolved by the Vercel route fix; no code change.
+
+## Performance
+
+- [ ] P-01 — Hold media changes until mentor review; preserve URL-hosted assets and avoid downloads.
+- [ ] P-02 — Preserve requested sections and CTA; reduce only verified excessive whitespace.
+
+## Validation
+
+- [x] F-03 client build passed; repeat the build after each later code finding.
+- [ ] Check affected routes and interactions at 375, 630, 1081, and 1440px as relevant.
+- [ ] Check keyboard navigation, contrast thresholds, mobile-menu behavior, and SEO resource responses.
