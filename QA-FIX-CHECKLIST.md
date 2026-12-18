@@ -31,7 +31,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 - [x] T-02 — Raised labeled buttons and interactive controls to 14–15px, including hero/header CTAs, pricing categories and cadence, plan-card CTAs, Our Work filters, and assessment answers/back control. Build passed; browser review at 375, 630, 1081, and 1440px showed no horizontal overflow. The mobile hero CTAs wrap to separate lines at 375px to fit their larger labels.
 - [x] T-03 — Reduced large heading tracking to -0.02em on the shared H1/H2 styles and the directory/detail headings that overrode them; word spacing remains normal. Browser checks on Home, the industries directory, and a real-estate industry page at 1440, 1081, 800, 630, and 375px show sensible wrapping and no horizontal overflow. Production build passed.
 - [x] T-04 — Left-aligned the Home testimonial text while preserving its wording, author, and star-rating content. Browser checks at 1440, 630, and 375px confirm left-aligned line starts and no overflow; the author row remains centered. Production build passed.
-- [ ] T-05 — Normalize the inconsistent metric-label capitalization.
+- [x] T-05 — Changed “Client Revenue Generated” to sentence case (“Client revenue generated”). Browser checks at 1440px and 375px confirm all five metric labels render and no overflow; production build passed.
 
 ## Colour and contrast
 
