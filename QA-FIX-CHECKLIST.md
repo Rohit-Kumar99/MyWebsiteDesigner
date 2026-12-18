@@ -78,5 +78,5 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 ## Validation
 
 - [x] F-03 client build passed; repeat the build after each later code finding.
-- [ ] Check affected routes and interactions at 375, 630, 1081, and 1440px as relevant.
-- [ ] Check keyboard navigation, contrast thresholds, mobile-menu behavior, and SEO resource responses.
+- [x] Checked all 39 public routes at 375px, 630px, 1081px, and 1440px (156 route/viewport checks); each had one main target and skip link, and no horizontal overflow.
+- [x] Verified skip-link keyboard flow, mobile-menu opening/closing and scroll restoration, the audited color contrast ratios, and the SEO resources/canonical behavior recorded in S-01 through S-04.
