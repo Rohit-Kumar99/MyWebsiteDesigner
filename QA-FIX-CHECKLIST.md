@@ -20,7 +20,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 - [x] D-06 — Scoped the dark fourth-step treatment to the About process, so Home step 04 now matches the other Home steps. Verified computed background and text colors on Home, About, and Web Design; About and service-process styling remain unchanged. Production build passed.
 - [x] D-07 — Home contact and CTA headings are now distinct; retain the CTA before the footer.
 - [ ] D-08 — Hold portfolio image replacement until approved client screenshots or URLs are provided.
-- [ ] D-09 — Verify and correct assessment graphic clipping at tablet widths.
+- [x] D-09 — Resized and contained the decorative assessment score/orbits on compact layouts, with reserved card space to avoid covering copy. At 700, 630, 600, 375, and 320px, the score and all three orbit bounds stay inside the card, do not overlap text, and cause no horizontal overflow; 701px and 800px layouts remain contained. Production build passed.
 - [ ] D-10 — Hold video replacement until mentor approves footage; keep current external video.
 - [ ] D-11 — Use consistent inline SVGs for glyph-based icons; add no icon dependency.
 - [ ] D-12 — Remove or replace the misleading person/account icon in the header.

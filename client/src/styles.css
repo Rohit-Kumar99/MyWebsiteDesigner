@@ -3963,13 +3963,40 @@ button:hover .arrow {
   }
   .assessment-promo-card {
     min-height: 0;
-    padding: 30px 23px;
+    padding: 30px 23px 120px;
   }
   .assessment-orbit {
     position: absolute;
-    right: -82px;
-    bottom: -80px;
+    right: 8px;
+    bottom: 8px;
+    width: 125px;
+    height: 92px;
+    margin: 0;
     opacity: 0.35;
+  }
+  .assessment-orbit > i:nth-of-type(2) {
+    inset: 25px 8px;
+  }
+  .assessment-orbit > i:first-of-type {
+    inset: 23px 8px;
+  }
+  .assessment-orbit > i:nth-of-type(3) {
+    inset: 37px 20px;
+  }
+  .assessment-score {
+    width: 64px;
+    height: 64px;
+  }
+  .assessment-score span,
+  .assessment-score small {
+    font-size: 5px;
+    letter-spacing: 0.06em;
+  }
+  .assessment-score b {
+    font-size: 27px;
+  }
+  .assessment-score b span {
+    font-size: 22px;
   }
   .assessment-promo-card h2 {
     max-width: 13ch;
