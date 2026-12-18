@@ -2052,7 +2052,7 @@ button:hover .arrow {
   font-weight: 400;
   letter-spacing: -0.025em;
   line-height: 1.45;
-  text-align: center;
+  text-align: left;
 }
 .quote-author {
   display: flex;
