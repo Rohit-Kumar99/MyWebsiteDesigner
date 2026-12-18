@@ -64,7 +64,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 
 ## SEO and metadata
 
-- [ ] S-01 — Add a favicon and touch icon using the existing brand mark.
+- [x] S-01 — Added an SVG favicon and 180×180 PNG Apple touch icon derived from the existing browser-window brand mark; linked both in the app document. Build output and local HTTP responses confirm both assets are present.
 - [ ] S-02 — Add Open Graph and Twitter metadata with a branded share image.
 - [ ] S-03 — Add `robots.txt` and `sitemap.xml` for public routes.
 - [ ] S-04 — Add production-domain canonical metadata, route-aware where appropriate.
