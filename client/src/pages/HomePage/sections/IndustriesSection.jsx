@@ -1,8 +1,10 @@
 import { industries } from "../../../data.js";
 import { SectionIntro } from "../../../components/SectionIntro.jsx";
 import { Link } from "react-router-dom";
+import { Arrow } from "../../../components/ButtonLink.jsx";
+import { LineIcon } from "../../../components/LineIcon.jsx";
 
-const icons = ["⌂", "◈", "✳", "⌘"];
+const icons = ["home", "people", "bag", "monitor"];
 
 export function IndustriesSection({ showDirectoryLink = true }) {
   return (
@@ -12,7 +14,9 @@ export function IndustriesSection({ showDirectoryLink = true }) {
         <div className="industry-grid">
           {industries.map((group, idx) => (
             <article className="industry-card" key={group.group}>
-              <div className={`industry-icon industry-icon-${idx}`}>{icons[idx]}</div>
+              <div className={`industry-icon industry-icon-${idx}`}>
+                <LineIcon name={icons[idx]} size={20} />
+              </div>
               <h3>{group.group}</h3>
               <div className="industry-tags">{group.items.map((item) => {
                 const name = typeof item === "string" ? item : item.name;
@@ -25,7 +29,7 @@ export function IndustriesSection({ showDirectoryLink = true }) {
         </div>
         {showDirectoryLink && (
           <Link className="industries-directory-link" to="/industries/">
-            View all industries <span aria-hidden="true">↗</span>
+            View all industries <Arrow />
           </Link>
         )}
         <p className="muted-note">And many more — we’ve worked across 25+ industries.</p>

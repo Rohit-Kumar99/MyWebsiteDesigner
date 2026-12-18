@@ -5,6 +5,7 @@ import { CtaBanner } from "../../../components/CtaBanner.jsx";
 import { pageCtas } from "../../../data/pageCtas.js";
 import { Footer } from "../../../components/SiteFooter.jsx";
 import { IndustryDirectoryIcon, industryDirectoryDetails } from "./content.jsx";
+import { LineIcon } from "../../../components/LineIcon.jsx";
 
 const allIndustries = industries.flatMap((group, groupIndex) =>
   group.items.map((industry, industryIndex) => ({
@@ -21,7 +22,7 @@ export function IndustriesDirectoryPage() {
         <div className="industry-breadcrumbs">
           <div className="container">
             <Link to="/">Home</Link>
-            <span aria-hidden="true">›</span>
+            <LineIcon name="chevronRight" size={14} className="industry-breadcrumb-separator" />
             <span aria-current="page">Industries</span>
           </div>
         </div>
@@ -60,7 +61,7 @@ export function IndustriesDirectoryPage() {
                     </span>
                     <h3>{industry.name}</h3>
                     <p>{description}</p>
-                    <span className="industry-directory-explore">Explore <span aria-hidden="true">→</span></span>
+                    <span className="industry-directory-explore">Explore <LineIcon name="arrowRight" size={16} /></span>
                   </Link>
                 );
               })}

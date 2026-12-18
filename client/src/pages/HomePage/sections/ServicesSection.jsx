@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { services } from "../../../data.js";
 import { Arrow } from "../../../components/ButtonLink.jsx";
+import { LineIcon } from "../../../components/LineIcon.jsx";
 import { SectionIntro } from "../../../components/SectionIntro.jsx";
 
 export function ServicesSection() {
@@ -16,7 +17,9 @@ export function ServicesSection() {
             <Link className="service-card" key={service.name} to={service.path}>
               <div className="service-card-top">
                 <span className="service-number">{service.number}</span>
-                <span className={`service-icon ${service.number === "02" ? "web-dev-service" : ""}`}>{service.icon}</span>
+                <span className={`service-icon ${service.number === "02" ? "web-dev-service" : ""}`}>
+                  <LineIcon name={service.icon} size={20} />
+                </span>
               </div>
               <h3>{service.name}</h3><p>{service.description}</p>
               <span className="service-bottom">{service.title}<Arrow /></span>

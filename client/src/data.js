@@ -13,7 +13,7 @@ export const services = [
     title: "A first impression that earns trust.",
     description:
       "Custom, conversion-optimized designs that make your brand unforgettable — built mobile-first, pixel-perfect, and tailored to your industry.",
-    icon: "✳",
+    icon: "sparkle",
   },
   {
     number: "02",
@@ -22,7 +22,7 @@ export const services = [
     title: "Fast, solid, and ready to grow.",
     description:
       "Rock-solid, blazing-fast websites built on the platforms that power your business — secure, scalable, and maintained by our U.S. team.",
-    icon: "⌘",
+    icon: "monitor",
   },
   {
     number: "03",
@@ -31,7 +31,7 @@ export const services = [
     title: "The right people, finding you.",
     description:
       "SEO, Google Ads, social media, and content marketing that drives real traffic and turns it into revenue — not just vanity metrics.",
-    icon: "↗",
+    icon: "activity",
   },
   {
     number: "04",
@@ -40,7 +40,7 @@ export const services = [
     title: "More time for the work that matters.",
     description:
       "AI chatbots, automated lead follow-up, and smart tools that save your team hours every week and convert more visitors into paying customers.",
-    icon: "✦",
+    icon: "sparkle",
   },
 ];
 

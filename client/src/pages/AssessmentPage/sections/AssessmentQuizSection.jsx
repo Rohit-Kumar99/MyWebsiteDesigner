@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Arrow, ButtonLink } from "../../../components/ButtonLink.jsx";
+import { LineIcon } from "../../../components/LineIcon.jsx";
 import { assessmentQuestions } from "../assessmentQuestions.js";
 
 export function AssessmentQuizSection() {
@@ -43,11 +44,11 @@ export function AssessmentQuizSection() {
             <div className="answer-list">
               {assessmentQuestions[step].options.map((option, index) => (
                 <button key={option} onClick={() => choose(index)}>
-                  <span>{String.fromCharCode(65 + index)}</span>{option}<b>→</b>
+                  <span>{String.fromCharCode(65 + index)}</span>{option}<LineIcon name="arrowRight" size={16} className="answer-arrow" />
                 </button>
               ))}
             </div>
-            {step > 0 && <button className="back-step" onClick={() => setStep(step - 1)}>← Back</button>}
+            {step > 0 && <button className="back-step" onClick={() => setStep(step - 1)}><LineIcon name="arrowLeft" size={16} /> Back</button>}
           </div>
         )}
       </div>

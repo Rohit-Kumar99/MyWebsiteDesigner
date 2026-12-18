@@ -184,9 +184,10 @@ summary:focus-visible {
   color: var(--paper);
 }
 .arrow {
-  font-family: var(--body);
-  font-size: 18px;
-  line-height: 1;
+  display: inline-block;
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
   transition: transform 0.2s var(--ease);
 }
 a:hover .arrow,
@@ -961,8 +962,18 @@ button:hover .arrow {
   border-radius: 11px;
   background: var(--soft);
   color: var(--ink);
-  font-family: var(--head);
-  font-size: 20px;
+}
+.service-icon svg,
+.industry-icon svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+.service-icon svg {
+  width: 20px;
+  height: 20px;
 }
 
 .web-dev-service {
@@ -1345,8 +1356,10 @@ button:hover .arrow {
   border-radius: 10px;
   background: var(--soft);
   color: var(--ink);
-  font-family: var(--head);
-  font-size: 18px;
+}
+.industry-icon svg {
+  width: 20px;
+  height: 20px;
 }
 .industry-icon-1 {
   background: var(--soft);
@@ -1410,6 +1423,10 @@ button:hover .arrow {
 }
 .industry-breadcrumbs a:hover {
   color: var(--accent);
+}
+.industry-breadcrumb-separator {
+  flex: 0 0 auto;
+  color: var(--slate);
 }
 .industry-directory-hero {
   padding-block: clamp(82px, 10vw, 150px);
@@ -3375,11 +3392,12 @@ button:hover .arrow {
   font-size: 10px;
   font-weight: 500;
 }
-.answer-list button b {
+.answer-list button .answer-arrow {
+  flex: 0 0 auto;
   margin-left: auto;
   color: var(--ink);
-  font-size: 17px;
 }
+.back-step .line-icon { margin-right: 6px; vertical-align: middle; }
 .back-step {
   margin-top: 17px;
   padding: 0;
@@ -4450,10 +4468,13 @@ button:hover .arrow {
 .nav-services.is-open .nav-services-trigger {
   background: var(--light-slate);
 }
-.nav-services-trigger span {
-  position: relative;
-  top: -2px;
-  font-size: 16px;
+.nav-dropdown-icon {
+  flex: 0 0 auto;
+  color: var(--slate);
+  transition: transform 0.2s var(--ease);
+}
+.nav-services.is-open .nav-dropdown-icon {
+  transform: rotate(180deg);
 }
 .nav-services-menu {
   position: absolute;
@@ -4512,7 +4533,7 @@ button:hover .arrow {
   text-align: left;
 }
 .nav-industry-category-trigger { cursor: pointer; }
-.nav-industry-category-trigger > span { color: var(--slate); font-size: 19px; line-height: 1; }
+.nav-category-chevron { flex: 0 0 auto; color: var(--slate); }
 .nav-industry-category:hover > .nav-industry-category-trigger,
 .nav-industry-category:focus-within > .nav-industry-category-trigger,
 .nav-industry-category.is-open > .nav-industry-category-trigger {

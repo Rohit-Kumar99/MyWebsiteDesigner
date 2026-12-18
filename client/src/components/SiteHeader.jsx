@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { navLinks, services, industries } from "../data.js";
+import { LineIcon } from "./LineIcon.jsx";
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -175,7 +176,7 @@ export function Header() {
                   setServicesOpen((isOpen) => !isOpen);
                 }}
               >
-                Services <span aria-hidden="true">&#8964;</span>
+                Services <LineIcon name="chevronDown" size={14} className="nav-dropdown-icon" />
               </button>
               <div className="nav-services-menu" aria-label="Service pages">
                 {services.map((service) => (
@@ -200,7 +201,7 @@ export function Header() {
                   setIndustriesOpen((isOpen) => !isOpen);
                 }}
               >
-                Industries <span aria-hidden="true">&#8964;</span>
+                Industries <LineIcon name="chevronDown" size={14} className="nav-dropdown-icon" />
               </button>
               <div className="nav-services-menu nav-industries-menu" aria-label="Industry categories">
                 {industries.map((group) => {
@@ -225,7 +226,7 @@ export function Header() {
                           onClick={() => setOpenIndustryGroup(isGroupOpen ? null : group.group)}
                         >
                           {group.group.replace(/\b[a-z]/g, (letter) => letter.toUpperCase())}
-                          <span aria-hidden="true">&#8250;</span>
+                          <LineIcon name="chevronRight" size={16} className="nav-category-chevron" />
                         </button>
                       ) : (
                         <span className="nav-industry-category-label">
@@ -248,7 +249,7 @@ export function Header() {
                   onMouseEnter={() => setOpenIndustryGroup(null)}
                   onFocus={() => setOpenIndustryGroup(null)}
                 >
-                  View all industries <span aria-hidden="true">&#8594;</span>
+                  View all industries <LineIcon name="arrowRight" size={16} className="nav-all-industries-arrow" />
                 </Link>
               </div>
             </div>

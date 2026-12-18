@@ -1,10 +1,7 @@
 import { Link } from "react-router-dom";
+import { LineIcon } from "./LineIcon.jsx";
 
-export const Arrow = () => (
-  <span className="arrow" aria-hidden="true">
-    ↗
-  </span>
-);
+export const Arrow = () => <LineIcon name="arrowUpRight" size={18} className="arrow" />;
 
 export const ButtonLink = ({ to, children, secondary = false, className = "" }) => {
   const nodes = Array.isArray(children) ? children : [children];
