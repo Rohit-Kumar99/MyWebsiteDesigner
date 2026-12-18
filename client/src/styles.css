@@ -92,7 +92,7 @@ h1 {
   margin-bottom: 0;
   font-size: clamp(40px, 5vw, 70px);
   font-weight: 900;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.02em;
   line-height: 1.06;
 }
 h1 em,
@@ -105,7 +105,7 @@ h2 {
   margin-bottom: 0;
   font-size: clamp(29px, 3.5vw, 42px);
   font-weight: 900;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.02em;
   line-height: 1.15;
 }
 h3 {
@@ -1438,7 +1438,7 @@ button:hover .arrow {
   max-width: 1200px;
   font-size: clamp(48px, 7vw, 92px);
   line-height: 1.08;
-  letter-spacing: -0.055em;
+  letter-spacing: -0.02em;
 }
 .industry-directory-hero .page-hero-copy {
   max-width: 850px;
@@ -1459,7 +1459,7 @@ button:hover .arrow {
 .industry-directory-heading h2 {
   margin: 0 0 18px;
   font-size: clamp(36px, 5vw, 58px);
-  letter-spacing: -0.045em;
+  letter-spacing: -0.02em;
 }
 .industry-directory-heading > p:last-child {
   color: var(--slate);
@@ -1628,7 +1628,7 @@ button:hover .arrow {
   color: var(--ink);
   font-size: clamp(2rem, 4.3vw, 3.5rem);
   line-height: 1.08;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.02em;
 }
 .industry-heading > p:last-child {
   max-width: 620px;

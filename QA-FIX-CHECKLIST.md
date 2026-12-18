@@ -29,7 +29,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 
 - [x] T-01 — Raised homepage and shared body copy to 16px and captions/labels below 12px to at least 12px (hero trust note, client ticker, service/proof copy, case metadata and metrics, industry tags, announcement, and footer). Button labels remain for T-02. Build passed; browser review at 375, 630, and 1440px showed no horizontal overflow.
 - [x] T-02 — Raised labeled buttons and interactive controls to 14–15px, including hero/header CTAs, pricing categories and cadence, plan-card CTAs, Our Work filters, and assessment answers/back control. Build passed; browser review at 375, 630, 1081, and 1440px showed no horizontal overflow. The mobile hero CTAs wrap to separate lines at 375px to fit their larger labels.
-- [ ] T-03 — Ease overly tight tracking on large headings.
+- [x] T-03 — Reduced large heading tracking to -0.02em on the shared H1/H2 styles and the directory/detail headings that overrode them; word spacing remains normal. Browser checks on Home, the industries directory, and a real-estate industry page at 1440, 1081, 800, 630, and 375px show sensible wrapping and no horizontal overflow. Production build passed.
 - [ ] T-04 — Left-align the long home testimonial while preserving its approved wording.
 - [ ] T-05 — Normalize the inconsistent metric-label capitalization.
 
