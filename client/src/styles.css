@@ -3137,7 +3137,7 @@ button:hover .arrow {
 .plan-card.popular .plan-price small {
   color: var(--light-slate);
 }
-.plan-card.popular h3,
+.plan-card.popular h2,
 .plan-card.popular .plan-price {
   color: var(--paper);
 }
@@ -3175,7 +3175,7 @@ button:hover .arrow {
   letter-spacing: 0.11em;
   text-transform: uppercase;
 }
-.plan-card h3 {
+.plan-card h2 {
   margin: 0;
   font-size: 16px;
 }
@@ -4225,7 +4225,7 @@ button:hover .arrow {
   .plan-card {
     padding: 20px;
   }
-  .plan-card h3 {
+  .plan-card h2 {
     font-size: 18px;
   }
   .plan-price {

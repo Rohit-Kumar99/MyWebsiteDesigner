@@ -27,7 +27,7 @@ export function PricingPlansSection() {
             <article className={`plan-card ${item.popular ? "popular" : ""}`} key={item.name}>
               {item.popular && <span className="popular-label">MOST POPULAR</span>}
               <p className="plan-category">{category}</p>
-              <h3>{item.name}</h3>
+              <h2>{item.name}</h2>
               <p className="plan-price">{item.price}<small>{cadence === "monthly" ? "/mo" : ""}</small></p>
               <span className="plan-note">{cadence === "once" ? "One-time · No hidden fees" : "Monthly · Cancel anytime"}</span>
               <ul>{item.features.map((feature) => <li key={feature}><span>✓</span>{feature}</li>)}</ul>
