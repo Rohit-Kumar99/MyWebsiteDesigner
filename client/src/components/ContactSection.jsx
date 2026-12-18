@@ -197,10 +197,16 @@ export function ContactForm() {
   );
 }
 
-export function ContactSection({ compact = false }) {
+export function ContactSection({ compact = false, className = "" }) {
+  const sectionClassName = [
+    "contact-section",
+    compact && "contact-compact",
+    className,
+  ].filter(Boolean).join(" ");
+
   return (
     <section
-      className={`contact-section ${compact ? "contact-compact" : ""}`}
+      className={sectionClassName}
       id="contact"
     >
       <div className="container contact-grid">

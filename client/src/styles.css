@@ -1076,6 +1076,9 @@ button:hover .arrow {
   grid-template-columns: 1fr;
   gap: 0;
 }
+.section-work {
+  padding-bottom: 64px;
+}
 .case-card {
   min-width: 0;
 }
@@ -1313,6 +1316,7 @@ button:hover .arrow {
   line-height: 1.4;
 }
 .section-industries {
+  padding-bottom: 64px;
   background: #fff;
 }
 .industry-grid {
@@ -2097,7 +2101,7 @@ button:hover .arrow {
   background: var(--ink);
 }
 .assessment-promo {
-  padding: 15px 0 108px;
+  padding: 15px 0 64px;
 }
 .assessment-promo-card {
   position: relative;
@@ -2224,6 +2228,9 @@ button:hover .arrow {
 .contact-section {
   padding: 98px 0;
   background: var(--soft);
+}
+.contact-section.home-contact-spacing {
+  padding-top: 64px;
 }
 .contact-grid {
   display: grid;
@@ -3556,6 +3563,10 @@ button:hover .arrow {
   .section {
     padding: 84px 0;
   }
+  .section-work,
+  .section-industries {
+    padding-bottom: 64px;
+  }
   .hero-section {
     padding-top: 45px;
   }
@@ -3648,6 +3659,10 @@ button:hover .arrow {
   }
   .section {
     padding: 70px 0;
+  }
+  .section-work,
+  .section-industries {
+    padding-bottom: 48px;
   }
   .site-header {
     height: 64px;
@@ -3939,7 +3954,7 @@ button:hover .arrow {
     margin-left: 0;
   }
   .assessment-promo {
-    padding: 0 0 70px;
+    padding: 0 0 48px;
   }
   .assessment-promo-card {
     min-height: 0;
@@ -3961,6 +3976,9 @@ button:hover .arrow {
   }
   .contact-section {
     padding: 70px 0;
+  }
+  .contact-section.home-contact-spacing {
+    padding-top: 48px;
   }
   .cta-banner {
     padding: 46px 0;

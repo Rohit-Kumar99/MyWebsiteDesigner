@@ -38,7 +38,7 @@ export function HomePage() {
         <ProcessSection />
         <TestimonialsSection activeQuote={activeQuote} setActiveQuote={setActiveQuote} />
         <AssessmentPromoSection />
-        <ContactSection />
+        <ContactSection className="home-contact-spacing" />
         <CtaBanner {...pageCtas.home} />
       </main>
       <Footer />
