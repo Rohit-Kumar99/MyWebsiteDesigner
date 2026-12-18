@@ -12,7 +12,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 
 ## Visual design and layout
 
-- [ ] D-01 — Consolidate split header panels into one bar.
+- [x] D-01 — Moved the shared white background and shadow to `.nav-shell`, removed the separate backgrounds and shadows from `.nav-primary` and `.nav-actions`, and kept the mobile shell rounded. Browser inspection at 375, 630, 1081, and 1440px confirms a continuous bar and all six links fit without horizontal overflow.
 - [ ] D-02 — Remove the announcement copy and CTA that duplicate the home hero.
 - [ ] D-03 — Align hero and header content to the same container.
 - [ ] D-04 — Correct verified spacing outliers with a consistent spacing rhythm.
