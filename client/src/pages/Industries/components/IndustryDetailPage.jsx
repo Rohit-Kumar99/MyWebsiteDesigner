@@ -12,7 +12,7 @@ export function IndustryDetailPage({ content }) {
 
   return (
     <>
-      <main className="industry-detail-page">
+      <main id="main-content" tabIndex={-1} className="industry-detail-page">
         <PageHero
           className="page-hero-dark industry-detail-hero"
           eyebrow={content.hero.eyebrow}

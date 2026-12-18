@@ -57,6 +57,7 @@ export default function App() {
 
   return (
     <>
+      <a className="skip-link" href="#main-content">Skip to main content</a>
       <RouteCanonical />
       <Header />
       <Routes>

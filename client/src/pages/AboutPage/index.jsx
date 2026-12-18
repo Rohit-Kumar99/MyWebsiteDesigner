@@ -13,7 +13,7 @@ import { pageCtas } from "../../data/pageCtas.js";
 export function AboutPage() {
   return (
     <>
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <PageHero
           className="page-hero-dark"
           eyebrow="Our story"

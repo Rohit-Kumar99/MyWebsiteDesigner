@@ -18,7 +18,7 @@ const allIndustries = industries.flatMap((group, groupIndex) =>
 export function IndustriesDirectoryPage() {
   return (
     <>
-      <main className="industry-directory-page">
+      <main id="main-content" tabIndex={-1} className="industry-directory-page">
         <div className="industry-breadcrumbs">
           <div className="container">
             <Link to="/">Home</Link>

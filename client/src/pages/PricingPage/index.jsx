@@ -9,7 +9,7 @@ import { pageCtas } from "../../data/pageCtas.js";
 export function PricingPage() {
   return (
     <>
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <PageHero
           className="page-hero-dark"
           eyebrow="Pricing"

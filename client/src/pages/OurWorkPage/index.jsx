@@ -14,7 +14,7 @@ export function WorkPage() {
   const [selectedCase, setSelectedCase] = useState(null);
   return (
     <>
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <PageHero
           className="page-hero-dark"
           eyebrow="Portfolio"

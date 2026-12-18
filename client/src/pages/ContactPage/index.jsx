@@ -7,7 +7,7 @@ import { pageCtas } from "../../data/pageCtas.js";
 export function ContactPage() {
   return (
     <>
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <PageHero
           className="page-hero-dark"
           eyebrow="FREE DISCOVERY CALL"

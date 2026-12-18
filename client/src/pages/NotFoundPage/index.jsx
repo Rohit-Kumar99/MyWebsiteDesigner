@@ -6,7 +6,7 @@ import { pageCtas } from "../../data/pageCtas.js";
 export function NotFound() {
   return (
     <>
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <section className="not-found">
           <div className="container">
             <p className="eyebrow">404 · Page not found</p>

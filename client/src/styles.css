@@ -215,6 +215,30 @@ button:hover .arrow {
 }
 
 /* Header */
+.skip-link {
+  position: fixed;
+  z-index: 1000;
+  top: 8px;
+  left: 8px;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: 0 16px;
+  border: 2px solid var(--paper);
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--head);
+  font-size: 14px;
+  font-weight: 600;
+  transform: translateY(calc(-100% - 12px));
+  transition: transform 0.18s ease;
+}
+.skip-link:focus {
+  outline: 3px solid var(--accent-on-dark);
+  outline-offset: 3px;
+  transform: translateY(0);
+}
 .site-header {
   position: sticky;
   z-index: 30;

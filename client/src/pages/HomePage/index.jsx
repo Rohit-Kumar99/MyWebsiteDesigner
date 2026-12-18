@@ -28,7 +28,7 @@ export function HomePage() {
   }, []);
   return (
     <>
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <HomeHeroSection />
         <ClientResultsSection />
         <ServicesSection />

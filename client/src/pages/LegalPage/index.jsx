@@ -8,7 +8,7 @@ export function LegalPage({ kind }) {
   const isPrivacy = kind === "privacy";
   return (
     <>
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <PageHero eyebrow="Legal" title={isPrivacy ? "Privacy policy" : "Terms of service"} copy="Effective date: January 1, 2024" />
         <LegalContentSection kind={kind} />
         <CtaBanner {...(isPrivacy ? pageCtas.privacy : pageCtas.terms)} />

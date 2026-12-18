@@ -5,7 +5,7 @@ import { CtaBanner } from "../../../components/CtaBanner.jsx";
 export function ServiceDetailPage({ content }) {
   return (
     <>
-      <main className="service-detail-page">
+      <main id="main-content" tabIndex={-1} className="service-detail-page">
         <PageHero
           className="page-hero-dark service-detail-hero"
           eyebrow={content.hero.eyebrow}

@@ -9,7 +9,7 @@ import { pageCtas } from "../../data/pageCtas.js";
 export function AssessmentPage() {
   return (
     <>
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <PageHero
           eyebrow="Free lead magnet"
           title="Is your business AI-ready?"
