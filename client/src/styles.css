@@ -4654,12 +4654,26 @@ button:hover .arrow {
   .site-header {
     height: 76px;
   }
+  .site-header.has-mobile-menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+  }
   .nav-shell {
     width: calc(100% - 2 * var(--page-gutter));
     height: 76px;
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 12px;
     border-radius: 17px;
+    transition: transform 0.22s var(--ease);
+  }
+  .site-header.is-hidden .nav-shell {
+    transform: translate(-50%, calc(-100% - 12px));
+  }
+  .site-header.is-hidden:focus-within .nav-shell,
+  .site-header.has-mobile-menu .nav-shell {
+    transform: translateX(-50%);
   }
   .nav-primary,
   .nav-actions {
@@ -4771,6 +4785,9 @@ button:hover .arrow {
     --page-gutter: 18px;
   }
   .site-header {
+    height: 58px;
+  }
+  .site-header.has-mobile-menu {
     height: 58px;
   }
   .nav-shell {

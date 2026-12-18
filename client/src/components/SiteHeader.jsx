@@ -9,6 +9,7 @@ export function Header() {
   const [industriesOpen, setIndustriesOpen] = useState(false);
   const [openIndustryGroup, setOpenIndustryGroup] = useState(null);
   const [pinned, setPinned] = useState(false);
+  const [headerHidden, setHeaderHidden] = useState(false);
   const menuToggleRef = useRef(null);
   const navShellRef = useRef(null);
   const location = useLocation();
@@ -91,21 +92,37 @@ export function Header() {
   }, []);
 
   useEffect(() => {
+    let previousScrollY = window.scrollY;
     const updatePinnedState = () => {
-      if (window.scrollY <= 0) {
+      const scrollY = window.scrollY;
+      if (scrollY <= 0) {
         setPinned(false);
-      } else if (navShellRef.current?.getBoundingClientRect().top <= 12) {
-        setPinned(true);
+        setHeaderHidden(false);
+      } else {
+        if (navShellRef.current?.getBoundingClientRect().top <= 12) {
+          setPinned(true);
+        }
+
+        const scrollingDown = scrollY > previousScrollY;
+        const headerHasFocus = navShellRef.current?.contains(document.activeElement);
+        if (window.innerWidth > 960) {
+          setHeaderHidden(false);
+        } else if (mobileMenuOpen || headerHasFocus || !scrollingDown) {
+          setHeaderHidden(false);
+        } else if (scrollY > 80) {
+          setHeaderHidden(true);
+        }
       }
+      previousScrollY = scrollY;
     };
 
     window.addEventListener("scroll", updatePinnedState, { passive: true });
     updatePinnedState();
     return () => window.removeEventListener("scroll", updatePinnedState);
-  }, []);
+  }, [mobileMenuOpen]);
 
   return (
-    <header className={`site-header${pinned ? " is-pinned" : ""}${mobileMenuOpen ? " has-mobile-menu" : ""}`}>
+    <header className={`site-header${pinned ? " is-pinned" : ""}${headerHidden ? " is-hidden" : ""}${mobileMenuOpen ? " has-mobile-menu" : ""}`}>
       {mobileMenuOpen && (
         <button
           className="nav-backdrop"

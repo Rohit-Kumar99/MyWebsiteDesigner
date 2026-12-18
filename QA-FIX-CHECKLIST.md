@@ -45,7 +45,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 
 - [x] R-01 — Raised the audited mobile links and controls to 44×44px minimum hit areas, including navigation, icon actions, text links, work filters, pricing controls, testimonial dots, FAQ triggers, footer links, assessment back, and modal close. Browser checks at 375px across Home, About, Our Work, Pricing, Contact, Assessment, Services, and Industry routes found no visible undersized targets after the fix.
 - [x] R-02 — Added a Contact us link to the mobile menu, an outside-click backdrop, Escape close, scroll locking with saved-position restoration, and an animated X close state. Browser checks at 375px confirm the backdrop covers outside taps, contact is a 44px target, backdrop/Escape/contact navigation close the menu, focus returns to the toggle, and scrolling restores to the original position; nested industry items remain scrollable on a 375×568 viewport.
-- [ ] R-03 — Make the mobile header compact and prevent it covering headings.
+- [x] R-03 - Kept the mobile nav compact and hid the pinned bar while scrolling down so it does not cover section headings; it returns on scroll-up, keyboard focus, or when the menu opens. At 375px and 630px, six routes show the hero heading below the initial 58px header, no horizontal overflow, and a visible menu at viewport top. Closing the menu restores the prior scroll position. Production build passed.
 - [ ] R-04 — Check for horizontal overflow at 600–800px and fix only reproduced cases.
 
 ## Content and credibility
