@@ -58,7 +58,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 ## Accessibility
 
 - [x] A-01 - Added a keyboard-visible skip link and a focusable `main#main-content` target to every page template. Browser keyboard checks confirm Tab reaches the visible skip link first and Enter moves focus to the main region; all 39 route declarations render exactly one matching main target. Production build passed.
-- [ ] A-02 — Keep portfolio artwork decorative while it remains inside an `aria-hidden` wrapper.
+- [x] A-02 - Verified the existing portfolio artwork treatment: each Home and Our Work image sits inside `aria-hidden="true"`, has empty alt text, and its enclosing results button has an accessible name. Browser checks confirm all 2 Home cards and all 6 Our Work cards meet this pattern; no code change was needed.
 - [ ] A-03 — Review heading order; preserve meaningful card subheadings and change only actual violations.
 - [ ] A-04 — Hide remaining decorative text glyphs from assistive technology.
 
