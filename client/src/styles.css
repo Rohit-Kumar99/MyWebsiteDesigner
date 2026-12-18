@@ -3773,6 +3773,11 @@ button:hover .arrow {
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+  .stats-grid .stat:last-child {
+    grid-column: 1 / -1;
+    align-items: center;
+    text-align: center;
+  }
   .stat {
     min-height: 82px;
     padding: 13px 10px;
