@@ -472,9 +472,11 @@ button:hover .arrow {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(10, 37, 64, 0.88);
   color: var(--paper);
   font-size: 13px;
-  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.55);
 }
 .hero-video-caption a {
   color: var(--paper);
@@ -1188,11 +1190,13 @@ button:hover .arrow {
   z-index: 1;
   top: 18px;
   left: 20px;
+  padding: 7px 9px;
+  border-radius: 6px;
+  background: rgba(10, 37, 64, 0.88);
   color: #fff;
   font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.12em;
-  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.42);
   text-transform: uppercase;
 }
 .case-art-frame {
