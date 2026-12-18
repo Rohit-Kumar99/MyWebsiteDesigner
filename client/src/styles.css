@@ -2377,6 +2377,7 @@ button:hover .arrow {
 .brand-light .brand-mark {
   border: 2px solid currentColor;
   background: transparent;
+  color: inherit;
 }
 .footer-brand p {
   max-width: 31ch;

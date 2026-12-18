@@ -7,8 +7,8 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 - [x] F-01 — Vercel SPA route handling confirmed fixed by user; no code change.
 - [x] F-02 — CTA destinations work after route fix; no code change.
 - [x] F-03 — Stat values render correctly on the initial render; verified in the production bundle and build.
-- [ ] F-04 — Verify service cards are visible without reveal JavaScript; do not change unless reproduced.
-- [ ] F-05 — Verify footer logo mark is visible on navy; current CSS already uses the light mark.
+- [x] F-04 — Verified locally at 1440×900 in a browser: all four service cards, including Digital marketing and AI solutions, render immediately with visible content (opacity 1, visibility visible, display flex; 692×252px each). No scroll-reveal behavior was found, and the reported blank-card issue did not reproduce; no app code change. Reopen if the deployed site still shows blanks.
+- [x] F-05 — Fixed and browser-verified at 1440×900: the footer `.brand-mark` had an explicit navy color overriding the white brand style, hiding its border and SVG on the navy footer. Set the mark color to inherit; border, SVG stroke, and pointer now compute to white and are clearly visible. No other logo styles changed.
 
 ## Visual design and layout
 
