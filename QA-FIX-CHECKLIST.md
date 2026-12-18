@@ -50,7 +50,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 
 ## Content and credibility
 
-- [ ] K-01 — Clarify nationwide availability versus client states without changing the published counts.
+- [x] K-01 — Kept the published 47 and 50 counts; clarified the 47 figure as clients/businesses in 47 states across Home, About, Our Work, Digital Marketing, and Web Development. Existing all-50 availability copy remains. Live homepage confirms both statements coexist (47 states served and availability in all 50).
 - [ ] K-02 — Use Austin consistently for Premier Realty in the local project, per user choice.
 - [ ] K-03 — Hold claims and proof links unchanged until mentor review.
 - [ ] K-04 — Remove repeated filler copy such as the identical portfolio pill.

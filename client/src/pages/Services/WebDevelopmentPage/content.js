@@ -51,7 +51,7 @@ export const webDevelopmentContent = {
     items: [
       { value: "99", title: "Google PageSpeed Score", copy: "Average score across sites we've launched this year" },
       { value: "1.4s", title: "Fastest Site We've Built", copy: "Healthcare provider landing page — measured on mobile 4G" },
-      { value: "400+", title: "Sites Built & Maintained", copy: "For businesses across 47 U.S. states and territories" },
+      { value: "400+", title: "Sites Built & Maintained", copy: "For businesses in 47 U.S. states" },
     ],
   },
   process: {

@@ -2,7 +2,7 @@ import { ButtonLink } from "../../../components/ButtonLink.jsx";
 
 const proofPoints = [
   ["21", "Days to launch", "Most agencies take 3–6 months. We deliver a complete, production-quality website in 21 days or less — without cutting corners."],
-  ["500+", "Sites built", "Over 500 websites launched across 25+ industries and 47 states. We've refined our process until it's repeatable, fast, and reliable."],
+  ["500+", "Sites built", "Over 500 websites launched for clients in 47 states across 25+ industries. We've refined our process until it's repeatable, fast, and reliable."],
   ["4.9★", "Average rating", "Our clients rate us 4.9 out of 5 stars — driven by responsive communication, beautiful work, and measurable results."],
   ["$0", "Hidden fees", "Transparent, flat-rate pricing. No surprises, no change-order games, no inflated retainers. You know exactly what you're getting."],
   ["100%", "U.S.-based team", "Every designer, developer, and project manager on your site is based in the United States — available during your business hours, speaking your language."],

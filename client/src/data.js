@@ -46,7 +46,7 @@ export const services = [
 
 export const stats = [
   { value: "500+", label: "Websites built" },
-  { value: "47", label: "States served" },
+  { value: "47", label: "States with clients" },
   { value: "4.9★", label: "Average client rating" },
   { value: "21", suffix: " days", label: "Average delivery time" },
   { value: "12", suffix:"M+", label:"Client Revenue Generated"},

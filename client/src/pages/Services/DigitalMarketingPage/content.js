@@ -19,7 +19,7 @@ export const digitalMarketingContent = {
     { value: "3.2M", label: "Leads Generated" },
     { value: "312%", label: "Average ROI" },
     { value: "850+", label: "Campaigns Run" },
-    { value: "47", label: "States Served" },
+    { value: "47", label: "States with Clients" },
   ],
   offerings: {
     eyebrow: "Marketing Services",
@@ -71,7 +71,7 @@ export const digitalMarketingContent = {
     items: [
       ["How soon will I see SEO results?", "SEO is a long-term investment — most businesses see meaningful improvements in 3–6 months and significant growth by month 9–12. That said, we typically see early wins faster for local SEO campaigns, particularly in Google Maps rankings for less competitive service areas. We'll be honest with you about realistic timelines for your specific market during the audit phase. For immediate results while SEO builds, we often recommend running Google Ads in parallel."],
       ["What's included in your Google Ads management?", "Our Google Ads management includes full campaign setup (or audit and restructure of existing campaigns), keyword research and competitive analysis, ad copywriting and A/B testing, bid strategy management, negative keyword optimization, landing page recommendations, conversion tracking configuration, and monthly performance reporting. We manage Search, Display, and Performance Max campaign types. Our management fee is separate from your ad spend — you pay Google directly, and we charge a transparent flat monthly management fee."],
-      ["Do you work with local businesses?", "Local businesses are our specialty. We've run marketing campaigns for HVAC companies, plumbers, dentists, law firms, restaurants, real estate agents, and dozens of other local service businesses across 47 states. We understand the dynamics of local search, competitive bidding in specific markets, and how to generate the phone calls and appointment bookings that keep local businesses growing. Our local SEO and Google Ads programs are specifically designed for businesses serving a city, county, or regional area."],
+      ["Do you work with local businesses?", "Local businesses are our specialty. We've run marketing campaigns for HVAC companies, plumbers, dentists, law firms, restaurants, real estate agents, and dozens of other local service businesses for clients in 47 states. We understand the dynamics of local search, competitive bidding in specific markets, and how to generate the phone calls and appointment bookings that keep local businesses growing. Our local SEO and Google Ads programs are specifically designed for businesses serving a city, county, or regional area."],
       ["How do you track and report results?", "We set up comprehensive tracking from day one — Google Analytics 4, Google Search Console, call tracking, and conversion tracking in your ad platform. Every month you receive a plain-English report showing: traffic by channel, keyword rankings, leads generated (calls, forms, chats), cost per lead, and campaign-level ROI. You also get access to a live reporting dashboard so you can check performance anytime. We schedule a monthly strategy review call to walk through results and discuss priorities for the coming month."],
     ],
   },
