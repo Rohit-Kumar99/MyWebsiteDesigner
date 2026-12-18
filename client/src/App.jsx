@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import { Navigate } from "react-router-dom";
 import { Header } from "./components/SiteHeader.jsx";
+import { RouteCanonical } from "./components/RouteCanonical.jsx";
 import { HomePage } from "./pages/HomePage/index.jsx";
 import { WorkPage } from "./pages/OurWorkPage/index.jsx";
 import { AboutPage } from "./pages/AboutPage/index.jsx";
@@ -56,6 +57,7 @@ export default function App() {
 
   return (
     <>
+      <RouteCanonical />
       <Header />
       <Routes>
         <Route path="/" element={<HomePage />} />
