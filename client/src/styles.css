@@ -337,7 +337,7 @@ button:hover .arrow {
   border-radius: 99px;
   background: var(--pale);
   color: var(--ink-2);
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.08em;
 }
 .eyebrow-pill i {
@@ -371,7 +371,7 @@ button:hover .arrow {
   gap: 9px 17px;
   margin-top: 23px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 12px;
 }
 .trust-notes span {
   display: inline-flex;
@@ -466,7 +466,7 @@ button:hover .arrow {
 }
 .hero-video-caption a {
   color: var(--paper);
-  font-size: 11px;
+  font-size: 12px;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -775,7 +775,7 @@ button:hover .arrow {
 }
 .client-strip-label {
   color: var(--muted);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.14em;
 }
@@ -809,7 +809,7 @@ button:hover .arrow {
 .client-result > span {
   color: var(--ink-2);
   font-family: var(--head);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 500;
   line-height: 1.3;
 }
@@ -818,7 +818,7 @@ button:hover .arrow {
   margin-top: 3px;
   color: var(--muted);
   font-family: var(--body);
-  font-size: 9px;
+  font-size: 12px;
   font-weight: 400;
 }
 .client-result > b {
@@ -831,7 +831,7 @@ button:hover .arrow {
   margin: 12px 0 0;
   color: var(--muted);
   text-align: center;
-  font-size: 10px;
+  font-size: 12px;
 }
 @keyframes client-results-scroll {
   to {
@@ -940,7 +940,7 @@ button:hover .arrow {
 }
 .service-number {
   color: var(--slate);
-  font-size: 11px;
+  font-size: 12px;
 }
 .service-icon {
   display: grid;
@@ -966,7 +966,7 @@ button:hover .arrow {
   max-width: 44ch;
   margin-bottom: 21px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 16px;
   line-height: 1.65;
 }
 .service-bottom {
@@ -977,7 +977,7 @@ button:hover .arrow {
   margin-top: auto;
 
   color: var(--accent);
-  font-size: 11px;
+  font-size: 12px;
 }
 .service-bottom .arrow {
   color: var(--ink);
@@ -1003,7 +1003,7 @@ button:hover .arrow {
   max-width: 35ch;
   margin-bottom: 24px;
   color: var(--muted);
-  font-size: 15px;
+  font-size: 16px;
 }
 .proof-grid {
   display: grid;
@@ -1057,7 +1057,7 @@ button:hover .arrow {
 .proof-card p {
   margin: 0;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 16px;
   line-height: 1.6;
 }
 .home-cases {
@@ -1164,7 +1164,7 @@ button:hover .arrow {
   top: 18px;
   left: 20px;
   color: #fff;
-  font-size: 9px;
+  font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-shadow: 0 1px 5px rgba(0, 0, 0, 0.42);
@@ -1256,7 +1256,7 @@ button:hover .arrow {
   border-radius: 99px;
   background: rgba(255, 255, 255, 0.84);
   color: var(--ink-2);
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 0.08em;
 }
 .case-art-pill b {
@@ -1270,7 +1270,7 @@ button:hover .arrow {
   display: flex;
   justify-content: space-between;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 12px;
 }
 .case-info h3 {
   margin: 6px 0 18px;
@@ -1298,7 +1298,7 @@ button:hover .arrow {
 }
 .case-metrics span {
   color: var(--muted);
-  font-size: 10px;
+  font-size: 12px;
   line-height: 1.4;
 }
 .section-industries {
@@ -1364,7 +1364,7 @@ button:hover .arrow {
   background: var(--soft);
 
   color: var(--ink);
-  font-size: 9px;
+  font-size: 12px;
   line-height: 1.4;
 }
 
@@ -2383,14 +2383,14 @@ button:hover .arrow {
   max-width: 31ch;
   margin: 15px 0 13px;
   color: var(--light-slate);
-  font-size: 12px;
+  font-size: 16px;
 }
 .footer-brand > a:not(.brand),
 .footer-brand > span {
   display: block;
   margin-top: 5px;
   color: var(--light-slate);
-  font-size: 11px;
+  font-size: 12px;
 }
 .footer h3 {
   margin: 6px 0 12px;
@@ -2407,7 +2407,7 @@ button:hover .arrow {
 .footer-grid > div > a:not(.brand) {
   margin: 4px 0;
   color: var(--light-slate);
-  font-size: 11px;
+  font-size: 12px;
   transition: color 0.2s ease;
 }
 .footer-grid > div > a:hover {
@@ -2422,7 +2422,7 @@ button:hover .arrow {
   padding-top: 20px;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   color: var(--slate);
-  font-size: 10px;
+  font-size: 12px;
 }
 .footer-bottom > span:nth-child(2) {
   display: flex;
@@ -3694,7 +3694,7 @@ button:hover .arrow {
   }
   .trust-notes {
     gap: 8px 12px;
-    font-size: 9px;
+    font-size: 12px;
   }
   .hero-art {
     min-height: 0;
@@ -3766,20 +3766,20 @@ button:hover .arrow {
     padding: 4px 0;
   }
   .client-result > span {
-    font-size: 9px;
+    font-size: 12px;
   }
   .client-result > b {
     font-size: 14px;
   }
   .results-caption {
-    font-size: 9px;
+    font-size: 12px;
   }
   .section-intro {
     margin-bottom: 30px;
   }
   .section-intro .intro-copy {
     margin-top: 12px;
-    font-size: 13px;
+    font-size: 16px;
   }
   .split-intro {
     display: block;
@@ -3822,7 +3822,7 @@ button:hover .arrow {
     font-size: 13px;
   }
   .proof-card p {
-    font-size: 10px;
+    font-size: 16px;
   }
   .home-cases,
   .portfolio-grid {
@@ -3864,7 +3864,7 @@ button:hover .arrow {
     font-size: 18px;
   }
   .case-metrics span {
-    font-size: 9px;
+    font-size: 12px;
   }
   .industry-grid {
     grid-template-columns: 1fr;
@@ -4212,10 +4212,10 @@ button:hover .arrow {
     font-size: 10px;
   }
   .trust-notes {
-    font-size: 8px;
+    font-size: 12px;
   }
   .client-result > span {
-    font-size: 8px;
+    font-size: 12px;
   }
   .form-footer .button {
     width: 100%;
@@ -4661,7 +4661,7 @@ button:hover .arrow {
     padding: 0 12px;
   }
   .announcement-inner > span {
-    font-size: 10px;
+    font-size: 12px;
   }
   .announcement-cta {
     min-height: 39px;

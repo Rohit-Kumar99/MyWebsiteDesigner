@@ -27,7 +27,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 
 ## Typography
 
-- [ ] T-01 — Raise user-facing body and caption text to readable sizes.
+- [x] T-01 — Raised homepage and shared body copy to 16px and captions/labels below 12px to at least 12px (hero trust note, client ticker, service/proof copy, case metadata and metrics, industry tags, announcement, and footer). Button labels remain for T-02. Build passed; browser review at 375, 630, and 1440px showed no horizontal overflow.
 - [ ] T-02 — Keep button labels at 14–16px, including mobile and pricing controls.
 - [ ] T-03 — Ease overly tight tracking on large headings.
 - [ ] T-04 — Left-align the long home testimonial while preserving its approved wording.
