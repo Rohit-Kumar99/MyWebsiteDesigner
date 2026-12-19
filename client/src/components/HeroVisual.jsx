@@ -2,7 +2,6 @@ import { useRef, useState } from "react";
 
 const videoSrc = "/videos/web-design-in-motion.mp4";
 const posterSrc = "/images/hero/web-design-video-poster.jpg";
-const sourceUrl = "https://www.pexels.com/video/man-working-on-web-design-1350205/";
 
 export function HeroVisual() {
   const videoRef = useRef(null);
@@ -58,12 +57,6 @@ export function HeroVisual() {
             </svg>
           )}
         </button>
-        <div className="hero-video-caption">
-          <span>Web design in motion</span>
-          <a href={sourceUrl} target="_blank" rel="noreferrer">
-            View clip on Pexels
-          </a>
-        </div>
       </div>
     </div>
   );

@@ -486,28 +486,6 @@ button:hover .arrow {
 .hero-video-play.is-playing svg {
   fill: none;
 }
-.hero-video-caption {
-  position: absolute;
-  z-index: 1;
-  bottom: 26px;
-  right: 26px;
-  left: 26px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 10px 14px;
-  border-radius: 10px;
-  background: rgba(10, 37, 64, 0.88);
-  color: var(--paper);
-  font-size: 13px;
-}
-.hero-video-caption a {
-  color: var(--paper);
-  font-size: 12px;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
 .art-orbit {
   position: absolute;
   z-index: -1;
@@ -4963,7 +4941,6 @@ button:hover .arrow {
   .nav-action-cta,
   .text-link,
   .industries-directory-link,
-  .hero-video-caption a,
   .industry-tags a,
   .industry-breadcrumbs a,
   .contact-details a,
@@ -5007,7 +4984,6 @@ button:hover .arrow {
     min-height: 44px;
   }
 
-  .hero-video-caption a,
   .contact-details a,
   .footer-brand > a:not(.brand),
   .footer-grid > div > a:not(.brand),
