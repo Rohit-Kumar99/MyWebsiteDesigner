@@ -1,9 +1,7 @@
 import { useRef, useState } from "react";
 
-const videoUrl =
-  "https://videos.pexels.com/video-files/1350205/1350205-hd_1920_1080_30fps.mp4";
-const posterUrl =
-  "https://images.pexels.com/videos/1350205/free-video-1350205.jpg?auto=compress&cs=tinysrgb&w=1260";
+const videoSrc = "/videos/web-design-in-motion.mp4";
+const posterSrc = "/images/hero/web-design-video-poster.jpg";
 const sourceUrl = "https://www.pexels.com/video/man-working-on-web-design-1350205/";
 
 export function HeroVisual() {
@@ -34,8 +32,8 @@ export function HeroVisual() {
         <video
           ref={videoRef}
           className="hero-video"
-          src={videoUrl}
-          poster={posterUrl}
+          src={videoSrc}
+          poster={posterSrc}
           preload="none"
           muted
           loop

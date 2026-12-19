@@ -19,9 +19,9 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 - [x] D-05 — Preserved both stats sections and all values. In the two-column mobile/tablet stats layout, the fifth metric now spans the full row with centered content; browser checks at 630px and 375px confirm all five metrics remain visible, the separate six-card proof grid is unchanged, and no horizontal overflow. Production build passed.
 - [x] D-06 — Scoped the dark fourth-step treatment to the About process, so Home step 04 now matches the other Home steps. Verified computed background and text colors on Home, About, and Web Design; About and service-process styling remain unchanged. Production build passed.
 - [x] D-07 — Home contact and CTA headings are now distinct; retain the CTA before the footer.
-- [ ] D-08 — Hold portfolio image replacement until approved client screenshots or URLs are provided.
+- [ ] D-08 - Current generic project photos are now local. Still hold replacing them with client-specific portfolio imagery until approved client screenshots or URLs are provided.
 - [x] D-09 — Resized and contained the decorative assessment score/orbits on compact layouts, with reserved card space to avoid covering copy. At 700, 630, 600, 375, and 320px, the score and all three orbit bounds stay inside the card, do not overlap text, and cause no horizontal overflow; 701px and 800px layouts remain contained. Production build passed.
-- [ ] D-10 — Hold video replacement until mentor approves footage; keep current external video.
+- [ ] D-10 - The existing Pexels clip and poster are now hosted locally; the footage itself was not replaced. Hold any footage replacement until mentor approval.
 - [x] D-11 — Added a shared hand-authored `LineIcon` SVG component and replaced glyph icons in Home service/industry cards, the industry directory, navigation dropdowns, breadcrumb separators, and decorative arrows. No icon package was added. Browser checks confirm all 25 directory icons render, all six navigation entries remain, the assessment quiz arrows render at 375px, and no overflow; production build passed.
 - [x] D-12 — Removed the person-shaped team link because About is already a labeled text navigation item. Browser checks at 1440, 1081, 800, and 375px confirm About remains accessible, the email icon and Start now CTA remain visible, the CTA stays aligned with the page gutter, and there is no overflow. Production build passed.
 
@@ -72,7 +72,7 @@ Tracks the 46 findings in `Website-Design-Audit.docx`. Findings are handled one 
 
 ## Performance
 
-- [ ] P-01 — Hold media changes until mentor review; preserve URL-hosted assets and avoid downloads.
+- [x] P-01 - Downloaded the exact existing six project photos as 18 responsive WebP assets, plus the existing Pexels hero poster and MP4, into `client/public`. All 20 local asset URLs return the expected image/video content types; the 8.8MB video retains `preload="none"`. Credits remain in the code; no replacement media was introduced.
 - [x] P-02 - Scanned all 39 public routes at 1440px and 630px (78 route/viewport combinations) for unexplained section whitespace. No empty sections or unexpected large gaps were found; the only gap above 160px is the Industries directory grid spacing, which matches the generous spacing in the supplied official reference. Preserved all sections and CTAs; no code change was needed.
 
 ## Validation

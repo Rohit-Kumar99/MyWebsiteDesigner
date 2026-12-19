@@ -10,9 +10,9 @@ export function CaseArt({ item, index, imageSizes = "100vw" }) {
       {image && (
         <img
           className="case-art-image"
-          src={projectImageUrl(image.id, 960)}
+          src={projectImageUrl(image.file, 800)}
           srcSet={[480, 800, 1280]
-            .map((width) => `${projectImageUrl(image.id, width)} ${width}w`)
+            .map((width) => `${projectImageUrl(image.file, width)} ${width}w`)
             .join(", ")}
           sizes={imageSizes}
           alt=""
