@@ -9,7 +9,12 @@ export function LegalPage({ kind }) {
   return (
     <>
       <main id="main-content" tabIndex={-1}>
-        <PageHero eyebrow="Legal" title={isPrivacy ? "Privacy policy" : "Terms of service"} copy="Effective date: January 1, 2024" />
+        <PageHero
+          className="page-hero-dark"
+          eyebrow="Legal"
+          title={isPrivacy ? "Privacy policy" : "Terms of service"}
+          copy="Effective date: January 1, 2024"
+        />
         <LegalContentSection kind={kind} />
         <CtaBanner {...(isPrivacy ? pageCtas.privacy : pageCtas.terms)} />
       </main>

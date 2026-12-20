@@ -3485,14 +3485,29 @@ button:hover .arrow {
   min-height: 65vh;
   align-items: center;
   padding: 80px 0;
-  background: var(--soft);
+  background: var(--ink);
+  color: var(--paper);
+}
+.not-found .eyebrow {
+  color: var(--accent-on-dark);
 }
 .not-found h1 {
+  color: var(--paper);
   font-size: clamp(42px, 6vw, 68px);
+}
+.not-found h1 em {
+  color: var(--accent-on-dark);
 }
 .not-found p:not(.eyebrow) {
   margin: 20px 0 24px;
-  color: var(--muted);
+  color: var(--light-slate);
+}
+.not-found .button:hover {
+  background: var(--paper);
+  color: var(--ink);
+}
+.not-found :focus-visible {
+  outline-color: var(--accent-on-dark);
 }
 .modal-backdrop {
   position: fixed;
