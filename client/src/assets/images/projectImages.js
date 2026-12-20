@@ -12,12 +12,12 @@ export const projectImages = {
   },
   "Peak HVAC Services": {
     file: "peak-hvac-services",
-    alt: "Technician servicing an outdoor air conditioning unit",
+    alt: "Technician repairing exposed copper HVAC pipes",
     credit: "https://unsplash.com/photos/technician-servicing-outdoor-air-conditioning-unit-8RbiLgfqoqQ",
   },
   "Meridian Law Group": {
     file: "meridian-law-group",
-    alt: "Judge's gavel on a desk, representing legal services",
+    alt: "Wooden judge's gavel on a white background",
     credit: "https://unsplash.com/photos/brown-wooden-tool-on-white-surface-veNb0DDegzE",
   },
   "Pacific Rim Restaurant": {
@@ -27,7 +27,7 @@ export const projectImages = {
   },
   "FitLife Gym Chain": {
     file: "fitlife-gym-chain",
-    alt: "People training together in a modern gym",
+    alt: "Two athletes exercising on an indoor turf floor",
     credit: "https://unsplash.com/photos/two-person-inside-gym-exercising-buWcS7G1_28",
   },
 };

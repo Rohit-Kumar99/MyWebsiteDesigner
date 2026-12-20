@@ -4,6 +4,7 @@
   --ink-2: #33414f;
   --text: #33414f;
   --muted: #5a6b7b;
+  --readable-slate: #52677b;
   --paper: #fff;
   --soft: #f0f2f5;
   --line: #e2e8f0;
@@ -5028,5 +5029,237 @@ button:hover .arrow {
 @media (max-width: 380px) {
   :root {
     --page-gutter: 14px;
+  }
+}
+
+/* QA corrections: readable type, consistent spacing, and accessible colors */
+h1,
+h2,
+h3,
+.quote-slide blockquote,
+.industry-testimonial blockquote,
+.proof-card > b,
+.case-metrics b,
+.industry-metric b,
+.industry-results-grid b,
+.plan-price,
+.industry-plan-price {
+  letter-spacing: -0.02em;
+}
+
+.service-number,
+.industry-breadcrumbs,
+.industry-breadcrumbs a,
+.industry-breadcrumb-separator,
+.industry-directory-heading > p:last-child,
+.industry-directory-card p,
+.industry-metric span,
+.industry-heading > p:last-child,
+.industry-card-detail p,
+.industry-process-grid p,
+.industry-testimonial .container > p:last-child span,
+.industry-plan-kind,
+.industry-plan-note,
+.industry-plan-card:not(.popular) li,
+.industry-pricing-footnote {
+  color: var(--readable-slate);
+}
+
+.brand-light .brand-us,
+.proof-card:nth-child(1) p,
+.proof-card:nth-child(5) p,
+.about-stat-row small,
+.service-process-step:nth-child(4) > p,
+.about-process-section .process-card:nth-child(4) p {
+  color: var(--light-slate);
+}
+
+.cta-banner-copy > p:last-child {
+  color: var(--paper);
+}
+
+.service-results-section .service-section-heading .eyebrow {
+  color: var(--accent-on-dark);
+}
+
+.service-number,
+.muted-note,
+.quote-author small,
+.testimonial-attribution small,
+.contact-form label,
+.form-footer > span,
+.contact-details,
+.pricing-context,
+.plan-category,
+.plan-note,
+.plan-card li,
+.popular-label,
+.industry-popular,
+.team-card-copy .eyebrow,
+.team-card-copy p:last-child,
+.portfolio-stats span,
+.about-stat-row small,
+.assessment-progress,
+.industry-process-grid article > span,
+.result-kicker,
+.answer-list button > span,
+.score-levels span,
+.score-levels small,
+.dialog-metrics span {
+  font-size: 12px;
+}
+
+.industry-tags span {
+  font-size: 13px;
+}
+
+.industry-tags a,
+.industry-directory-explore,
+.industries-directory-link,
+.industry-breadcrumbs a,
+.industry-pricing-footnote a,
+.text-link {
+  min-height: 44px;
+}
+
+.industry-tags a,
+.industry-directory-explore,
+.industry-breadcrumbs a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  font-size: 14px;
+}
+
+.industry-tags a {
+  padding: 8px 9px;
+}
+
+.industry-directory-explore,
+.industries-directory-link,
+.industry-pricing-footnote a,
+.text-link {
+  display: inline-flex;
+  align-items: center;
+}
+
+.industry-pricing-footnote a {
+  justify-content: center;
+}
+
+.testimonial-card {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.testimonial-card blockquote {
+  max-width: 560px;
+  margin: 24px 0;
+  font-size: clamp(17px, 1.45vw, 19px);
+  letter-spacing: -0.02em;
+}
+
+.section:not(.section-work):not(.section-industries) {
+  padding-block: 96px;
+}
+
+.section.section-work,
+.section.section-industries {
+  padding: 96px 0 64px;
+}
+
+.process-section {
+  padding: 96px 0;
+}
+
+.contact-section {
+  padding: 88px 0;
+}
+
+.assessment-promo {
+  padding-bottom: 48px;
+}
+
+.cta-banner {
+  padding-block: 52px;
+}
+
+@media (max-width: 960px) {
+  .section:not(.section-work):not(.section-industries) {
+    padding-block: 64px;
+  }
+
+  .section.section-work,
+  .section.section-industries {
+    padding: 64px 0 48px;
+  }
+
+  .process-section {
+    padding: 64px 0;
+  }
+
+  .contact-section {
+    padding: 64px 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .brand,
+  .nav-primary .brand {
+    font-size: 12px;
+    letter-spacing: -0.02em;
+  }
+
+  .section:not(.section-work):not(.section-industries) {
+    padding-block: 48px;
+  }
+
+  .section.section-work,
+  .section.section-industries {
+    padding: 48px 0 36px;
+  }
+
+  .process-section,
+  .contact-section {
+    padding: 48px 0;
+  }
+
+  .assessment-promo {
+    padding-bottom: 32px;
+  }
+
+  .cta-banner {
+    padding-block: 36px;
+  }
+
+  .hero-lede,
+  .page-hero-copy,
+  .cta-banner-copy > p:last-child,
+  .assessment-promo-card p:not(.eyebrow) {
+    font-size: 14px;
+  }
+
+  .proof-card h3 {
+    font-size: 14px;
+  }
+
+  .plan-card li,
+  .included-list span,
+  .team-card-copy p:last-child,
+  .dialog-metrics span {
+    font-size: 12px;
+  }
+
+  .portfolio-stats span {
+    font-size: 12px;
+  }
+
+  .testimonial-card blockquote {
+    font-size: 17px;
+  }
+
+  .score-levels span,
+  .score-levels small {
+    font-size: 12px;
   }
 }

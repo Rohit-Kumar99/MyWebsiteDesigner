@@ -6,7 +6,7 @@ export function CaseArt({ item, index, imageSizes = "100vw" }) {
   const image = projectImages[item.client];
 
   return (
-    <div className={`case-art tone-${item.tone}`} aria-hidden="true">
+    <div className={`case-art tone-${item.tone}`}>
       {image && (
         <img
           className="case-art-image"
@@ -15,7 +15,7 @@ export function CaseArt({ item, index, imageSizes = "100vw" }) {
             .map((width) => `${projectImageUrl(image.file, width)} ${width}w`)
             .join(", ")}
           sizes={imageSizes}
-          alt=""
+          alt={image.alt}
           width="1280"
           height="720"
           loading={index === 0 ? "eager" : "lazy"}
@@ -23,7 +23,7 @@ export function CaseArt({ item, index, imageSizes = "100vw" }) {
           decoding="async"
         />
       )}
-      <span className="case-art-label">
+      <span className="case-art-label" aria-hidden="true">
         {item.industry} / {String(index + 1).padStart(2, "0")}
       </span>
     </div>
@@ -42,7 +42,7 @@ export function CaseCard({
       <button
         className="case-image-button"
         onClick={() => onOpen(item)}
-        aria-label={`Open ${item.client} results`}
+        aria-label={`${item.industry} / ${String(index + 1).padStart(2, "0")} — Open ${item.client} results`}
       >
         <CaseArt item={item} index={index} imageSizes={imageSizes} />
       </button>
