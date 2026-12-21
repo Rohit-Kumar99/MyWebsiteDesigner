@@ -240,7 +240,7 @@ export function Header() {
                           type="button"
                           aria-expanded={isGroupOpen}
                           aria-controls={groupId}
-                          onClick={() => setOpenIndustryGroup(isGroupOpen ? null : group.group)}
+                          onClick={() => setOpenIndustryGroup(group.group)}
                         >
                           {group.group.replace(/\b[a-z]/g, (letter) => letter.toUpperCase())}
                           <LineIcon name="chevronRight" size={16} className="nav-category-chevron" />

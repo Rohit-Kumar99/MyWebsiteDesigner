@@ -4823,7 +4823,9 @@ button:hover .arrow {
   .nav-links {
     top: calc(100% + 8px);
     left: 0;
-    width: min(520px, calc(100vw - 28px));
+    /* width: min(520px, calc(100vw - 28px)); */
+    /* I added value to fix dropdown in mobile devices */
+    width: min(327px, calc(100vw - 28px));
   }
   .nav-actions {
     flex: 0 0 auto;
@@ -5276,5 +5278,82 @@ h3,
   .score-levels span,
   .score-levels small {
     font-size: 12px;
+  }
+}
+
+@media (min-width: 961px) {
+  .site-header.is-pinned .nav-shell {
+    height: 72px;
+    max-width: 1440px;
+    padding-inline: clamp(16px, 1.67vw, 24px);
+    border-radius: 14px;
+    box-shadow: 0 8px 28px rgba(10, 37, 64, 0.12);
+    transition:
+      height 180ms ease,
+      border-radius 180ms ease,
+      box-shadow 180ms ease,
+      padding-inline 180ms ease;
+  }
+
+  .site-header.is-pinned .nav-primary,
+  .site-header.is-pinned .nav-actions {
+    min-height: 72px;
+    padding-inline: 0;
+  }
+
+  .site-header.is-pinned .nav-links {
+    gap: clamp(12px, 1.25vw, 18px);
+  }
+}
+
+@media (min-width: 1201px) {
+  .site-header.is-pinned .nav-shell {
+    column-gap: clamp(12px, 1.25vw, 18px);
+  }
+
+  .site-header.is-pinned .nav-primary {
+    gap: clamp(16px, 1.67vw, 24px);
+  }
+
+  .site-header.is-pinned .nav-actions {
+    gap: clamp(12px, 1.4vw, 20px);
+  }
+}
+
+@media (min-width: 961px) and (max-width: 1200px) {
+  .site-header.is-pinned .nav-shell {
+    padding-inline: clamp(12px, 1.35vw, 16px);
+    column-gap: clamp(8px, 0.8vw, 10px);
+  }
+
+  .site-header.is-pinned .nav-primary {
+    gap: clamp(10px, 1.15vw, 14px);
+  }
+
+  .site-header.is-pinned .nav-links {
+    gap: clamp(6px, 0.8vw, 10px);
+  }
+
+  .site-header.is-pinned .nav-actions {
+    gap: 8px;
+  }
+}
+
+@media (min-width: 961px) and (prefers-reduced-motion: reduce) {
+  .site-header.is-pinned .nav-shell {
+    transition: none;
+  }
+}
+
+@media (max-width: 960px) {
+  .site-header .nav-shell {
+    padding-inline: 13px;
+    border-radius: 14px;
+  }
+}
+
+@media (max-width: 960px) {
+  .site-header.is-pinned.is-hidden .nav-shell {
+    transform: translateX(-50%);
   }
 }
