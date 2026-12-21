@@ -1,10 +1,10 @@
 export const aiSolutionsContent = {
   name: "AI Solutions",
   cta: {
-    eyebrow: "Ready to put AI to work?",
-    title: "Give your team more time for high-value work.",
-    copy: "We will help identify practical automations that fit your tools and make it easier to respond to customers.",
-    buttonLabel: "Explore AI solutions",
+    eyebrow: "The Future Is Already Here",
+    title: "Let's Build AI Into Your Business Before Your Competitors Do",
+    copy: "Book a free AI assessment — we'll identify your top 3 automation opportunities and estimate the time and revenue impact of each one.",
+    buttonLabel: "Book a Free AI Assessment",
   },
   hero: {
     eyebrow: "AI Solutions",

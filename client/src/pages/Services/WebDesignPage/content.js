@@ -1,16 +1,16 @@
 export const webDesignContent = {
   name: "Web Design",
   cta: {
-    eyebrow: "Ready to make a stronger first impression?",
-    title: "Turn your website into your best salesperson.",
-    copy: "We will design a polished, mobile-first experience that earns trust and turns more visitors into qualified leads.",
-    buttonLabel: "Plan your website",
+    eyebrow: "Ready to Get Started?",
+    title: "Let's Design a Website That Works as Hard as You Do.",
+    copy: "Book a free 30-minute discovery call. We'll review your goals, discuss your options, and give you a clear quote — no pressure, no obligation.",
+    buttonLabel: "Book a Free Discovery Call",
   },
   hero: {
     eyebrow: "Web Design Services",
-    titleBefore: "Professional ",
-    titleAccent: "Web Design",
-    titleAfter: " Services for American Businesses",
+    titleBefore: "Professional Web Design Services for ",
+    titleAccent: "American Businesses",
+    titleAfter: " ",
     copy: "We design conversion-focused websites that make your brand impossible to ignore — built for U.S. markets, mobile-first, and ready to generate leads from day one.",
     primary: { label: "Get a Free Design Quote", to: "/contact" },
     secondary: { label: "View Our Portfolio", to: "/our-work" },

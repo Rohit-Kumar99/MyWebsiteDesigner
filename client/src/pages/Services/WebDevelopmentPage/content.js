@@ -1,16 +1,16 @@
 export const webDevelopmentContent = {
   name: "Web Development",
   cta: {
-    eyebrow: "Need a site that can do more?",
-    title: "Build a faster website that is ready to grow.",
-    copy: "From custom features to essential integrations, we will create a reliable foundation for your next stage of business.",
-    buttonLabel: "Plan your build",
+    eyebrow: "Start Building Today",
+    title: "Your Business Deserves a Website That Actually Performs",
+    copy: "Get a free technical consultation and project quote. We'll assess your current site, identify opportunities, and propose the right solution — fast.",
+    buttonLabel: "Book a Free Consultation",
   },
   hero: {
     eyebrow: "Web Development Services",
-    titleBefore: "Expert ",
-    titleAccent: "Web Development",
-    titleAfter: " That Powers Your Online Business",
+    titleBefore: "Expert Web Development That ",
+    titleAccent: "Powers Your Online Business",
+    titleAfter: "",
     copy: "From fast-loading marketing sites to full e-commerce platforms, our U.S.-based developers build websites that perform — cleanly coded, secure, and built to scale.",
     primary: { label: "Get a Free Development Quote", to: "/contact" },
     secondary: { label: "View Live Examples", to: "/our-work" },

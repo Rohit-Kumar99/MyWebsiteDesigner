@@ -1,10 +1,10 @@
 export const digitalMarketingContent = {
   name: "Digital Marketing",
   cta: {
-    eyebrow: "Ready to grow beyond referrals?",
-    title: "Turn more of your marketing into measurable growth.",
-    copy: "We will connect search, ads, and useful content to the calls, bookings, and sales that matter to your business.",
-    buttonLabel: "Plan your growth",
+    eyebrow: "Stop Leaving Revenue on the Table",
+    title: "Get a Free Digital Marketing Audit for Your Business",
+    copy: "We'll review your current SEO, ads, and online presence — then show you exactly where you're losing customers and how to get them back.",
+    buttonLabel: "Get My Free Audit",
   },
   hero: {
     eyebrow: "Digital Marketing Services",
