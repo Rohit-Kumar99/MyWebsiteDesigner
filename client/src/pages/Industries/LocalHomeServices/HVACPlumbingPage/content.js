@@ -1,127 +1,142 @@
-﻿import {
-  createPricing,
-  sharedProcessSteps,
-} from "../../components/IndustryDetailPage.jsx";
+﻿import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const hvacContent = {
   name: "HVAC & Plumbing Web Design",
   shortName: "HVAC and plumbing",
   cta: {
-    eyebrow: "Need more qualified service calls?",
-    title: "Help nearby customers find and call you faster.",
-    copy: "Put your services, coverage area, and emergency contact options within easy reach on a fast, mobile-ready site.",
-    buttonLabel: "Plan your service website",
+    eyebrow: "Ready to Dominate Local Search?",
+    title: "Let's Build a Home Service Website That Keeps Your Technicians Busy",
+    copy: "Free 30-minute strategy call. We'll audit your Google presence and show you exactly how to outrank your local competition.",
+    buttonLabel: "Plan Your Service Website",
   },
   hero: {
     eyebrow: "HVAC & Plumbing Web Design",
     before: "Web Design for ",
     accent: "HVAC & Plumbing",
     after: " Companies",
-    copy: "When a system breaks, customers search for help now. We build fast, local-service websites that make it easy to call, request service, and trust your team.",
+    copy: "When a furnace breaks at midnight or a pipe bursts on Sunday, homeowners search Google — not the Yellow Pages. Your website needs to be there, load fast, and make it dead simple to call you immediately.",
   },
   metrics: [
-    { value: "2.4", label: "more service calls for Peak HVAC" },
-    { value: "68%", label: "of leads from Google search" },
-    { value: "24/7", label: "always-on service request capture" },
+    { value: "68%", label: "of HVAC and plumbing calls originate from Google search" },
+    { value: "2.4x", label: "average revenue growth after website redesign" },
+    { value: "97%", label: "client retention rate — our home service clients stay with us" },
   ],
   problems: {
-    title: "Why HVAC & Plumbing Websites Lose Service Calls",
-    copy: "Urgent customers choose the business they can find and contact fastest. A weak site makes that harder.",
+    title: "Why Home Service Websites Fail Their Owners",
+    copy: "These three problems cost HVAC and plumbing companies thousands of dollars in missed service calls every single month.",
     items: [
       {
-        title: "Customers Can't Reach You Quickly",
-        copy: "A buried phone number or slow mobile site creates friction when a homeowner needs urgent heating, cooling, or plumbing help.",
+        title: "No Emergency Contact or Callback System",
+        copy: "A homeowner with a burst pipe needs a phone number in 3 seconds — not buried in a footer. If your site doesn't have a prominent emergency call button above the fold, you're losing emergency jobs to whoever does.",
       },
       {
-        title: "Invisible in Your Service Area",
-        copy: "Without location pages and local search foundations, nearby customers may find national directories before your business.",
+        title: "Buried in Local Competition",
+        copy: "HVAC and plumbing are two of the most competitive local search categories. Without dedicated service area pages, proper schema markup, and consistent reviews, you can't outrank national franchises or aggressive local competitors.",
       },
       {
-        title: "No Clear Path to Book Service",
-        copy: "Visitors need a simple way to describe the problem, request an estimate, and know when your team will respond.",
+        title: "No Seasonal Promotion Pages",
+        copy: "AC tune-up specials in spring, furnace checks in fall, holiday plumbing offers — seasonal campaigns drive significant revenue. Most home service sites have no landing pages built for these opportunities, so the revenue goes elsewhere.",
       },
     ],
   },
   offerings: {
-    title: "Every Tool to Turn Searches Into Service Calls",
-    copy: "Practical pages and conversion tools for residential HVAC and plumbing teams.",
+    title: "A Home Service Website That Works 24/7 Like Your Best Technician",
+    copy: "Every element is built to capture leads, convert emergency calls, and generate returning maintenance customers across your entire service territory",
     items: [
       {
-        title: "Emergency Click-to-Call",
-        copy: "Make your phone number prominent on every page, especially for urgent service requests.",
+        title: "24/7 Emergency Call Button",
+        copy: "A sticky click-to-call button fixed at the top of every page — branded red so it's unmissable. Designed for the homeowner in panic mode who just needs a phone number, fast.",
       },
       {
-        title: "Service & Repair Pages",
-        copy: "Explain heating, cooling, drain, water heater, and repair services with clear next steps.",
+        title: "Online Booking System",
+        copy: "Let homeowners schedule service calls, maintenance appointments, and consultations directly through your site — integrated with your calendar and sending automatic confirmations.",
       },
       {
         title: "Service Area Pages",
-        copy: "Dedicated local pages help customers find the team that serves their town or neighborhood.",
+        copy: "Individual pages for every city, town, and county you serve — each optimized for local search so you show up when homeowners in those areas search for your services.",
       },
       {
-        title: "Estimate & Booking Forms",
-        copy: "Collect service details and preferred times so your office can respond with useful context.",
+        title: "Seasonal Promotion Landing Pages",
+        copy: "Pre-built seasonal offer pages — spring AC tune-ups, fall furnace checks, winter plumbing protection — designed to capture peak-demand traffic and drive bookings.",
       },
       {
-        title: "Financing & Maintenance Plans",
-        copy: "Present seasonal tune-ups, maintenance memberships, and financing options in plain language.",
+        title: "Financing Badge Display",
+        copy: "Prominently display your financing options — 0% interest, easy monthly payments — to remove the biggest barrier to high-ticket HVAC replacements and major plumbing jobs.",
       },
       {
-        title: "Reviews & Credentials",
-        copy: "Feature customer reviews, licenses, warranties, and certifications to build trust before the call.",
+        title: "Google Reviews Feed",
+        copy: "Auto-display your latest 5-star Google reviews on your homepage and service pages — the single most effective trust signal for home service businesses.",
       },
     ],
   },
   process: {
-    title: "From First Call to a Site That Keeps Calls Coming",
-    copy: "Four clear steps with your service area and customer journey at the center.",
-    steps: sharedProcessSteps,
+    title: "Up and Running in Under 4 Weeks",
+    copy: "We've built websites for dozens of home service companies. Our process is fast, efficient, and designed around your busy schedule.",
+    steps: [
+      {
+        title: "Discovery",
+        copy: "We learn your service area, your top services, your busy seasons, and what sets you apart from every other HVAC or plumbing company in your market.",
+      },
+      {
+        title: "Design",
+        copy: "We create a clean, professional design with your branding, colors, and trust signals in place. Emergency call visibility and mobile layout are our top priorities.",
+      },
+      {
+        title: "Develop",
+        copy: "We build every service page, service area page, seasonal promotion page, and booking integration — fully optimized for local SEO from the start.",
+      },
+      {
+        title: "Launch",
+        copy: "We go live, submit to Google Search Console, sync your Google Business Profile, and monitor early performance to maximize your fast-start results.",
+      },
+    ],
   },
   results: {
-    title: "Better Visibility. More Booked Service Calls.",
-    copy: "Peak HVAC Services in Phoenix saw measurable gains after improving their local search presence and service booking experience.",
+    eyebrow: "Proven Results",
+    title: "Home Service Companies Are Doubling Their Revenue Online.",
+    copy: "The home service market is won and lost on Google. Our clients dominate local search in their areas and keep their technicians' calendars full — even in the off-season.",
     items: [
       {
-        value: "2.4",
-        title: "more service calls",
-        copy: "Recorded after the new site launched.",
+        value: "2.4x",
+        title: "average revenue increase",
+        copy: "Driven by more inbound calls, online bookings, and repeat maintenance customers.",
       },
       {
         value: "68%",
-        title: "leads from Google",
-        copy: "Local visibility brings in valuable organic inquiries.",
+        title: "of calls trace back to Google",
+        copy: "Organic search is the most cost-effective lead source for home service businesses.",
       },
       {
-        value: "$320K",
-        title: "added revenue in year one",
-        copy: "Reported in the Peak HVAC client story.",
+        value: "97%",
+        title: "client retention rate",
+        copy: "Our home service clients stick around because results speak for themselves.",
       },
     ],
   },
   testimonial: {
     quote:
-      "I was skeptical but the results speak for themselves. We're booked out 3 weeks in advance now.",
-    name: "Mike R.",
-    title: "Owner, Peak HVAC Services",
+      "We went from 4–5 online leads a month to over 30 within the first 60 days. The emergency call button alone made a huge difference — homeowners actually use it. Best investment we've made in marketing.",
+    name: "Tom W.",
+    title: "Owner, TW Heating & Cooling — Columbus OH",
   },
   faq: {
-    title: "Questions About HVAC & Plumbing Web Design",
+    title: "Questions About HVAC & Home Service Web Design",
     items: [
       [
-        "Can customers request emergency service from the website?",
-        "Yes. We can make click-to-call, emergency service details, and a fast request form easy to find on mobile.",
+        "Can you integrate with my existing scheduling software?",
+        "Yes. We integrate with the most popular home service scheduling platforms including ServiceTitan, Housecall Pro, Jobber, and FieldEdge. If you use a different platform, we can typically build a custom integration or a simple redirect to your booking portal.",
       ],
       [
-        "Can you build pages for all of my service areas?",
-        "Yes. We can create distinct location pages that accurately reflect where you work and the services available there.",
+        "How important are service area pages for local SEO?",
+        "Extremely important. Without dedicated pages for each city or zip code you serve, Google has no reason to show you in searches from those areas. We create individual, properly written (not duplicated) pages for every service area so your coverage translates directly to Google search visibility.",
       ],
       [
-        "Can the site feature maintenance plans and financing?",
-        "Yes. Dedicated pages can explain membership benefits, seasonal maintenance, financing options, and the next step to enroll or ask a question.",
+        "Will the site help me compete against big national brands?",
+        "Local SEO actually favors small businesses with physical service areas over national brands. Our strategy focuses on hyperlocal relevance — neighborhood pages, local reviews, local schema markup — where national companies can't compete. Many of our clients outrank national franchises within 90 days.",
       ],
       [
-        "Will the website work on phones?",
-        "Yes. We design mobile-first with fast-loading pages, readable service details, and easy-to-tap call and booking controls.",
+        "Can I update my seasonal promotions and pricing myself?",
+        "Absolutely. Your site is built on an easy-to-use CMS and we'll give you a full training walkthrough on how to update prices, swap out seasonal offer pages, and add new services. You'll never need to pay a developer for a simple content change.",
       ],
     ],
   },

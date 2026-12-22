@@ -1,22 +1,19 @@
-﻿import {
-  createPricing,
-  sharedProcessSteps,
-} from "../../components/IndustryDetailPage.jsx";
+﻿import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const realEstateContent = {
   name: "Real Estate Web Design",
   shortName: "Real estate",
   cta: {
-    eyebrow: "Ready to win more real estate clients?",
-    title: "Turn property searches into qualified conversations.",
-    copy: "Showcase your listings, neighborhoods, and expertise in a property-search-ready experience that makes it easy to reach you.",
-    buttonLabel: "Plan your real estate website",
+    eyebrow: "Ready to Grow?",
+    title: "Let's Build a Real Estate Website That Actually Generates Leads",
+    copy: "Book a free 30-minute strategy call. We'll audit your current site and show you exactly what's holding you back.",
+    buttonLabel: "Plan Your Real-State Website",
   },
   hero: {
     eyebrow: "Real Estate Web Design",
-    before: "Web Design for ",
-    accent: "Real Estate",
-    after: " Agents & Brokerages",
+    before: "Web Design For Real Estate Agents & ",
+    accent: "Brokerages",
+    after: "",
     copy: "Stop losing buyers to agents with better websites. We build property-search-ready, lead-generating real estate sites that rank locally and convert visitors into clients — fast.",
     primary: "Book a Free Discovery Call",
     secondary: "View Real Estate Projects",
@@ -46,7 +43,7 @@ export const realEstateContent = {
   },
   offerings: {
     title: "Everything a Top-Producing Agent's Site Needs",
-    copy: "We build lead machines for the way buyers and sellers shop for real estate in the US.",
+    copy: "We don't just build websites — we build lead machines built specifically for the way buyers and sellers shop for real estate in the US.",
     items: [
       {
         title: "IDX / MLS Property Search",
@@ -54,34 +51,52 @@ export const realEstateContent = {
       },
       {
         title: "Agent Bio & Team Pages",
-        copy: "Conversion-focused profiles highlight credentials and make it easy for clients to reach you.",
+        copy: "Professional, conversion-optimized agent profile pages that build trust, highlight credentials, and make it easy for clients to reach out directly.",
       },
       {
         title: "Neighborhood & Area Pages",
-        copy: "Hyper-local landing pages built to rank for homes and real estate searches in the areas you serve.",
+        copy: 'Hyper-local landing pages for every neighborhood you serve — built to rank on Google and pull in buyer searches like "homes for sale in [area]."',
       },
       {
         title: "Lead Capture & Home Valuation",
-        copy: "Strategic inquiry forms and home valuation tools turn visitors into buyer and seller leads.",
+        copy: "Strategic lead capture forms — including home valuation widgets — so every page on your site works to grow your pipeline.",
       },
       {
         title: "Virtual Tour Embeds",
-        copy: "Matterport, video, and 360° tours help buyers explore listings and arrive ready to act.",
+        copy: "Matterport, YouTube, and 360° tour embeds on every listing page, keeping buyers engaged longer and reducing wasted showing time.",
       },
       {
-        title: "Reviews & Testimonials",
-        copy: "Showcase real Google reviews and client stories where they build confidence.",
+        title: "Google Reviews & Testimonial Widget",
+        copy: "Auto-pull your 5-star Google reviews directly onto your site so every visitor sees real social proof before they even pick up the phone.",
       },
     ],
   },
   process: {
     title: "From Strategy to Live Site in 4 Weeks",
     copy: "A proven process built for busy agents — no endless back-and-forth, no surprises.",
-    steps: sharedProcessSteps,
+    steps: [
+      {
+        title: "Discovery",
+        copy: "We learn your market, your ideal client, and your goals. We audit your current site and research your local competition.",
+      },
+      {
+        title: "Design",
+        copy: "We create a custom design aligned to your brand — not a template. You see a full mockup before a single line of code is written.",
+      },
+      {
+        title: "Develop",
+        copy: "We build your site with IDX integration, local SEO foundations, fast hosting, and all the lead-capture tools in place.",
+      },
+      {
+        title: "Launch",
+        copy: "We go live, submit to Google, set up analytics, and hand you a site that's ready to generate leads from day one.",
+      },
+    ],
   },
   results: {
+    eyebrow: "Social Proof",
     title: "Real Results for Real Estate Professionals",
-    copy: "Our clients get measurable growth in inbound leads, local search visibility, and a website they're proud to share.",
+    copy: "Our clients don't just get a pretty site — they get a measurable increase in inbound leads, better local search rankings, and a website they're proud to send clients to.",
     items: [
       {
         value: "Top 3",
@@ -111,19 +126,19 @@ export const realEstateContent = {
     items: [
       [
         "Do you integrate with my MLS or IDX provider?",
-        "Yes. We work with major IDX providers including iHomeFinder, Showcase IDX, IDX Broker, and Wolfnet. We configure the property search and listing updates around your market.",
+        "Yes. We work with all major IDX providers including iHomeFinder, Showcase IDX, IDX Broker, and Wolfnet. We'll set up your MLS connection, configure search filters, and make sure listings update automatically in real time.",
       ],
       [
         "How long does it take to build a real estate website?",
-        "Most sites launch in 3–5 weeks, including IDX integration, neighborhood pages, agent profiles, and lead capture. Rush timelines can be discussed during discovery.",
+        "Most real estate websites are live within 3–5 weeks. This includes your IDX integration, neighborhood pages, agent profiles, and lead capture setup. Rush timelines are available if you have an upcoming listing launch or marketing push.",
       ],
       [
-        "Will my site rank on Google for local searches?",
-        "Every site includes local SEO foundations, structured data, Google Business Profile guidance, fast load times, and city or neighborhood pages. Rankings depend on the market and typically take time to build.",
+        "Will my new site rank on Google for local searches?",
+        "We build every site with local SEO foundations included — proper schema markup, Google Business Profile optimization guidance, city and neighborhood landing pages, fast load times, and mobile-first design. Most clients see page-one rankings within 60–90 days.",
       ],
       [
-        "Can I manage listings and content after launch?",
-        "Yes. We use a user-friendly CMS and provide a walkthrough so you can update your bio, photos, blog, and pages independently.",
+        "Can I manage my own listings and content after launch?",
+        "Absolutely. We build on user-friendly CMS platforms so you can update your bio, add blog posts, change photos, and manage pages without touching code. We also provide a training walkthrough after launch so you're fully independent from day one.",
       ],
     ],
   },

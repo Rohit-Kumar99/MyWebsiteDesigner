@@ -248,25 +248,6 @@ export function IndustryDetailPage({ content }) {
   );
 }
 
-export const sharedProcessSteps = [
-  {
-    title: "Discovery",
-    copy: "We learn about your business, ideal customers, service area, and goals before shaping the right website plan.",
-  },
-  {
-    title: "Design",
-    copy: "We create a custom visual direction around your brand and the decisions your customers need to make.",
-  },
-  {
-    title: "Develop",
-    copy: "We build and connect the pages, forms, booking tools, and search foundations your business needs.",
-  },
-  {
-    title: "Launch",
-    copy: "We test across devices, launch your site, and make sure you know how to manage it with confidence.",
-  },
-];
-
 export function createPricing(customFeatures) {
   return {
     title: "Website Packages",
