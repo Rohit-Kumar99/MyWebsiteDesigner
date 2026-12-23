@@ -1,27 +1,190 @@
 import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const manufacturingContent = {
-  name: "Manufacturing Web Design", shortName: "manufacturing",
+  name: "Manufacturing Web Design",
+  shortName: "manufacturing",
   cta: {
-    eyebrow: "Ready to generate more qualified RFQs?",
-    title: "Make your capabilities clear to every buyer.",
-    copy: "Showcase products, production strengths, and certifications so procurement teams can quickly assess your fit.",
+    eyebrow: "Ready to Grow?",
+    title: "Ready to Generate More RFQs?",
+    copy: "Book a free 30-minute strategy call. We'll review your current online presence and show you exactly how to generate more qualified inquiries from procurement teams across the U.S.",
     buttonLabel: "Plan your manufacturing website",
   },
-  hero: { eyebrow: "Manufacturing Web Design", before: "Web Design for ", accent: "Manufacturers", after: " & Industrial Companies", copy: "Help your sales team close faster with a professional digital presence that showcases your capabilities, generates RFQs, and builds trust with procurement teams across the U.S.", primary: "Book a Free Discovery Call", secondary: "View Industrial Projects" },
-  metrics: [{ value: "78%", label: "of B2B buyers research suppliers online" }, { value: "3.2×", label: "average increase in RFQ submissions after launch" }, { value: "60+", label: "U.S. manufacturers trust our work" }, { value: "21 days", label: "average delivery timeline" }],
-  problems: { eyebrow: "Common Problems", title: "Why Industrial Companies Lose Business Online", copy: "Procurement teams and engineers are searching for suppliers online. Your digital presence should reflect the capabilities of your operation.", items: [
-    { title: "No Digital Presence to Support Sales Reps", copy: "When prospects can't find your company or understand your capabilities online, your sales team has to overcome that gap in every conversation." }, { title: "RFQ Process Is All Phone and Email", copy: "Manual quote requests slow the pipeline and frustrate procurement teams who expect a clear digital process." }, { title: "Capabilities & Certifications Are Hard to Verify", copy: "Equipment, tolerances, materials, and certifications are important proof. If they are missing or buried in PDFs, buyers may choose a clearer competitor." },
-  ] },
-  offerings: { title: "Everything Your Industrial Website Needs to Win Contracts", copy: "Build credibility with procurement teams and make it easier to qualify your company for the work you want.", items: [
-    { title: "Product & Service Catalog", copy: "Organize each product line, material, and service so engineers and buyers can find relevant information." }, { title: "RFQ Forms", copy: "Capture specifications, quantities, materials, and deadlines, then route quote requests to your sales team." }, { title: "Capabilities Pages", copy: "Present equipment, tolerances, materials, lead times, and production volumes for quick buyer review." }, { title: "Certifications Display", copy: "Show relevant certifications such as ISO 9001, AS9100, and IATF 16949 clearly." }, { title: "Case Studies & Applications", copy: "Tell the story of real projects and demonstrate your experience across industries and applications." }, { title: "Facility & Equipment Gallery", copy: "Show your facility, production equipment, and team to help buyers assess your operation." }, { title: "Distribution & Careers Pages", copy: "Explain your service coverage and help attract skilled machinists, engineers, and production staff." },
-  ] },
-  process: { title: "From Strategy to a Live Site in 21 Days", copy: "A focused four-step process designed for busy operations, with clear reviews and no unnecessary disruption.", steps: [
-    { title: "Discovery", copy: "We learn your processes, certifications, target industries, and sales goals, then review your competitive landscape." }, { title: "Design", copy: "We create an industrial-grade visual experience that reflects your capabilities and builds credibility." }, { title: "Develop", copy: "We build RFQ forms, capability pages, certification displays, galleries, and technical search foundations." }, { title: "Launch", copy: "We go live, configure analytics for RFQ conversions, and hand over a site ready to support sales." },
-  ] },
-  results: { eyebrow: "Client Results — Manufacturing", title: "A Website That Works as Hard as Your Shop Floor", copy: "The reference page reports results tied to qualified RFQs, supplier research, and industrial search visibility.", items: [{ value: "3.2×", title: "More RFQ submissions", copy: "Average across manufacturing clients." }, { value: "78%", title: "B2B buyers research online", copy: "Your website is often a procurement team's first impression." }, { value: "Top 3", title: "Google rankings for industrial searches", copy: "Reported for targeted industry searches." }] },
-  faq: { title: "Manufacturing Website Questions", items: [
-    ["Do you understand manufacturing terminology?", "We work with manufacturers across areas such as fabrication, CNC machining, molding, and contract manufacturing. Discovery helps us learn your specific terms, capabilities, and buyer requirements."], ["Can you integrate with our ERP or distributor portal?", "We can review your systems and available connectors during discovery, then confirm the right integration approach for your workflow."], ["How do you showcase complex products and capabilities?", "We can combine structured capability tables, technical information, photo and video galleries, and case studies to make complex offerings easier to assess."], ["How long does a manufacturing website take?", "The reference page describes a typical 21-day delivery timeline, depending on content, scope, integrations, and approvals."],
-  ] },
-  pricing: createPricing([["5-page manufacturing site", "Product/capabilities overview", "Industries served", "Contact & RFQ form", "Technical SEO setup", "14-day delivery", "30 days support"], ["Up to 15 pages", "Product catalog", "Technical spec pages", "Certifications & quality page", "Advanced SEO", "30-day delivery", "60 days support"], ["Full manufacturer site", "Product configurator", "Distributor locator", "CAD/spec download library", "Google/Meta ad setup", "45-day delivery", "90 days support"], ["Custom industrial platform", "ERP/CRM integration", "Multi-facility support", "Customer portal", "Dedicated project manager", "60-day delivery", "12 months support"]]),
+  hero: {
+    eyebrow: "Manufacturing Web Design",
+    before: "Web Design for Manufacturers & ",
+    accent: "Industrial Companies",
+    after: "",
+    copy: "Help your sales team close faster with a professional digital presence that showcases your capabilities, generates RFQs, and builds trust with procurement teams across the U.S.",
+    primary: "Book a Free Discovery Call",
+    secondary: "View Industrial Projects",
+  },
+  metrics: [
+    { value: "78%", label: "of B2B buyers research suppliers online" },
+    {
+      value: "3.2×",
+      label: "avg more RFQ submissions after launch",
+    },
+    { value: "60+", label: "U.S. manufacturers trust our work" },
+    { value: "21 days", label: "average delivery timeline" },
+  ],
+  problems: {
+    eyebrow: "Common Problems",
+    title: "Why Industrial Companies Lose Business Online",
+    copy: "Procurement teams and engineers are searching for suppliers online every day. If your digital presence doesn't match your real-world capabilities, you're losing contracts to competitors.",
+    items: [
+      {
+        title: "No Digital Presence to Support Sales Reps",
+        copy: "Your sales reps are fighting an uphill battle when prospects can't find you online or your website doesn't reflect your true capabilities. A professional site validates every conversation your team has.",
+      },
+      {
+        title: "RFQ Process Is All Phone and Email",
+        copy: "Manual RFQ processes slow down your pipeline and frustrate procurement teams who expect a streamlined digital experience. Every friction point costs you a potential contract.",
+      },
+      {
+        title: "Hard to Showcase Capabilities & Certifications",
+        copy: "ISO certifications, equipment lists, tolerances, and materials specifications are your competitive advantages — but if they're buried in a PDF or missing entirely, buyers move on to competitors who make it easy.",
+      },
+    ],
+  },
+  offerings: {
+    title: "Everything Your Industrial Website Needs to Win Contracts",
+    copy: "We understand the B2B buying process. Our manufacturing websites are built to impress procurement managers, speed up the RFQ cycle, and prove your credibility before the first call.",
+    items: [
+      {
+        title: "Product & Service Catalog Pages",
+        copy: "Detailed, SEO-optimized pages for every product line, service, and material you work with — so engineers and procurement teams can find exactly what they need.",
+      },
+      {
+        title: "RFQ (Request for Quote) Forms",
+        copy: "Streamlined online RFQ forms that capture specifications, quantities, materials, and deadlines — routing qualified inquiries directly to your sales team.",
+      },
+      {
+        title: "Capabilities Pages",
+        copy: "Dedicated pages showcasing your equipment, tolerances, materials, lead times, and production volumes — giving procurement teams everything they need to qualify you instantly.",
+      },
+      {
+        title: "ISO & Certifications Display",
+        copy: "Prominently display your ISO 9001, AS9100, IATF 16949, and other certifications with badge-style design elements that build instant trust with quality-conscious buyers.",
+      },
+      {
+        title: "Case Studies & Applications",
+        copy: "Industry-specific case studies that show real projects, problems solved, and results achieved — giving buyers confidence that you've done it before and can do it again.",
+      },
+      {
+        title: "Facility & Equipment Gallery",
+        copy: "Photo and video galleries of your facility, CNC machines, presses, and production lines — so buyers can assess your scale and professionalism before ever visiting.",
+      },
+      {
+        title: "Distribution Area Pages",
+        copy: "Geographic coverage pages that rank for state and regional industrial searches, helping procurement teams confirm you can serve their location and supply chain requirements.",
+      },
+      {
+        title: "Careers Page",
+        copy: "Attract skilled machinists, engineers, and production staff with a dedicated careers page that communicates your culture, benefits, and open positions.",
+      },
+    ],
+  },
+  process: {
+    title: "From Strategy to a Live Site in 21 Days",
+    copy: "A proven 4-step process designed for busy operations — no endless back-and-forth, no surprises, no downtime to your team.",
+    steps: [
+      {
+        title: "Discovery",
+        copy: "We learn your processes, certifications, target industries, and sales goals. We audit your current presence and research your industrial competition.",
+      },
+      {
+        title: "Design",
+        copy: "We design a professional, industrial-grade website that reflects your capabilities and earns immediate credibility with procurement and engineering teams.",
+      },
+      {
+        title: "Develop",
+        copy: "We build your site with RFQ forms, capabilities pages, certifications displays, gallery, and industrial SEO foundations — all optimized for B2B buyers.",
+      },
+      {
+        title: "Launch",
+        copy: "We go live, submit to Google, set up analytics tracking for RFQ conversions, and hand you a site ready to generate qualified inquiries from day one.",
+      },
+    ],
+  },
+  results: {
+    eyebrow: "Why It Works",
+    title: "A Website That Works as Hard as Your Shop Floor",
+    copy: "Manufacturing is relationship-driven — but those relationships start online now. Our industrial clients consistently see more qualified RFQs, faster sales cycles, and stronger credibility with enterprise buyers.",
+    items: [
+      {
+        value: "Industrial",
+        title: "Specific SEO",
+        copy: 'Rank for searches like "metal fabrication Ohio" or "CNC machining Texas" — putting you in front of procurement teams actively sourcing suppliers.',
+      },
+      {
+        value: "Professional",
+        title: "Credibility that closes deals",
+        copy: 'A polished website gives your sales team instant validation and eliminates the "let me check you out online" hesitation from buyers.',
+      },
+      {
+        value: "Lead",
+        title: "Qualification via RFQ forms",
+        copy: "Capture the right information upfront — materials, quantities, tolerances — so your team only talks to ready-to-buy prospects.",
+      },
+    ],
+  },
+  faq: {
+    title: "Questions About Manufacturing Web Design",
+    items: [
+      [
+        "Do you know industrial and manufacturing terminology?",
+        "Yes. Our team has built websites for metal fabricators, CNC shops, injection molding companies, contract manufacturers, plastics processors, and more. We understand the difference between MIL-SPEC and ISO, what a capability statement needs to include, and how procurement managers evaluate suppliers. You won't have to explain your business from scratch.",
+      ],
+      [
+        "Can you integrate with our ERP or distributor portal?",
+        "Yes — we can integrate with most major ERP systems, distributor portals, and B2B catalog platforms. During discovery we'll review your tech stack and recommend the best integration approach for your sales workflow, whether that's a direct API connection, webhook, or a curated RFQ-to-email pipeline.",
+      ],
+      [
+        "How do you showcase complex products and custom capabilities?",
+        "We use a combination of structured capability tables, technical spec sheets, photo/video galleries, and industry-specific case studies. We'll work with you to organize your product and service information in a way that's clear and compelling to procurement teams — even for highly technical or custom-engineered offerings.",
+      ],
+      [
+        "How long does it take to build a manufacturing website?",
+        "Most manufacturing websites are delivered within 21 days. This includes your capabilities pages, RFQ forms, certifications display, product catalog, and industrial SEO setup. Rush timelines are available for trade shows, contract bids, or urgent sales needs.",
+      ],
+    ],
+  },
+  pricing: createPricing([
+    [
+      "5-page manufacturing site",
+      "Product/capabilities overview",
+      "Industries served",
+      "Contact & RFQ form",
+      "Technical SEO setup",
+      "14-day delivery",
+      "30 days support",
+    ],
+    [
+      "Up to 15 pages",
+      "Product catalog",
+      "Technical spec pages",
+      "Certifications & quality page",
+      "Advanced SEO",
+      "30-day delivery",
+      "60 days support",
+    ],
+    [
+      "Full manufacturer site",
+      "Product configurator",
+      "Distributor locator",
+      "CAD/spec download library",
+      "Google/Meta ad setup",
+      "45-day delivery",
+      "90 days support",
+    ],
+    [
+      "Custom industrial platform",
+      "ERP/CRM integration",
+      "Multi-facility support",
+      "Customer portal",
+      "Dedicated project manager",
+      "60-day delivery",
+      "12 months support",
+    ],
+  ]),
 };
