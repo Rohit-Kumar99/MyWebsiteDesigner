@@ -1,27 +1,198 @@
 import { createPricing } from "../../components/IndustryDetailPage.jsx";
 
 export const healthcareContent = {
-  name: "Healthcare Web Design", shortName: "healthcare",
+  name: "Healthcare Web Design",
+  shortName: "healthcare",
   cta: {
-    eyebrow: "Ready to help patients find the right care?",
-    title: "Make it easier to discover providers and book appointments.",
-    copy: "Organize provider information, services, and scheduling paths into a welcoming experience patients can use with confidence.",
-    buttonLabel: "Plan your healthcare website",
+    eyebrow: "Ready to grow your practice?",
+    title: "Let's Build a Healthcare Website That Patients Trust",
+    copy: "Free 30-minute discovery call. We'll review your current site and show you exactly what a purpose-built healthcare website would mean for your new patient volume.",
+    buttonLabel: "Book Your Free Discovery Call",
   },
-  hero: { eyebrow: "Healthcare Web Design", before: "Web Design for ", accent: "Medical Practices", after: " & Healthcare Providers", copy: "Help patients find your practice, understand your services, and book appointments online with a HIPAA-aware design built specifically for U.S. healthcare providers." },
-  metrics: [{ value: "80%", label: "of patients look up providers and reviews online before visiting" }, { value: "3.3×", label: "average increase in new-patient appointment bookings" }, { value: "100%", label: "HIPAA-aware design and vendor agreements on all builds" }],
-  problems: { title: "Where Healthcare Websites Fall Short", copy: "Patients expect a seamless digital experience before they step through your door. We help practices make that experience clear and careful with patient information.", items: [
-    { title: "Patient Data Needs Careful Handling", copy: "Appointment requests, intake processes, and connected tools must be selected and configured with privacy obligations in mind." }, { title: "No Online Appointment Booking", copy: "Without an after-hours scheduling path, prospective patients may book with a practice that makes appointments easier." }, { title: "Basic Practice Information Is Hard to Find", copy: "If services, providers, insurance, or hours are difficult to locate, visitors may leave before contacting your team." },
-  ] },
-  offerings: { title: "Every Feature Your Practice Website Needs", copy: "A healthcare website should serve patients clearly, support staff, and make essential information easy to reach.", items: [
-    { title: "Online Appointment Booking", copy: "Connect patient scheduling tools through a secure vendor's widget or link, depending on available integrations." }, { title: "Provider & Doctor Profiles", copy: "Introduce providers with credentials, specialties, languages spoken, and professional photos." }, { title: "Services by Specialty", copy: "Build dedicated pages for the specialties and services patients are searching for." }, { title: "Patient Portal Access", copy: "Make it easy for established patients to find your portal to view information and manage care." }, { title: "Insurance & Location Information", copy: "Clearly list accepted plans, clinic locations, office hours, phone numbers, and directions." }, { title: "New Patient Forms", copy: "Link to or embed intake forms using an appropriate vendor and avoid storing sensitive patient information on the marketing site." }, { title: "Privacy-Minded Integrations", copy: "Review forms, widgets, and integrations for privacy implications and use suitable vendors and agreements where required." },
-  ] },
-  process: { title: "How We Build Healthcare Websites", copy: "A structured process shaped around the content, integrations, and privacy needs of medical practices.", steps: [
-    { title: "Discovery", copy: "We learn your specialties, patient groups, scheduling systems, and requirements before planning the site." }, { title: "Design", copy: "We create a clear, trustworthy design and review it with your team." }, { title: "Develop", copy: "We build responsive pages and connect approved booking, portal, and form tools." }, { title: "Launch", copy: "We coordinate launch, search setup, documentation, and training for your staff." },
-  ] },
-  results: { title: "What Medical Practices Gain After Launch", copy: "The reference site reports outcomes for practices that upgraded their online experience.", items: [{ value: "80%", title: "Research before visiting", copy: "Patients look up providers and reviews online before visiting." }, { value: "3.3×", title: "More patient bookings", copy: "Average increase in online appointment requests after launch." }, { value: "HIPAA-aware", title: "Privacy-minded builds", copy: "Forms and vendors are considered during planning and implementation." }] },
-  faq: { title: "Healthcare Website Questions", items: [
-    ["How do you approach HIPAA requirements?", "We select form and communication vendors with appropriate healthcare privacy capabilities, avoid storing protected health information on the marketing site, and coordinate relevant vendor agreements where applicable. Your practice should review the full implementation with its compliance advisor."], ["Can you integrate our EHR or scheduling system?", "Often, yes. We can embed or link patient-facing scheduling tools when the platform supports it. We confirm the system and integration options before scoping the work."], ["Do you build websites for multi-location practices?", "Yes. Each location can have its own page with accurate hours, directions, phone numbers, and relevant provider information."], ["When should we expect patient inquiries to increase?", "Timing depends on the market, the existing site, and search competition. We build a strong foundation, but search and booking outcomes are not guaranteed."],
-  ] },
-  pricing: createPricing([["5-page medical practice site", "Services overview", "Physician profile", "Appointment request path", "Local SEO setup", "14-day delivery", "30 days support"], ["Up to 15 pages", "Provider profiles", "Patient resources section", "Appointment booking", "Advanced local SEO", "30-day delivery", "60 days support"], ["Full practice website", "Telehealth integration", "Patient portal", "Insurance information pages", "Google/Meta ad setup", "45-day delivery", "90 days support"], ["Custom healthcare platform", "EHR integration planning", "Multi-provider management", "Patient self-service portal", "Dedicated project manager", "60-day delivery", "12 months support"]]),
+  hero: {
+    eyebrow: "Web Design for Healthcare",
+    before: "Web Design for ",
+    accent: "Medical Practices",
+    after: " & Healthcare Providers",
+    copy: "Help patients find your practice, understand your services, and book appointments online — all with a HIPAA-aware design built specifically for US healthcare providers.",
+    primary: "Book a Free Discovery Call",
+  },
+  metrics: [
+    {
+      value: "80%",
+      label: "of patients look up providers and reviews online before visiting",
+    },
+    {
+      value: "3.3x",
+      label: "average increase in new patient appointment bookings",
+    },
+    {
+      value: "100%",
+      label: "HIPAA-aware design and vendor agreements on all builds",
+    },
+  ],
+  problems: {
+    eyebrow: "Common Problems We Solve",
+    title: "Where Healthcare Websites Fall Short",
+    copy: "Patients expect a seamless digital experience long before they step through your door. Here's where most medical practice websites fail them — and you.",
+    items: [
+      {
+        title: "HIPAA-aware design is complex and easy to get wrong",
+        copy: "Contact forms, appointment requests, and patient intake processes must be handled carefully. Most general web designers don't understand the compliance requirements — leaving practices exposed to risk without realizing it.",
+      },
+      {
+        title: "No online appointment booking",
+        copy: "Patients increasingly expect to book appointments online — especially after hours when your front desk isn't available. Without self-scheduling, you lose prospective patients to practices that offer it.",
+      },
+      {
+        title:
+          "Patients can't find basic information about services or doctors",
+        copy: "When someone can't find your accepted insurance, office hours, or information about your providers within 30 seconds, they leave — and book with someone else. Clarity is care.",
+      },
+    ],
+  },
+  offerings: {
+    title: "Every Feature Your Practice Website Needs",
+    copy: "A healthcare website that serves patients clearly, ranks in local searches, and supports your staff — not frustrates them.",
+    items: [
+      {
+        title: "Online Appointment Booking",
+        copy: "Self-scheduling integrated directly into your website — synced with your EHR or calendar so new patients can book 24/7 without calling the front desk.",
+      },
+      {
+        title: "Provider & Doctor Profiles",
+        copy: "Individual pages for each physician and provider — photo, credentials, specialties, and languages spoken — helping patients choose their provider with confidence.",
+      },
+      {
+        title: "Services by Specialty",
+        copy: "Individual service pages for each specialty and condition you treat — each optimized for the searches patients actually use when looking for care in your area.",
+      },
+      {
+        title: "Patient Portal Link",
+        copy: "A clearly branded patient portal access point — prominently featured in your navigation so established patients can log in, request refills, and view results without confusion.",
+      },
+      {
+        title: "Insurance Info Pages",
+        copy: "A dedicated, easy-to-scan page listing every insurance plan you accept — reducing front-desk phone calls and giving patients immediate clarity before they book.",
+      },
+      {
+        title: "Location & Hours",
+        copy: "All locations, hours, phone numbers, and parking details in one place — with embedded Google Maps and schema markup so patients find you in local search results.",
+      },
+      {
+        title: "New Patient Forms",
+        copy: "Digital new patient intake forms patients can complete before their visit — reducing wait times, reducing staff burden, and improving the patient experience from day one.",
+      },
+      {
+        title: "HIPAA-Aware Design",
+        copy: "Every form, widget, and integration is evaluated for HIPAA implications. We use compliant form vendors, provide BAA documentation, and build with patient data protection as a first principle.",
+      },
+    ],
+  },
+  process: {
+    title: "How We Build Healthcare Websites",
+    copy: "A structured process designed around the unique compliance, content, and conversion needs of medical practices.",
+    steps: [
+      {
+        title: "Discovery",
+        copy: "We learn your specialties, patient demographics, EHR systems, and compliance requirements before writing a single line of code.",
+      },
+      {
+        title: "Design",
+        copy: "Clean, trustworthy visual design that reflects your practice's professionalism — reviewed with you before development begins.",
+      },
+      {
+        title: "Develop",
+        copy: "Full build with booking integrations, HIPAA-aware forms, patient portal links, and local SEO structure baked into every page.",
+      },
+      {
+        title: "Launch",
+        copy: "Go-live coordination, Search Console setup, and a 30-day support window. Your team gets a training session and full content documentation.",
+      },
+    ],
+  },
+  results: {
+    title: "What Medical Practices Gain After Launch",
+    copy: "The reference site reports outcomes for practices that upgraded their online experience.",
+    items: [
+      {
+        value: "80%",
+        title: "Research before visiting",
+        copy: "Patients look up providers and reviews online before visiting.",
+      },
+      {
+        value: "3.3×",
+        title: "More patient bookings",
+        copy: "Average increase in online appointment requests after launch.",
+      },
+      {
+        value: "HIPAA-aware",
+        title: "Privacy-minded builds",
+        copy: "Forms and vendors are considered during planning and implementation.",
+      },
+    ],
+  },
+  faq: {
+    title: "Questions About HealthCare Web Design",
+    items: [
+      [
+        "How do you ensure HIPAA compliance on the website?",
+        "We use HIPAA-compliant form and communication vendors (such as Hushmail or JotForm HIPAA), avoid storing PHI on the website server itself, and provide Business Associate Agreements (BAAs) where applicable. We also advise on appointment scheduler integrations that maintain HIPAA standards.",
+      ],
+      [
+        "Can you integrate with our existing EHR or scheduling system?",
+        "In most cases, yes. We integrate with scheduling widgets from systems like Zocdoc, athenahealth, eClinicalWorks, and others that offer embeddable booking tools. If your EHR has a patient-facing scheduling module, we can embed or link to it seamlessly from your website.",
+      ],
+      [
+        "Do you build websites for multi-location practices?",
+        "Yes. We have a multi-location page structure that gives each location its own SEO-optimized page — with unique hours, map, phone number, and staff — while maintaining consistent branding and navigation across the entire site.",
+      ],
+      [
+        "How quickly will we start seeing new patient inquiries?",
+        "For most practices in competitive markets, ranking improvements begin to appear within 4 to 8 weeks of launch as Google indexes the new site structure. Booking and inquiry volume typically increases measurably within the first 60 to 90 days, especially for practices in markets with limited competition for local search terms.",
+      ],
+    ],
+  },
+  pricing: {
+    ...createPricing([
+      [
+        "5-page medical practice site",
+        "Services overview",
+        "Physician bio",
+        "Appointment request form",
+        "Local SEO setup",
+        "14-day delivery",
+        "30 days support",
+      ],
+      [
+        "Up to 15 pages",
+        "Provider profiles",
+        "Patient resources section",
+        "Appointment booking",
+        "Advanced local SEO",
+        "30-day delivery",
+        "60 days support",
+      ],
+      [
+        "Full practice website",
+        "Telehealth integration",
+        "Patient portal",
+        "Insurance info pages",
+        "Google/Meta ad setup",
+        "45-day delivery",
+        "90 days support",
+      ],
+      [
+        "Custom healthcare platform",
+        "EHR integration",
+        "Multi-provider management",
+        "Full patient self-service portal",
+        "Dedicated project manager",
+        "60-day delivery",
+        "12 months support",
+      ],
+    ]),
+    title: "Healthcare Website Packages",
+    copy: "One-time builds and ongoing monthly plans for medical practices, clinics, and healthcare providers ready to grow their patient base online.",
+  },
 };
